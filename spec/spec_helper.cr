@@ -1,2 +1,2 @@
 require "spec"
-require "../src/crystgl"
+require "../src/gl"

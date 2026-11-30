@@ -1,0 +1,537 @@
+{
+  "glAcquireKeyedMutexWin32EXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glAttachObjectARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glBeginConditionalRender": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glBeginConditionalRenderNV": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glBeginConditionalRenderNVX": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glBeginOcclusionQueryNV": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glBeginPerfMonitorAMD": {
+    "parameter": 0,
+    "type": "PerfMonitorAMD",
+    "native_type": "GLuint"
+  },
+  "glBindAttribLocationARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glBindFragmentShaderATI": {
+    "parameter": 0,
+    "type": "FragmentShaderATI",
+    "native_type": "GLuint"
+  },
+  "glBindVertexShaderEXT": {
+    "parameter": 0,
+    "type": "VertexShaderEXT",
+    "native_type": "GLuint"
+  },
+  "glCallCommandListNV": {
+    "parameter": 0,
+    "type": "CommandListNV",
+    "native_type": "GLuint"
+  },
+  "glCommandListSegmentsNV": {
+    "parameter": 0,
+    "type": "CommandListNV",
+    "native_type": "GLuint"
+  },
+  "glCompileCommandListNV": {
+    "parameter": 0,
+    "type": "CommandListNV",
+    "native_type": "GLuint"
+  },
+  "glCompileShaderARB": {
+    "parameter": 0,
+    "type": "ShaderObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glCopyPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glCopyTextureLevelsAPPLE": {
+    "parameter": 0,
+    "type": "Texture",
+    "native_type": "GLuint"
+  },
+  "glCoverFillPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glCoverStrokePathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glDeleteFragmentShaderATI": {
+    "parameter": 0,
+    "type": "FragmentShaderATI",
+    "native_type": "GLuint"
+  },
+  "glDeleteObjectARB": {
+    "parameter": 0,
+    "type": "ObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glDeletePathsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glDeleteVertexShaderEXT": {
+    "parameter": 0,
+    "type": "VertexShaderEXT",
+    "native_type": "GLuint"
+  },
+  "glDetachObjectARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glEndPerfMonitorAMD": {
+    "parameter": 0,
+    "type": "PerfMonitorAMD",
+    "native_type": "GLuint"
+  },
+  "glFinishFenceAPPLE": {
+    "parameter": 0,
+    "type": "FenceAPPLE",
+    "native_type": "GLuint"
+  },
+  "glFinishFenceNV": {
+    "parameter": 0,
+    "type": "FenceNV",
+    "native_type": "GLuint"
+  },
+  "glGetActiveAttribARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetActiveUniformARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetAttachedObjectsARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetAttribLocationARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetFenceivNV": {
+    "parameter": 0,
+    "type": "FenceNV",
+    "native_type": "GLuint"
+  },
+  "glGetInfoLogARB": {
+    "parameter": 0,
+    "type": "ObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetMemoryObjectDetachedResourcesuivNV": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glGetMemoryObjectParameterivEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glGetObjectParameterfvARB": {
+    "parameter": 0,
+    "type": "ObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetObjectParameterivARB": {
+    "parameter": 0,
+    "type": "ObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetOcclusionQueryivNV": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glGetOcclusionQueryuivNV": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glGetPathCommandsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPathCoordsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPathDashArrayNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPathLengthNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPathParameterfvNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPathParameterivNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glGetPerfMonitorCounterDataAMD": {
+    "parameter": 0,
+    "type": "PerfMonitorAMD",
+    "native_type": "GLuint"
+  },
+  "glGetSemaphoreParameterivNV": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glGetSemaphoreParameterui64vEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glGetShaderSourceARB": {
+    "parameter": 0,
+    "type": "ObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetUniformLocationARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetUniformfvARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glGetUniformivARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glImportMemoryFdEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glImportMemoryWin32HandleEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glImportMemoryWin32NameEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glImportSemaphoreFdEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glImportSemaphoreWin32HandleEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glImportSemaphoreWin32NameEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glInterpolatePathsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glIsCommandListNV": {
+    "parameter": 0,
+    "type": "CommandListNV",
+    "native_type": "GLuint"
+  },
+  "glIsFenceAPPLE": {
+    "parameter": 0,
+    "type": "FenceAPPLE",
+    "native_type": "GLuint"
+  },
+  "glIsFenceNV": {
+    "parameter": 0,
+    "type": "FenceNV",
+    "native_type": "GLuint"
+  },
+  "glIsMemoryObjectEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glIsOcclusionQueryNV": {
+    "parameter": 0,
+    "type": "Query",
+    "native_type": "GLuint"
+  },
+  "glIsPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glIsPointInFillPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glIsPointInStrokePathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glIsSemaphoreEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glIsStateNV": {
+    "parameter": 0,
+    "type": "StateNV",
+    "native_type": "GLuint"
+  },
+  "glLinkProgramARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glListDrawCommandsStatesClientNV": {
+    "parameter": 0,
+    "type": "CommandListNV",
+    "native_type": "GLuint"
+  },
+  "glMemoryObjectParameterivEXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glPathCommandsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathCoordsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathDashArrayNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathGlyphIndexArrayNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathGlyphRangeNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathGlyphsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathMemoryGlyphIndexArrayNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathParameterfNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathParameterfvNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathParameteriNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathParameterivNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathStringNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathSubCommandsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPathSubCoordsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glPointAlongPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glReleaseKeyedMutexWin32EXT": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glResetMemoryObjectParameterNV": {
+    "parameter": 0,
+    "type": "MemoryObject",
+    "native_type": "GLuint"
+  },
+  "glSelectPerfMonitorCountersAMD": {
+    "parameter": 0,
+    "type": "PerfMonitorAMD",
+    "native_type": "GLuint"
+  },
+  "glSemaphoreParameterivNV": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glSemaphoreParameterui64vEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glSetFenceAPPLE": {
+    "parameter": 0,
+    "type": "FenceAPPLE",
+    "native_type": "GLuint"
+  },
+  "glSetFenceNV": {
+    "parameter": 0,
+    "type": "FenceNV",
+    "native_type": "GLuint"
+  },
+  "glShaderSourceARB": {
+    "parameter": 0,
+    "type": "ShaderObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glSignalSemaphoreEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glStateCaptureNV": {
+    "parameter": 0,
+    "type": "StateNV",
+    "native_type": "GLuint"
+  },
+  "glStencilFillPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glStencilStrokePathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glStencilThenCoverFillPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glStencilThenCoverStrokePathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glTestFenceAPPLE": {
+    "parameter": 0,
+    "type": "FenceAPPLE",
+    "native_type": "GLuint"
+  },
+  "glTestFenceNV": {
+    "parameter": 0,
+    "type": "FenceNV",
+    "native_type": "GLuint"
+  },
+  "glTransformPathNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  },
+  "glUseProgramObjectARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glValidateProgramARB": {
+    "parameter": 0,
+    "type": "ProgramObjectARB",
+    "native_type": "GLhandleARB"
+  },
+  "glWaitSemaphoreEXT": {
+    "parameter": 0,
+    "type": "Semaphore",
+    "native_type": "GLuint"
+  },
+  "glWeightPathsNV": {
+    "parameter": 0,
+    "type": "PathNV",
+    "native_type": "GLuint"
+  }
+}
