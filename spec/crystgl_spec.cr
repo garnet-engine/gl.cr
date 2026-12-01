@@ -127,31 +127,32 @@ it "keeps only the currently bound element buffer reachable from a vertex array"
     GLFW.window_hint(GLFW::WindowHint::Visible, false)
     window = GLFW::Window.new(32, 32, "GL VAO retention spec")
     window.make_context_current
-    context = GL::Context.current
-    vao = GL::VertexArray.new
-    vao.bind
-    target = GL::Buffer::Target.new(LibGL::ELEMENT_ARRAY_BUFFER)
-    # Rebinding a fresh element buffer used to append each one to the VAO's
-    # references forever (and made every bind O(n)).
-    last = nil
-    500.times do
-      buffer = GL::Buffer.new
-      target.bind_buffer(buffer)
-      last = buffer
+    GL::Context.open do |context|
+      vao = GL::VertexArray.new
+      vao.bind
+      target = GL::Buffer::Target.new(LibGL::ELEMENT_ARRAY_BUFFER)
+      # Rebinding a fresh element buffer used to append each one to the VAO's
+      # references forever (and made every bind O(n)).
+      last = nil
+      500.times do
+        buffer = GL::Buffer.new
+        target.bind_buffer(buffer)
+        last = buffer
+      end
+      vao.retained_count.should eq(1)
+      # Deleting the bound element buffer detaches it, as GL does.
+      last.not_nil!.delete
+      vao.retained_count.should eq(0)
+      # Attribute sources are replaced when attributes are redefined.
+      source = GL::Buffer.new
+      source.bind(GL::Buffer::Target::Array)
+      3.times { vao.define_attributes { vao.attribute(2, GL::DataType::Float, false) } }
+      vao.retained_count.should eq(1)
+      source.unbind
+      vao.unbind
+      vao.delete
+      context.collect_garbage
     end
-    vao.retained_count.should eq(1)
-    # Deleting the bound element buffer detaches it, as GL does.
-    last.not_nil!.delete
-    vao.retained_count.should eq(0)
-    # Attribute sources are replaced when attributes are redefined.
-    source = GL::Buffer.new
-    source.bind(GL::Buffer::Target::Array)
-    3.times { vao.define_attributes { vao.attribute(2, GL::DataType::Float, false) } }
-    vao.retained_count.should eq(1)
-    source.unbind
-    vao.unbind
-    vao.delete
-    context.collect_garbage
     window.close
   end
 end
