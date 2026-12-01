@@ -10,6 +10,14 @@ def abandon_gl_buffer
 end
 
 @[NoInline]
+def scrub_gl_stack : UInt64
+  slots = StaticArray(UInt64, 256).new(0_u64)
+  sum = 0_u64
+  slots.each_with_index { |value, idx| sum &+= value &+ idx.to_u64 }
+  sum
+end
+
+@[NoInline]
 def owned_gl_vertex_array
   vao = GL::VertexArray.new
   vao.bind
@@ -79,6 +87,7 @@ it "uploads caller-selected buffer data and exposes the low-level API" do
     context.collect_garbage
     LibGL.is_buffer(bound_buffer).should eq(0)
     abandoned = abandon_gl_buffer
+    scrub_gl_stack.should be > 0_u64
 
     10.times { GC.collect }
     context.collect_garbage
