@@ -159,6 +159,8 @@ module GL
         if @@gl_library.null?
           {% if flag?(:darwin) %}
             path = "/System/Library/Frameworks/OpenGL.framework/OpenGL"
+          {% elsif flag?(:android) %}
+            path = "libGLESv2.so"
           {% elsif flag?(:gles) %}
             path = "libGLESv2.so.2"
           {% else %}
