@@ -104,7 +104,7 @@ module GLGenerator
         entry_proc = "Proc(#{(entry_types + [entry_result == "Void" ? "Nil" : entry_result]).join(", ")})"
         entry_call = "#{entry_proc}.new(GL::Loader.command(#{slot}, \"#{native}\"), Pointer(Void).null).call(#{entry_args.join(", ")})"
         entry_call = "#{result}.new(#{entry_call}, Pointer(Void).null)" if entry_result != result
-        entries << "fun #{native}(#{entry_params.map { |n, t| "#{n} : #{t}" }.join(", ")}) : #{result}"
+        entries << "fun #{native}(#{entry_params.map { |n, t| "#{n} : #{t}" }.join(", ")})#{result == "Void" ? "" : " : #{result}"}"
         entries << "  #{entry_call}"
         entries << "end"
         slot += 1

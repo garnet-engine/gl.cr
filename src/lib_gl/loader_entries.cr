@@ -3,58 +3,58 @@
 # Loader builds (Windows, or `-Dgl_loader`) define every command newer than
 # OpenGL 1.1 here. Each one resolves its entry point through `GL::Loader`
 # on first use, so `LibGL` calls keep working without a link-time export.
-fun glAccumxOES(op : UInt32, value : Int32) : Void
+fun glAccumxOES(op : UInt32, value : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(0, "glAccumxOES"), Pointer(Void).null).call(op, value)
 end
-fun glActiveProgramEXT(program : UInt32) : Void
+fun glActiveProgramEXT(program : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1, "glActiveProgramEXT"), Pointer(Void).null).call(program)
 end
-fun glActiveShaderProgram(pipeline : UInt32, program : UInt32) : Void
+fun glActiveShaderProgram(pipeline : UInt32, program : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2, "glActiveShaderProgram"), Pointer(Void).null).call(pipeline, program)
 end
-fun glActiveShaderProgramEXT(pipeline : UInt32, program : UInt32) : Void
+fun glActiveShaderProgramEXT(pipeline : UInt32, program : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(3, "glActiveShaderProgramEXT"), Pointer(Void).null).call(pipeline, program)
 end
-fun glActiveStencilFaceEXT(face : UInt32) : Void
+fun glActiveStencilFaceEXT(face : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(4, "glActiveStencilFaceEXT"), Pointer(Void).null).call(face)
 end
-fun glActiveTexture(texture : UInt32) : Void
+fun glActiveTexture(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(5, "glActiveTexture"), Pointer(Void).null).call(texture)
 end
-fun glActiveTextureARB(texture : UInt32) : Void
+fun glActiveTextureARB(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(6, "glActiveTextureARB"), Pointer(Void).null).call(texture)
 end
-fun glActiveVaryingNV(program : UInt32, name : Pointer(UInt8)) : Void
+fun glActiveVaryingNV(program : UInt32, name : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(7, "glActiveVaryingNV"), Pointer(Void).null).call(program, name)
 end
-fun glAddClientPointerRangeMESA(addr : Pointer(Void), size : LibGL::IntPtr) : Void
+fun glAddClientPointerRangeMESA(addr : Pointer(Void), size : LibGL::IntPtr)
   Proc(Pointer(Void), LibGL::IntPtr, Nil).new(GL::Loader.command(8, "glAddClientPointerRangeMESA"), Pointer(Void).null).call(addr, size)
 end
-fun glAlphaFragmentOp1ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32) : Void
+fun glAlphaFragmentOp1ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(9, "glAlphaFragmentOp1ATI"), Pointer(Void).null).call(op, dst, dst_mod, arg1, arg1_rep, arg1_mod)
 end
-fun glAlphaFragmentOp2ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32) : Void
+fun glAlphaFragmentOp2ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(10, "glAlphaFragmentOp2ATI"), Pointer(Void).null).call(op, dst, dst_mod, arg1, arg1_rep, arg1_mod, arg2, arg2_rep, arg2_mod)
 end
-fun glAlphaFragmentOp3ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32, arg3 : UInt32, arg3_rep : UInt32, arg3_mod : UInt32) : Void
+fun glAlphaFragmentOp3ATI(op : UInt32, dst : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32, arg3 : UInt32, arg3_rep : UInt32, arg3_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(11, "glAlphaFragmentOp3ATI"), Pointer(Void).null).call(op, dst, dst_mod, arg1, arg1_rep, arg1_mod, arg2, arg2_rep, arg2_mod, arg3, arg3_rep, arg3_mod)
 end
-fun glAlphaFuncQCOM(func : UInt32, ref : Float32) : Void
+fun glAlphaFuncQCOM(func : UInt32, ref : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(12, "glAlphaFuncQCOM"), Pointer(Void).null).call(func, ref)
 end
-fun glAlphaFuncx(func : UInt32, ref : Int32) : Void
+fun glAlphaFuncx(func : UInt32, ref : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(13, "glAlphaFuncx"), Pointer(Void).null).call(func, ref)
 end
-fun glAlphaFuncxOES(func : UInt32, ref : Int32) : Void
+fun glAlphaFuncxOES(func : UInt32, ref : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(14, "glAlphaFuncxOES"), Pointer(Void).null).call(func, ref)
 end
-fun glAlphaToCoverageDitherControlNV(mode : UInt32) : Void
+fun glAlphaToCoverageDitherControlNV(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(15, "glAlphaToCoverageDitherControlNV"), Pointer(Void).null).call(mode)
 end
-fun glApplyFramebufferAttachmentCMAAINTEL : Void
+fun glApplyFramebufferAttachmentCMAAINTEL
   Proc(Nil).new(GL::Loader.command(16, "glApplyFramebufferAttachmentCMAAINTEL"), Pointer(Void).null).call
 end
-fun glApplyTextureEXT(mode : UInt32) : Void
+fun glApplyTextureEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(17, "glApplyTextureEXT"), Pointer(Void).null).call(mode)
 end
 fun glAcquireKeyedMutexWin32EXT(memory : UInt32, key : UInt64, timeout : UInt32) : UInt8
@@ -66,10 +66,10 @@ end
 fun glAreTexturesResidentEXT(n : Int32, textures : Pointer(UInt32), residences : Pointer(UInt8)) : UInt8
   Proc(Int32, Pointer(UInt32), Pointer(UInt8), UInt8).new(GL::Loader.command(20, "glAreTexturesResidentEXT"), Pointer(Void).null).call(n, textures, residences)
 end
-fun glArrayElementEXT(i : Int32) : Void
+fun glArrayElementEXT(i : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(21, "glArrayElementEXT"), Pointer(Void).null).call(i)
 end
-fun glArrayObjectATI(array : UInt32, size : Int32, type_ : UInt32, stride : Int32, buffer : UInt32, offset : UInt32) : Void
+fun glArrayObjectATI(array : UInt32, size : Int32, type_ : UInt32, stride : Int32, buffer : UInt32, offset : UInt32)
   Proc(UInt32, Int32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(22, "glArrayObjectATI"), Pointer(Void).null).call(array, size, type_, stride, buffer, offset)
 end
 fun glAsyncCopyBufferSubDataNVX(wait_semaphore_count : Int32, wait_semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64), read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr, signal_semaphore_count : Int32, signal_semaphore_array : Pointer(UInt32), signal_value_array : Pointer(UInt64)) : UInt32
@@ -78,136 +78,136 @@ end
 fun glAsyncCopyImageSubDataNVX(wait_semaphore_count : Int32, wait_semaphore_array : Pointer(UInt32), wait_value_array : Pointer(UInt64), src_gpu : UInt32, dst_gpu_mask : UInt32, src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32, signal_semaphore_count : Int32, signal_semaphore_array : Pointer(UInt32), signal_value_array : Pointer(UInt64)) : UInt32
   Proc(Int32, Pointer(UInt32), Pointer(UInt64), UInt32, UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Pointer(UInt32), Pointer(UInt64), UInt32).new(GL::Loader.command(24, "glAsyncCopyImageSubDataNVX"), Pointer(Void).null).call(wait_semaphore_count, wait_semaphore_array, wait_value_array, src_gpu, dst_gpu_mask, src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, src_width, src_height, src_depth, signal_semaphore_count, signal_semaphore_array, signal_value_array)
 end
-fun glAsyncMarkerSGIX(marker : UInt32) : Void
+fun glAsyncMarkerSGIX(marker : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(25, "glAsyncMarkerSGIX"), Pointer(Void).null).call(marker)
 end
-fun glAttachObjectARB(container_obj : LibGL::HandleARB, obj : LibGL::HandleARB) : Void
+fun glAttachObjectARB(container_obj : LibGL::HandleARB, obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, LibGL::HandleARB, Nil).new(GL::Loader.command(26, "glAttachObjectARB"), Pointer(Void).null).call(container_obj, obj)
 end
-fun glAttachShader(program : UInt32, shader : UInt32) : Void
+fun glAttachShader(program : UInt32, shader : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(27, "glAttachShader"), Pointer(Void).null).call(program, shader)
 end
-fun glBeginConditionalRender(id : UInt32, mode : UInt32) : Void
+fun glBeginConditionalRender(id : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(28, "glBeginConditionalRender"), Pointer(Void).null).call(id, mode)
 end
-fun glBeginConditionalRenderNV(id : UInt32, mode : UInt32) : Void
+fun glBeginConditionalRenderNV(id : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(29, "glBeginConditionalRenderNV"), Pointer(Void).null).call(id, mode)
 end
-fun glBeginConditionalRenderNVX(id : UInt32) : Void
+fun glBeginConditionalRenderNVX(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(30, "glBeginConditionalRenderNVX"), Pointer(Void).null).call(id)
 end
-fun glBeginFragmentShaderATI : Void
+fun glBeginFragmentShaderATI
   Proc(Nil).new(GL::Loader.command(31, "glBeginFragmentShaderATI"), Pointer(Void).null).call
 end
-fun glBeginOcclusionQueryNV(id : UInt32) : Void
+fun glBeginOcclusionQueryNV(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(32, "glBeginOcclusionQueryNV"), Pointer(Void).null).call(id)
 end
-fun glBeginPerfMonitorAMD(monitor : UInt32) : Void
+fun glBeginPerfMonitorAMD(monitor : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(33, "glBeginPerfMonitorAMD"), Pointer(Void).null).call(monitor)
 end
-fun glBeginPerfQueryINTEL(query_handle : UInt32) : Void
+fun glBeginPerfQueryINTEL(query_handle : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(34, "glBeginPerfQueryINTEL"), Pointer(Void).null).call(query_handle)
 end
-fun glBeginQuery(target : UInt32, id : UInt32) : Void
+fun glBeginQuery(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(35, "glBeginQuery"), Pointer(Void).null).call(target, id)
 end
-fun glBeginQueryARB(target : UInt32, id : UInt32) : Void
+fun glBeginQueryARB(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(36, "glBeginQueryARB"), Pointer(Void).null).call(target, id)
 end
-fun glBeginQueryEXT(target : UInt32, id : UInt32) : Void
+fun glBeginQueryEXT(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(37, "glBeginQueryEXT"), Pointer(Void).null).call(target, id)
 end
-fun glBeginQueryIndexed(target : UInt32, index : UInt32, id : UInt32) : Void
+fun glBeginQueryIndexed(target : UInt32, index : UInt32, id : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(38, "glBeginQueryIndexed"), Pointer(Void).null).call(target, index, id)
 end
-fun glBeginTransformFeedback(primitive_mode : UInt32) : Void
+fun glBeginTransformFeedback(primitive_mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(39, "glBeginTransformFeedback"), Pointer(Void).null).call(primitive_mode)
 end
-fun glBeginTransformFeedbackEXT(primitive_mode : UInt32) : Void
+fun glBeginTransformFeedbackEXT(primitive_mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(40, "glBeginTransformFeedbackEXT"), Pointer(Void).null).call(primitive_mode)
 end
-fun glBeginTransformFeedbackNV(primitive_mode : UInt32) : Void
+fun glBeginTransformFeedbackNV(primitive_mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(41, "glBeginTransformFeedbackNV"), Pointer(Void).null).call(primitive_mode)
 end
-fun glBeginVertexShaderEXT : Void
+fun glBeginVertexShaderEXT
   Proc(Nil).new(GL::Loader.command(42, "glBeginVertexShaderEXT"), Pointer(Void).null).call
 end
-fun glBeginVideoCaptureNV(video_capture_slot : UInt32) : Void
+fun glBeginVideoCaptureNV(video_capture_slot : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(43, "glBeginVideoCaptureNV"), Pointer(Void).null).call(video_capture_slot)
 end
-fun glBindAttribLocation(program : UInt32, index : UInt32, name : Pointer(UInt8)) : Void
+fun glBindAttribLocation(program : UInt32, index : UInt32, name : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(44, "glBindAttribLocation"), Pointer(Void).null).call(program, index, name)
 end
-fun glBindAttribLocationARB(program_obj : LibGL::HandleARB, index : UInt32, name : Pointer(UInt8)) : Void
+fun glBindAttribLocationARB(program_obj : LibGL::HandleARB, index : UInt32, name : Pointer(UInt8))
   Proc(LibGL::HandleARB, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(45, "glBindAttribLocationARB"), Pointer(Void).null).call(program_obj, index, name)
 end
-fun glBindBuffer(target : UInt32, buffer : UInt32) : Void
+fun glBindBuffer(target : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(46, "glBindBuffer"), Pointer(Void).null).call(target, buffer)
 end
-fun glBindBufferARB(target : UInt32, buffer : UInt32) : Void
+fun glBindBufferARB(target : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(47, "glBindBufferARB"), Pointer(Void).null).call(target, buffer)
 end
-fun glBindBufferBase(target : UInt32, index : UInt32, buffer : UInt32) : Void
+fun glBindBufferBase(target : UInt32, index : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(48, "glBindBufferBase"), Pointer(Void).null).call(target, index, buffer)
 end
-fun glBindBufferBaseEXT(target : UInt32, index : UInt32, buffer : UInt32) : Void
+fun glBindBufferBaseEXT(target : UInt32, index : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(49, "glBindBufferBaseEXT"), Pointer(Void).null).call(target, index, buffer)
 end
-fun glBindBufferBaseNV(target : UInt32, index : UInt32, buffer : UInt32) : Void
+fun glBindBufferBaseNV(target : UInt32, index : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(50, "glBindBufferBaseNV"), Pointer(Void).null).call(target, index, buffer)
 end
-fun glBindBufferOffsetEXT(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr) : Void
+fun glBindBufferOffsetEXT(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(51, "glBindBufferOffsetEXT"), Pointer(Void).null).call(target, index, buffer, offset)
 end
-fun glBindBufferOffsetNV(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr) : Void
+fun glBindBufferOffsetNV(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(52, "glBindBufferOffsetNV"), Pointer(Void).null).call(target, index, buffer, offset)
 end
-fun glBindBufferRange(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glBindBufferRange(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(53, "glBindBufferRange"), Pointer(Void).null).call(target, index, buffer, offset, size)
 end
-fun glBindBufferRangeEXT(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glBindBufferRangeEXT(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(54, "glBindBufferRangeEXT"), Pointer(Void).null).call(target, index, buffer, offset, size)
 end
-fun glBindBufferRangeNV(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glBindBufferRangeNV(target : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(55, "glBindBufferRangeNV"), Pointer(Void).null).call(target, index, buffer, offset, size)
 end
-fun glBindBuffersBase(target : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32)) : Void
+fun glBindBuffersBase(target : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(56, "glBindBuffersBase"), Pointer(Void).null).call(target, first, count, buffers)
 end
-fun glBindBuffersRange(target : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), sizes : Pointer(LibGL::IntPtr)) : Void
+fun glBindBuffersRange(target : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), sizes : Pointer(LibGL::IntPtr))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(LibGL::IntPtr), Nil).new(GL::Loader.command(57, "glBindBuffersRange"), Pointer(Void).null).call(target, first, count, buffers, offsets, sizes)
 end
-fun glBindFragDataLocation(program : UInt32, color : UInt32, name : Pointer(UInt8)) : Void
+fun glBindFragDataLocation(program : UInt32, color : UInt32, name : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(58, "glBindFragDataLocation"), Pointer(Void).null).call(program, color, name)
 end
-fun glBindFragDataLocationEXT(program : UInt32, color : UInt32, name : Pointer(UInt8)) : Void
+fun glBindFragDataLocationEXT(program : UInt32, color : UInt32, name : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(59, "glBindFragDataLocationEXT"), Pointer(Void).null).call(program, color, name)
 end
-fun glBindFragDataLocationIndexed(program : UInt32, color_number : UInt32, index : UInt32, name : Pointer(UInt8)) : Void
+fun glBindFragDataLocationIndexed(program : UInt32, color_number : UInt32, index : UInt32, name : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(60, "glBindFragDataLocationIndexed"), Pointer(Void).null).call(program, color_number, index, name)
 end
-fun glBindFragDataLocationIndexedEXT(program : UInt32, color_number : UInt32, index : UInt32, name : Pointer(UInt8)) : Void
+fun glBindFragDataLocationIndexedEXT(program : UInt32, color_number : UInt32, index : UInt32, name : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(61, "glBindFragDataLocationIndexedEXT"), Pointer(Void).null).call(program, color_number, index, name)
 end
-fun glBindFragmentShaderATI(id : UInt32) : Void
+fun glBindFragmentShaderATI(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(62, "glBindFragmentShaderATI"), Pointer(Void).null).call(id)
 end
-fun glBindFramebuffer(target : UInt32, framebuffer : UInt32) : Void
+fun glBindFramebuffer(target : UInt32, framebuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(63, "glBindFramebuffer"), Pointer(Void).null).call(target, framebuffer)
 end
-fun glBindFramebufferEXT(target : UInt32, framebuffer : UInt32) : Void
+fun glBindFramebufferEXT(target : UInt32, framebuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(64, "glBindFramebufferEXT"), Pointer(Void).null).call(target, framebuffer)
 end
-fun glBindFramebufferOES(target : UInt32, framebuffer : UInt32) : Void
+fun glBindFramebufferOES(target : UInt32, framebuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(65, "glBindFramebufferOES"), Pointer(Void).null).call(target, framebuffer)
 end
-fun glBindImageTexture(unit : UInt32, texture : UInt32, level : Int32, layered : UInt8, layer : Int32, access : UInt32, format : UInt32) : Void
+fun glBindImageTexture(unit : UInt32, texture : UInt32, level : Int32, layered : UInt8, layer : Int32, access : UInt32, format : UInt32)
   Proc(UInt32, UInt32, Int32, UInt8, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(66, "glBindImageTexture"), Pointer(Void).null).call(unit, texture, level, layered, layer, access, format)
 end
-fun glBindImageTextureEXT(index : UInt32, texture : UInt32, level : Int32, layered : UInt8, layer : Int32, access : UInt32, format : Int32) : Void
+fun glBindImageTextureEXT(index : UInt32, texture : UInt32, level : Int32, layered : UInt8, layer : Int32, access : UInt32, format : Int32)
   Proc(UInt32, UInt32, Int32, UInt8, Int32, UInt32, Int32, Nil).new(GL::Loader.command(67, "glBindImageTextureEXT"), Pointer(Void).null).call(index, texture, level, layered, layer, access, format)
 end
-fun glBindImageTextures(first : UInt32, count : Int32, textures : Pointer(UInt32)) : Void
+fun glBindImageTextures(first : UInt32, count : Int32, textures : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(68, "glBindImageTextures"), Pointer(Void).null).call(first, count, textures)
 end
 fun glBindLightParameterEXT(light : UInt32, value : UInt32) : UInt32
@@ -216,295 +216,295 @@ end
 fun glBindMaterialParameterEXT(face : UInt32, value : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32).new(GL::Loader.command(70, "glBindMaterialParameterEXT"), Pointer(Void).null).call(face, value)
 end
-fun glBindMultiTextureEXT(texunit : UInt32, target : UInt32, texture : UInt32) : Void
+fun glBindMultiTextureEXT(texunit : UInt32, target : UInt32, texture : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(71, "glBindMultiTextureEXT"), Pointer(Void).null).call(texunit, target, texture)
 end
 fun glBindParameterEXT(value : UInt32) : UInt32
   Proc(UInt32, UInt32).new(GL::Loader.command(72, "glBindParameterEXT"), Pointer(Void).null).call(value)
 end
-fun glBindProgramARB(target : UInt32, program : UInt32) : Void
+fun glBindProgramARB(target : UInt32, program : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(73, "glBindProgramARB"), Pointer(Void).null).call(target, program)
 end
-fun glBindProgramNV(target : UInt32, id : UInt32) : Void
+fun glBindProgramNV(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(74, "glBindProgramNV"), Pointer(Void).null).call(target, id)
 end
-fun glBindProgramPipeline(pipeline : UInt32) : Void
+fun glBindProgramPipeline(pipeline : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(75, "glBindProgramPipeline"), Pointer(Void).null).call(pipeline)
 end
-fun glBindProgramPipelineEXT(pipeline : UInt32) : Void
+fun glBindProgramPipelineEXT(pipeline : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(76, "glBindProgramPipelineEXT"), Pointer(Void).null).call(pipeline)
 end
-fun glBindRenderbuffer(target : UInt32, renderbuffer : UInt32) : Void
+fun glBindRenderbuffer(target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(77, "glBindRenderbuffer"), Pointer(Void).null).call(target, renderbuffer)
 end
-fun glBindRenderbufferEXT(target : UInt32, renderbuffer : UInt32) : Void
+fun glBindRenderbufferEXT(target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(78, "glBindRenderbufferEXT"), Pointer(Void).null).call(target, renderbuffer)
 end
-fun glBindRenderbufferOES(target : UInt32, renderbuffer : UInt32) : Void
+fun glBindRenderbufferOES(target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(79, "glBindRenderbufferOES"), Pointer(Void).null).call(target, renderbuffer)
 end
-fun glBindSampler(unit : UInt32, sampler : UInt32) : Void
+fun glBindSampler(unit : UInt32, sampler : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(80, "glBindSampler"), Pointer(Void).null).call(unit, sampler)
 end
-fun glBindSamplers(first : UInt32, count : Int32, samplers : Pointer(UInt32)) : Void
+fun glBindSamplers(first : UInt32, count : Int32, samplers : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(81, "glBindSamplers"), Pointer(Void).null).call(first, count, samplers)
 end
-fun glBindShadingRateImageNV(texture : UInt32) : Void
+fun glBindShadingRateImageNV(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(82, "glBindShadingRateImageNV"), Pointer(Void).null).call(texture)
 end
 fun glBindTexGenParameterEXT(unit : UInt32, coord : UInt32, value : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32, UInt32).new(GL::Loader.command(83, "glBindTexGenParameterEXT"), Pointer(Void).null).call(unit, coord, value)
 end
-fun glBindTextureEXT(target : UInt32, texture : UInt32) : Void
+fun glBindTextureEXT(target : UInt32, texture : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(84, "glBindTextureEXT"), Pointer(Void).null).call(target, texture)
 end
-fun glBindTextureUnit(unit : UInt32, texture : UInt32) : Void
+fun glBindTextureUnit(unit : UInt32, texture : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(85, "glBindTextureUnit"), Pointer(Void).null).call(unit, texture)
 end
 fun glBindTextureUnitParameterEXT(unit : UInt32, value : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32).new(GL::Loader.command(86, "glBindTextureUnitParameterEXT"), Pointer(Void).null).call(unit, value)
 end
-fun glBindTextures(first : UInt32, count : Int32, textures : Pointer(UInt32)) : Void
+fun glBindTextures(first : UInt32, count : Int32, textures : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(87, "glBindTextures"), Pointer(Void).null).call(first, count, textures)
 end
-fun glBindTransformFeedback(target : UInt32, id : UInt32) : Void
+fun glBindTransformFeedback(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(88, "glBindTransformFeedback"), Pointer(Void).null).call(target, id)
 end
-fun glBindTransformFeedbackNV(target : UInt32, id : UInt32) : Void
+fun glBindTransformFeedbackNV(target : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(89, "glBindTransformFeedbackNV"), Pointer(Void).null).call(target, id)
 end
-fun glBindVertexArray(array : UInt32) : Void
+fun glBindVertexArray(array : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(90, "glBindVertexArray"), Pointer(Void).null).call(array)
 end
-fun glBindVertexArrayAPPLE(array : UInt32) : Void
+fun glBindVertexArrayAPPLE(array : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(91, "glBindVertexArrayAPPLE"), Pointer(Void).null).call(array)
 end
-fun glBindVertexArrayOES(array : UInt32) : Void
+fun glBindVertexArrayOES(array : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(92, "glBindVertexArrayOES"), Pointer(Void).null).call(array)
 end
-fun glBindVertexBuffer(bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32) : Void
+fun glBindVertexBuffer(bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32)
   Proc(UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(GL::Loader.command(93, "glBindVertexBuffer"), Pointer(Void).null).call(bindingindex, buffer, offset, stride)
 end
-fun glBindVertexBuffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32)) : Void
+fun glBindVertexBuffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(Int32), Nil).new(GL::Loader.command(94, "glBindVertexBuffers"), Pointer(Void).null).call(first, count, buffers, offsets, strides)
 end
-fun glBindVertexShaderEXT(id : UInt32) : Void
+fun glBindVertexShaderEXT(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(95, "glBindVertexShaderEXT"), Pointer(Void).null).call(id)
 end
-fun glBindVideoCaptureStreamBufferNV(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, offset : LibGL::IntPtr) : Void
+fun glBindVideoCaptureStreamBufferNV(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(96, "glBindVideoCaptureStreamBufferNV"), Pointer(Void).null).call(video_capture_slot, stream, frame_region, offset)
 end
-fun glBindVideoCaptureStreamTextureNV(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, target : UInt32, texture : UInt32) : Void
+fun glBindVideoCaptureStreamTextureNV(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, target : UInt32, texture : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(97, "glBindVideoCaptureStreamTextureNV"), Pointer(Void).null).call(video_capture_slot, stream, frame_region, target, texture)
 end
-fun glBinormal3bEXT(bx : Int8, by : Int8, bz : Int8) : Void
+fun glBinormal3bEXT(bx : Int8, by : Int8, bz : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(98, "glBinormal3bEXT"), Pointer(Void).null).call(bx, by, bz)
 end
-fun glBinormal3bvEXT(v : Pointer(Int8)) : Void
+fun glBinormal3bvEXT(v : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(99, "glBinormal3bvEXT"), Pointer(Void).null).call(v)
 end
-fun glBinormal3dEXT(bx : Float64, by : Float64, bz : Float64) : Void
+fun glBinormal3dEXT(bx : Float64, by : Float64, bz : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(100, "glBinormal3dEXT"), Pointer(Void).null).call(bx, by, bz)
 end
-fun glBinormal3dvEXT(v : Pointer(Float64)) : Void
+fun glBinormal3dvEXT(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(101, "glBinormal3dvEXT"), Pointer(Void).null).call(v)
 end
-fun glBinormal3fEXT(bx : Float32, by : Float32, bz : Float32) : Void
+fun glBinormal3fEXT(bx : Float32, by : Float32, bz : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(102, "glBinormal3fEXT"), Pointer(Void).null).call(bx, by, bz)
 end
-fun glBinormal3fvEXT(v : Pointer(Float32)) : Void
+fun glBinormal3fvEXT(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(103, "glBinormal3fvEXT"), Pointer(Void).null).call(v)
 end
-fun glBinormal3iEXT(bx : Int32, by : Int32, bz : Int32) : Void
+fun glBinormal3iEXT(bx : Int32, by : Int32, bz : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(104, "glBinormal3iEXT"), Pointer(Void).null).call(bx, by, bz)
 end
-fun glBinormal3ivEXT(v : Pointer(Int32)) : Void
+fun glBinormal3ivEXT(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(105, "glBinormal3ivEXT"), Pointer(Void).null).call(v)
 end
-fun glBinormal3sEXT(bx : Int16, by : Int16, bz : Int16) : Void
+fun glBinormal3sEXT(bx : Int16, by : Int16, bz : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(106, "glBinormal3sEXT"), Pointer(Void).null).call(bx, by, bz)
 end
-fun glBinormal3svEXT(v : Pointer(Int16)) : Void
+fun glBinormal3svEXT(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(107, "glBinormal3svEXT"), Pointer(Void).null).call(v)
 end
-fun glBinormalPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glBinormalPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(108, "glBinormalPointerEXT"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glBitmapxOES(width : Int32, height : Int32, xorig : Int32, yorig : Int32, xmove : Int32, ymove : Int32, bitmap : Pointer(UInt8)) : Void
+fun glBitmapxOES(width : Int32, height : Int32, xorig : Int32, yorig : Int32, xmove : Int32, ymove : Int32, bitmap : Pointer(UInt8))
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(109, "glBitmapxOES"), Pointer(Void).null).call(width, height, xorig, yorig, xmove, ymove, bitmap)
 end
-fun glBlendBarrier : Void
+fun glBlendBarrier
   Proc(Nil).new(GL::Loader.command(110, "glBlendBarrier"), Pointer(Void).null).call
 end
-fun glBlendBarrierKHR : Void
+fun glBlendBarrierKHR
   Proc(Nil).new(GL::Loader.command(111, "glBlendBarrierKHR"), Pointer(Void).null).call
 end
-fun glBlendBarrierNV : Void
+fun glBlendBarrierNV
   Proc(Nil).new(GL::Loader.command(112, "glBlendBarrierNV"), Pointer(Void).null).call
 end
-fun glBlendColor(red : Float32, green : Float32, blue : Float32, alpha : Float32) : Void
+fun glBlendColor(red : Float32, green : Float32, blue : Float32, alpha : Float32)
   Proc(Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(113, "glBlendColor"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glBlendColorEXT(red : Float32, green : Float32, blue : Float32, alpha : Float32) : Void
+fun glBlendColorEXT(red : Float32, green : Float32, blue : Float32, alpha : Float32)
   Proc(Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(114, "glBlendColorEXT"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glBlendColorxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glBlendColorxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(115, "glBlendColorxOES"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glBlendEquation(mode : UInt32) : Void
+fun glBlendEquation(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(116, "glBlendEquation"), Pointer(Void).null).call(mode)
 end
-fun glBlendEquationEXT(mode : UInt32) : Void
+fun glBlendEquationEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(117, "glBlendEquationEXT"), Pointer(Void).null).call(mode)
 end
-fun glBlendEquationIndexedAMD(buf : UInt32, mode : UInt32) : Void
+fun glBlendEquationIndexedAMD(buf : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(118, "glBlendEquationIndexedAMD"), Pointer(Void).null).call(buf, mode)
 end
-fun glBlendEquationOES(mode : UInt32) : Void
+fun glBlendEquationOES(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(119, "glBlendEquationOES"), Pointer(Void).null).call(mode)
 end
-fun glBlendEquationSeparate(mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparate(mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(120, "glBlendEquationSeparate"), Pointer(Void).null).call(mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateEXT(mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateEXT(mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(121, "glBlendEquationSeparateEXT"), Pointer(Void).null).call(mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateIndexedAMD(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateIndexedAMD(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(122, "glBlendEquationSeparateIndexedAMD"), Pointer(Void).null).call(buf, mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateOES(mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateOES(mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(123, "glBlendEquationSeparateOES"), Pointer(Void).null).call(mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparatei(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparatei(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(124, "glBlendEquationSeparatei"), Pointer(Void).null).call(buf, mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateiARB(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateiARB(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(125, "glBlendEquationSeparateiARB"), Pointer(Void).null).call(buf, mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateiEXT(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateiEXT(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(126, "glBlendEquationSeparateiEXT"), Pointer(Void).null).call(buf, mode_rgb, mode_alpha)
 end
-fun glBlendEquationSeparateiOES(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32) : Void
+fun glBlendEquationSeparateiOES(buf : UInt32, mode_rgb : UInt32, mode_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(127, "glBlendEquationSeparateiOES"), Pointer(Void).null).call(buf, mode_rgb, mode_alpha)
 end
-fun glBlendEquationi(buf : UInt32, mode : UInt32) : Void
+fun glBlendEquationi(buf : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(128, "glBlendEquationi"), Pointer(Void).null).call(buf, mode)
 end
-fun glBlendEquationiARB(buf : UInt32, mode : UInt32) : Void
+fun glBlendEquationiARB(buf : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(129, "glBlendEquationiARB"), Pointer(Void).null).call(buf, mode)
 end
-fun glBlendEquationiEXT(buf : UInt32, mode : UInt32) : Void
+fun glBlendEquationiEXT(buf : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(130, "glBlendEquationiEXT"), Pointer(Void).null).call(buf, mode)
 end
-fun glBlendEquationiOES(buf : UInt32, mode : UInt32) : Void
+fun glBlendEquationiOES(buf : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(131, "glBlendEquationiOES"), Pointer(Void).null).call(buf, mode)
 end
-fun glBlendFuncIndexedAMD(buf : UInt32, src : UInt32, dst : UInt32) : Void
+fun glBlendFuncIndexedAMD(buf : UInt32, src : UInt32, dst : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(132, "glBlendFuncIndexedAMD"), Pointer(Void).null).call(buf, src, dst)
 end
-fun glBlendFuncSeparate(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32) : Void
+fun glBlendFuncSeparate(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(133, "glBlendFuncSeparate"), Pointer(Void).null).call(sfactor_rgb, dfactor_rgb, sfactor_alpha, dfactor_alpha)
 end
-fun glBlendFuncSeparateEXT(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32) : Void
+fun glBlendFuncSeparateEXT(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(134, "glBlendFuncSeparateEXT"), Pointer(Void).null).call(sfactor_rgb, dfactor_rgb, sfactor_alpha, dfactor_alpha)
 end
-fun glBlendFuncSeparateINGR(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32) : Void
+fun glBlendFuncSeparateINGR(sfactor_rgb : UInt32, dfactor_rgb : UInt32, sfactor_alpha : UInt32, dfactor_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(135, "glBlendFuncSeparateINGR"), Pointer(Void).null).call(sfactor_rgb, dfactor_rgb, sfactor_alpha, dfactor_alpha)
 end
-fun glBlendFuncSeparateIndexedAMD(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparateIndexedAMD(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(136, "glBlendFuncSeparateIndexedAMD"), Pointer(Void).null).call(buf, src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFuncSeparateOES(src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparateOES(src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(137, "glBlendFuncSeparateOES"), Pointer(Void).null).call(src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFuncSeparatei(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparatei(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(138, "glBlendFuncSeparatei"), Pointer(Void).null).call(buf, src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFuncSeparateiARB(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparateiARB(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(139, "glBlendFuncSeparateiARB"), Pointer(Void).null).call(buf, src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFuncSeparateiEXT(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparateiEXT(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(140, "glBlendFuncSeparateiEXT"), Pointer(Void).null).call(buf, src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFuncSeparateiOES(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32) : Void
+fun glBlendFuncSeparateiOES(buf : UInt32, src_rgb : UInt32, dst_rgb : UInt32, src_alpha : UInt32, dst_alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(141, "glBlendFuncSeparateiOES"), Pointer(Void).null).call(buf, src_rgb, dst_rgb, src_alpha, dst_alpha)
 end
-fun glBlendFunci(buf : UInt32, src : UInt32, dst : UInt32) : Void
+fun glBlendFunci(buf : UInt32, src : UInt32, dst : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(142, "glBlendFunci"), Pointer(Void).null).call(buf, src, dst)
 end
-fun glBlendFunciARB(buf : UInt32, src : UInt32, dst : UInt32) : Void
+fun glBlendFunciARB(buf : UInt32, src : UInt32, dst : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(143, "glBlendFunciARB"), Pointer(Void).null).call(buf, src, dst)
 end
-fun glBlendFunciEXT(buf : UInt32, src : UInt32, dst : UInt32) : Void
+fun glBlendFunciEXT(buf : UInt32, src : UInt32, dst : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(144, "glBlendFunciEXT"), Pointer(Void).null).call(buf, src, dst)
 end
-fun glBlendFunciOES(buf : UInt32, src : UInt32, dst : UInt32) : Void
+fun glBlendFunciOES(buf : UInt32, src : UInt32, dst : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(145, "glBlendFunciOES"), Pointer(Void).null).call(buf, src, dst)
 end
-fun glBlendParameteriNV(pname : UInt32, value : Int32) : Void
+fun glBlendParameteriNV(pname : UInt32, value : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(146, "glBlendParameteriNV"), Pointer(Void).null).call(pname, value)
 end
-fun glBlitFramebuffer(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebuffer(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(147, "glBlitFramebuffer"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBlitFramebufferANGLE(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebufferANGLE(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(148, "glBlitFramebufferANGLE"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBlitFramebufferEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebufferEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(149, "glBlitFramebufferEXT"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBlitFramebufferLayerEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, src_layer : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, dst_layer : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebufferLayerEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, src_layer : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, dst_layer : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(150, "glBlitFramebufferLayerEXT"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, src_layer, dst_x0, dst_y0, dst_x1, dst_y1, dst_layer, mask, filter)
 end
-fun glBlitFramebufferLayersEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebufferLayersEXT(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(151, "glBlitFramebufferLayersEXT"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBlitFramebufferNV(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitFramebufferNV(src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(152, "glBlitFramebufferNV"), Pointer(Void).null).call(src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBlitNamedFramebuffer(read_framebuffer : UInt32, draw_framebuffer : UInt32, src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glBlitNamedFramebuffer(read_framebuffer : UInt32, draw_framebuffer : UInt32, src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(153, "glBlitNamedFramebuffer"), Pointer(Void).null).call(read_framebuffer, draw_framebuffer, src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glBufferAddressRangeNV(pname : UInt32, index : UInt32, address : UInt64, length : LibGL::IntPtr) : Void
+fun glBufferAddressRangeNV(pname : UInt32, index : UInt32, address : UInt64, length : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt64, LibGL::IntPtr, Nil).new(GL::Loader.command(154, "glBufferAddressRangeNV"), Pointer(Void).null).call(pname, index, address, length)
 end
-fun glBufferAttachMemoryNV(target : UInt32, memory : UInt32, offset : UInt64) : Void
+fun glBufferAttachMemoryNV(target : UInt32, memory : UInt32, offset : UInt64)
   Proc(UInt32, UInt32, UInt64, Nil).new(GL::Loader.command(155, "glBufferAttachMemoryNV"), Pointer(Void).null).call(target, memory, offset)
 end
-fun glBufferData(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32) : Void
+fun glBufferData(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(156, "glBufferData"), Pointer(Void).null).call(target, size, data, usage)
 end
-fun glBufferDataARB(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32) : Void
+fun glBufferDataARB(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(157, "glBufferDataARB"), Pointer(Void).null).call(target, size, data, usage)
 end
-fun glBufferPageCommitmentARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Void
+fun glBufferPageCommitmentARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(GL::Loader.command(158, "glBufferPageCommitmentARB"), Pointer(Void).null).call(target, offset, size, commit)
 end
-fun glBufferPageCommitmentMemNV(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Void
+fun glBufferPageCommitmentMemNV(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt64, UInt8, Nil).new(GL::Loader.command(159, "glBufferPageCommitmentMemNV"), Pointer(Void).null).call(target, offset, size, memory, mem_offset, commit)
 end
-fun glBufferParameteriAPPLE(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glBufferParameteriAPPLE(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(160, "glBufferParameteriAPPLE"), Pointer(Void).null).call(target, pname, param)
 end
-fun glBufferStorage(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32) : Void
+fun glBufferStorage(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(161, "glBufferStorage"), Pointer(Void).null).call(target, size, data, flags)
 end
-fun glBufferStorageEXT(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32) : Void
+fun glBufferStorageEXT(target : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(162, "glBufferStorageEXT"), Pointer(Void).null).call(target, size, data, flags)
 end
-fun glBufferStorageExternalEXT(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : UInt32) : Void
+fun glBufferStorageExternalEXT(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(163, "glBufferStorageExternalEXT"), Pointer(Void).null).call(target, offset, size, client_buffer, flags)
 end
-fun glBufferStorageMemEXT(target : UInt32, size : LibGL::IntPtr, memory : UInt32, offset : UInt64) : Void
+fun glBufferStorageMemEXT(target : UInt32, size : LibGL::IntPtr, memory : UInt32, offset : UInt64)
   Proc(UInt32, LibGL::IntPtr, UInt32, UInt64, Nil).new(GL::Loader.command(164, "glBufferStorageMemEXT"), Pointer(Void).null).call(target, size, memory, offset)
 end
-fun glBufferSubData(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glBufferSubData(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(165, "glBufferSubData"), Pointer(Void).null).call(target, offset, size, data)
 end
-fun glBufferSubDataARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glBufferSubDataARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(166, "glBufferSubDataARB"), Pointer(Void).null).call(target, offset, size, data)
 end
-fun glCallCommandListNV(list : UInt32) : Void
+fun glCallCommandListNV(list : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(167, "glCallCommandListNV"), Pointer(Void).null).call(list)
 end
 fun glCheckFramebufferStatus(target : UInt32) : UInt32
@@ -522,112 +522,112 @@ end
 fun glCheckNamedFramebufferStatusEXT(framebuffer : UInt32, target : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32).new(GL::Loader.command(172, "glCheckNamedFramebufferStatusEXT"), Pointer(Void).null).call(framebuffer, target)
 end
-fun glClampColor(target : UInt32, clamp : UInt32) : Void
+fun glClampColor(target : UInt32, clamp : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(173, "glClampColor"), Pointer(Void).null).call(target, clamp)
 end
-fun glClampColorARB(target : UInt32, clamp : UInt32) : Void
+fun glClampColorARB(target : UInt32, clamp : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(174, "glClampColorARB"), Pointer(Void).null).call(target, clamp)
 end
-fun glClearAccumxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glClearAccumxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(175, "glClearAccumxOES"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glClearBufferData(target : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearBufferData(target : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(176, "glClearBufferData"), Pointer(Void).null).call(target, internalformat, format, type_, data)
 end
-fun glClearBufferSubData(target : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearBufferSubData(target : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(177, "glClearBufferSubData"), Pointer(Void).null).call(target, internalformat, offset, size, format, type_, data)
 end
-fun glClearBufferfi(buffer : UInt32, drawbuffer : Int32, depth : Float32, stencil : Int32) : Void
+fun glClearBufferfi(buffer : UInt32, drawbuffer : Int32, depth : Float32, stencil : Int32)
   Proc(UInt32, Int32, Float32, Int32, Nil).new(GL::Loader.command(178, "glClearBufferfi"), Pointer(Void).null).call(buffer, drawbuffer, depth, stencil)
 end
-fun glClearBufferfv(buffer : UInt32, drawbuffer : Int32, value : Pointer(Float32)) : Void
+fun glClearBufferfv(buffer : UInt32, drawbuffer : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(179, "glClearBufferfv"), Pointer(Void).null).call(buffer, drawbuffer, value)
 end
-fun glClearBufferiv(buffer : UInt32, drawbuffer : Int32, value : Pointer(Int32)) : Void
+fun glClearBufferiv(buffer : UInt32, drawbuffer : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(180, "glClearBufferiv"), Pointer(Void).null).call(buffer, drawbuffer, value)
 end
-fun glClearBufferuiv(buffer : UInt32, drawbuffer : Int32, value : Pointer(UInt32)) : Void
+fun glClearBufferuiv(buffer : UInt32, drawbuffer : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(181, "glClearBufferuiv"), Pointer(Void).null).call(buffer, drawbuffer, value)
 end
-fun glClearColorIiEXT(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glClearColorIiEXT(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(182, "glClearColorIiEXT"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glClearColorIuiEXT(red : UInt32, green : UInt32, blue : UInt32, alpha : UInt32) : Void
+fun glClearColorIuiEXT(red : UInt32, green : UInt32, blue : UInt32, alpha : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(183, "glClearColorIuiEXT"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glClearColorx(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glClearColorx(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(184, "glClearColorx"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glClearColorxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glClearColorxOES(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(185, "glClearColorxOES"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glClearDepthdNV(depth : Float64) : Void
+fun glClearDepthdNV(depth : Float64)
   Proc(Float64, Nil).new(GL::Loader.command(186, "glClearDepthdNV"), Pointer(Void).null).call(depth)
 end
-fun glClearDepthf(d : Float32) : Void
+fun glClearDepthf(d : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(187, "glClearDepthf"), Pointer(Void).null).call(d)
 end
-fun glClearDepthfOES(depth : Float32) : Void
+fun glClearDepthfOES(depth : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(188, "glClearDepthfOES"), Pointer(Void).null).call(depth)
 end
-fun glClearDepthx(depth : Int32) : Void
+fun glClearDepthx(depth : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(189, "glClearDepthx"), Pointer(Void).null).call(depth)
 end
-fun glClearDepthxOES(depth : Int32) : Void
+fun glClearDepthxOES(depth : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(190, "glClearDepthxOES"), Pointer(Void).null).call(depth)
 end
-fun glClearNamedBufferData(buffer : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearNamedBufferData(buffer : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(191, "glClearNamedBufferData"), Pointer(Void).null).call(buffer, internalformat, format, type_, data)
 end
-fun glClearNamedBufferDataEXT(buffer : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearNamedBufferDataEXT(buffer : UInt32, internalformat : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(192, "glClearNamedBufferDataEXT"), Pointer(Void).null).call(buffer, internalformat, format, type_, data)
 end
-fun glClearNamedBufferSubData(buffer : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearNamedBufferSubData(buffer : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(193, "glClearNamedBufferSubData"), Pointer(Void).null).call(buffer, internalformat, offset, size, format, type_, data)
 end
-fun glClearNamedBufferSubDataEXT(buffer : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearNamedBufferSubDataEXT(buffer : UInt32, internalformat : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(194, "glClearNamedBufferSubDataEXT"), Pointer(Void).null).call(buffer, internalformat, offset, size, format, type_, data)
 end
-fun glClearNamedFramebufferfi(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, depth : Float32, stencil : Int32) : Void
+fun glClearNamedFramebufferfi(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, depth : Float32, stencil : Int32)
   Proc(UInt32, UInt32, Int32, Float32, Int32, Nil).new(GL::Loader.command(195, "glClearNamedFramebufferfi"), Pointer(Void).null).call(framebuffer, buffer, drawbuffer, depth, stencil)
 end
-fun glClearNamedFramebufferfv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(Float32)) : Void
+fun glClearNamedFramebufferfv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(196, "glClearNamedFramebufferfv"), Pointer(Void).null).call(framebuffer, buffer, drawbuffer, value)
 end
-fun glClearNamedFramebufferiv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(Int32)) : Void
+fun glClearNamedFramebufferiv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(197, "glClearNamedFramebufferiv"), Pointer(Void).null).call(framebuffer, buffer, drawbuffer, value)
 end
-fun glClearNamedFramebufferuiv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(UInt32)) : Void
+fun glClearNamedFramebufferuiv(framebuffer : UInt32, buffer : UInt32, drawbuffer : Int32, value : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(198, "glClearNamedFramebufferuiv"), Pointer(Void).null).call(framebuffer, buffer, drawbuffer, value)
 end
-fun glClearPixelLocalStorageuiEXT(offset : Int32, n : Int32, values : Pointer(UInt32)) : Void
+fun glClearPixelLocalStorageuiEXT(offset : Int32, n : Int32, values : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(199, "glClearPixelLocalStorageuiEXT"), Pointer(Void).null).call(offset, n, values)
 end
-fun glClearTexImage(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearTexImage(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(200, "glClearTexImage"), Pointer(Void).null).call(texture, level, format, type_, data)
 end
-fun glClearTexImageEXT(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearTexImageEXT(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(201, "glClearTexImageEXT"), Pointer(Void).null).call(texture, level, format, type_, data)
 end
-fun glClearTexSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearTexSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(202, "glClearTexSubImage"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, data)
 end
-fun glClearTexSubImageEXT(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glClearTexSubImageEXT(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(203, "glClearTexSubImageEXT"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, data)
 end
-fun glClientActiveTexture(texture : UInt32) : Void
+fun glClientActiveTexture(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(204, "glClientActiveTexture"), Pointer(Void).null).call(texture)
 end
-fun glClientActiveTextureARB(texture : UInt32) : Void
+fun glClientActiveTextureARB(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(205, "glClientActiveTextureARB"), Pointer(Void).null).call(texture)
 end
-fun glClientActiveVertexStreamATI(stream : UInt32) : Void
+fun glClientActiveVertexStreamATI(stream : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(206, "glClientActiveVertexStreamATI"), Pointer(Void).null).call(stream)
 end
-fun glClientAttribDefaultEXT(mask : UInt32) : Void
+fun glClientAttribDefaultEXT(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(207, "glClientAttribDefaultEXT"), Pointer(Void).null).call(mask)
 end
-fun glClientWaitSemaphoreui64NVX(fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64)) : Void
+fun glClientWaitSemaphoreui64NVX(fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64))
   Proc(Int32, Pointer(UInt32), Pointer(UInt64), Nil).new(GL::Loader.command(208, "glClientWaitSemaphoreui64NVX"), Pointer(Void).null).call(fence_object_count, semaphore_array, fence_value_array)
 end
 fun glClientWaitSync(sync : Pointer(Void), flags : UInt32, timeout : UInt64) : UInt32
@@ -636,472 +636,472 @@ end
 fun glClientWaitSyncAPPLE(sync : Pointer(Void), flags : UInt32, timeout : UInt64) : UInt32
   Proc(Pointer(Void), UInt32, UInt64, UInt32).new(GL::Loader.command(210, "glClientWaitSyncAPPLE"), Pointer(Void).null).call(sync, flags, timeout)
 end
-fun glClipControl(origin : UInt32, depth : UInt32) : Void
+fun glClipControl(origin : UInt32, depth : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(211, "glClipControl"), Pointer(Void).null).call(origin, depth)
 end
-fun glClipControlEXT(origin : UInt32, depth : UInt32) : Void
+fun glClipControlEXT(origin : UInt32, depth : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(212, "glClipControlEXT"), Pointer(Void).null).call(origin, depth)
 end
-fun glClipPlanef(p : UInt32, eqn : Pointer(Float32)) : Void
+fun glClipPlanef(p : UInt32, eqn : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(213, "glClipPlanef"), Pointer(Void).null).call(p, eqn)
 end
-fun glClipPlanefIMG(p : UInt32, eqn : Pointer(Float32)) : Void
+fun glClipPlanefIMG(p : UInt32, eqn : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(214, "glClipPlanefIMG"), Pointer(Void).null).call(p, eqn)
 end
-fun glClipPlanefOES(plane : UInt32, equation : Pointer(Float32)) : Void
+fun glClipPlanefOES(plane : UInt32, equation : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(215, "glClipPlanefOES"), Pointer(Void).null).call(plane, equation)
 end
-fun glClipPlanex(plane : UInt32, equation : Pointer(Int32)) : Void
+fun glClipPlanex(plane : UInt32, equation : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(216, "glClipPlanex"), Pointer(Void).null).call(plane, equation)
 end
-fun glClipPlanexIMG(p : UInt32, eqn : Pointer(Int32)) : Void
+fun glClipPlanexIMG(p : UInt32, eqn : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(217, "glClipPlanexIMG"), Pointer(Void).null).call(p, eqn)
 end
-fun glClipPlanexOES(plane : UInt32, equation : Pointer(Int32)) : Void
+fun glClipPlanexOES(plane : UInt32, equation : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(218, "glClipPlanexOES"), Pointer(Void).null).call(plane, equation)
 end
-fun glColor3fVertex3fSUN(r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glColor3fVertex3fSUN(r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(219, "glColor3fVertex3fSUN"), Pointer(Void).null).call(r, g, b, x, y, z)
 end
-fun glColor3fVertex3fvSUN(c : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glColor3fVertex3fvSUN(c : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(220, "glColor3fVertex3fvSUN"), Pointer(Void).null).call(c, v)
 end
-fun glColor3hNV(red : UInt16, green : UInt16, blue : UInt16) : Void
+fun glColor3hNV(red : UInt16, green : UInt16, blue : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(221, "glColor3hNV"), Pointer(Void).null).call(red, green, blue)
 end
-fun glColor3hvNV(v : Pointer(UInt16)) : Void
+fun glColor3hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(222, "glColor3hvNV"), Pointer(Void).null).call(v)
 end
-fun glColor3xOES(red : Int32, green : Int32, blue : Int32) : Void
+fun glColor3xOES(red : Int32, green : Int32, blue : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(223, "glColor3xOES"), Pointer(Void).null).call(red, green, blue)
 end
-fun glColor3xvOES(components : Pointer(Int32)) : Void
+fun glColor3xvOES(components : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(224, "glColor3xvOES"), Pointer(Void).null).call(components)
 end
-fun glColor4fNormal3fVertex3fSUN(r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glColor4fNormal3fVertex3fSUN(r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(225, "glColor4fNormal3fVertex3fSUN"), Pointer(Void).null).call(r, g, b, a, nx, ny, nz, x, y, z)
 end
-fun glColor4fNormal3fVertex3fvSUN(c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glColor4fNormal3fVertex3fvSUN(c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(226, "glColor4fNormal3fVertex3fvSUN"), Pointer(Void).null).call(c, n, v)
 end
-fun glColor4hNV(red : UInt16, green : UInt16, blue : UInt16, alpha : UInt16) : Void
+fun glColor4hNV(red : UInt16, green : UInt16, blue : UInt16, alpha : UInt16)
   Proc(UInt16, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(227, "glColor4hNV"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glColor4hvNV(v : Pointer(UInt16)) : Void
+fun glColor4hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(228, "glColor4hvNV"), Pointer(Void).null).call(v)
 end
-fun glColor4ubVertex2fSUN(r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32) : Void
+fun glColor4ubVertex2fSUN(r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32)
   Proc(UInt8, UInt8, UInt8, UInt8, Float32, Float32, Nil).new(GL::Loader.command(229, "glColor4ubVertex2fSUN"), Pointer(Void).null).call(r, g, b, a, x, y)
 end
-fun glColor4ubVertex2fvSUN(c : Pointer(UInt8), v : Pointer(Float32)) : Void
+fun glColor4ubVertex2fvSUN(c : Pointer(UInt8), v : Pointer(Float32))
   Proc(Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(230, "glColor4ubVertex2fvSUN"), Pointer(Void).null).call(c, v)
 end
-fun glColor4ubVertex3fSUN(r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32) : Void
+fun glColor4ubVertex3fSUN(r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32)
   Proc(UInt8, UInt8, UInt8, UInt8, Float32, Float32, Float32, Nil).new(GL::Loader.command(231, "glColor4ubVertex3fSUN"), Pointer(Void).null).call(r, g, b, a, x, y, z)
 end
-fun glColor4ubVertex3fvSUN(c : Pointer(UInt8), v : Pointer(Float32)) : Void
+fun glColor4ubVertex3fvSUN(c : Pointer(UInt8), v : Pointer(Float32))
   Proc(Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(232, "glColor4ubVertex3fvSUN"), Pointer(Void).null).call(c, v)
 end
-fun glColor4x(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glColor4x(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(233, "glColor4x"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glColor4xOES(red : Int32, green : Int32, blue : Int32, alpha : Int32) : Void
+fun glColor4xOES(red : Int32, green : Int32, blue : Int32, alpha : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(234, "glColor4xOES"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glColor4xvOES(components : Pointer(Int32)) : Void
+fun glColor4xvOES(components : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(235, "glColor4xvOES"), Pointer(Void).null).call(components)
 end
-fun glColorFormatNV(size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glColorFormatNV(size : Int32, type_ : UInt32, stride : Int32)
   Proc(Int32, UInt32, Int32, Nil).new(GL::Loader.command(236, "glColorFormatNV"), Pointer(Void).null).call(size, type_, stride)
 end
-fun glColorFragmentOp1ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32) : Void
+fun glColorFragmentOp1ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(237, "glColorFragmentOp1ATI"), Pointer(Void).null).call(op, dst, dst_mask, dst_mod, arg1, arg1_rep, arg1_mod)
 end
-fun glColorFragmentOp2ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32) : Void
+fun glColorFragmentOp2ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(238, "glColorFragmentOp2ATI"), Pointer(Void).null).call(op, dst, dst_mask, dst_mod, arg1, arg1_rep, arg1_mod, arg2, arg2_rep, arg2_mod)
 end
-fun glColorFragmentOp3ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32, arg3 : UInt32, arg3_rep : UInt32, arg3_mod : UInt32) : Void
+fun glColorFragmentOp3ATI(op : UInt32, dst : UInt32, dst_mask : UInt32, dst_mod : UInt32, arg1 : UInt32, arg1_rep : UInt32, arg1_mod : UInt32, arg2 : UInt32, arg2_rep : UInt32, arg2_mod : UInt32, arg3 : UInt32, arg3_rep : UInt32, arg3_mod : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(239, "glColorFragmentOp3ATI"), Pointer(Void).null).call(op, dst, dst_mask, dst_mod, arg1, arg1_rep, arg1_mod, arg2, arg2_rep, arg2_mod, arg3, arg3_rep, arg3_mod)
 end
-fun glColorMaskIndexedEXT(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8) : Void
+fun glColorMaskIndexedEXT(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(240, "glColorMaskIndexedEXT"), Pointer(Void).null).call(index, r, g, b, a)
 end
-fun glColorMaski(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8) : Void
+fun glColorMaski(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(241, "glColorMaski"), Pointer(Void).null).call(index, r, g, b, a)
 end
-fun glColorMaskiEXT(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8) : Void
+fun glColorMaskiEXT(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(242, "glColorMaskiEXT"), Pointer(Void).null).call(index, r, g, b, a)
 end
-fun glColorMaskiOES(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8) : Void
+fun glColorMaskiOES(index : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(243, "glColorMaskiOES"), Pointer(Void).null).call(index, r, g, b, a)
 end
-fun glColorP3ui(type_ : UInt32, color : UInt32) : Void
+fun glColorP3ui(type_ : UInt32, color : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(244, "glColorP3ui"), Pointer(Void).null).call(type_, color)
 end
-fun glColorP3uiv(type_ : UInt32, color : Pointer(UInt32)) : Void
+fun glColorP3uiv(type_ : UInt32, color : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(245, "glColorP3uiv"), Pointer(Void).null).call(type_, color)
 end
-fun glColorP4ui(type_ : UInt32, color : UInt32) : Void
+fun glColorP4ui(type_ : UInt32, color : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(246, "glColorP4ui"), Pointer(Void).null).call(type_, color)
 end
-fun glColorP4uiv(type_ : UInt32, color : Pointer(UInt32)) : Void
+fun glColorP4uiv(type_ : UInt32, color : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(247, "glColorP4uiv"), Pointer(Void).null).call(type_, color)
 end
-fun glColorPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void)) : Void
+fun glColorPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(248, "glColorPointerEXT"), Pointer(Void).null).call(size, type_, stride, count, pointer)
 end
-fun glColorPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glColorPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(Int32, UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(249, "glColorPointerListIBM"), Pointer(Void).null).call(size, type_, stride, pointer, ptrstride)
 end
-fun glColorPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glColorPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(Int32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(250, "glColorPointervINTEL"), Pointer(Void).null).call(size, type_, pointer)
 end
-fun glColorSubTable(target : UInt32, start : Int32, count : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glColorSubTable(target : UInt32, start : Int32, count : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(251, "glColorSubTable"), Pointer(Void).null).call(target, start, count, format, type_, data)
 end
-fun glColorSubTableEXT(target : UInt32, start : Int32, count : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glColorSubTableEXT(target : UInt32, start : Int32, count : Int32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(252, "glColorSubTableEXT"), Pointer(Void).null).call(target, start, count, format, type_, data)
 end
-fun glColorTable(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void)) : Void
+fun glColorTable(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(253, "glColorTable"), Pointer(Void).null).call(target, internalformat, width, format, type_, table)
 end
-fun glColorTableEXT(target : UInt32, internal_format : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void)) : Void
+fun glColorTableEXT(target : UInt32, internal_format : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(254, "glColorTableEXT"), Pointer(Void).null).call(target, internal_format, width, format, type_, table)
 end
-fun glColorTableParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glColorTableParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(255, "glColorTableParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glColorTableParameterfvSGI(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glColorTableParameterfvSGI(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(256, "glColorTableParameterfvSGI"), Pointer(Void).null).call(target, pname, params)
 end
-fun glColorTableParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glColorTableParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(257, "glColorTableParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glColorTableParameterivSGI(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glColorTableParameterivSGI(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(258, "glColorTableParameterivSGI"), Pointer(Void).null).call(target, pname, params)
 end
-fun glColorTableSGI(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void)) : Void
+fun glColorTableSGI(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, table : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(259, "glColorTableSGI"), Pointer(Void).null).call(target, internalformat, width, format, type_, table)
 end
-fun glCombinerInputNV(stage : UInt32, portion : UInt32, variable : UInt32, input : UInt32, mapping : UInt32, component_usage : UInt32) : Void
+fun glCombinerInputNV(stage : UInt32, portion : UInt32, variable : UInt32, input : UInt32, mapping : UInt32, component_usage : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(260, "glCombinerInputNV"), Pointer(Void).null).call(stage, portion, variable, input, mapping, component_usage)
 end
-fun glCombinerOutputNV(stage : UInt32, portion : UInt32, ab_output : UInt32, cd_output : UInt32, sum_output : UInt32, scale : UInt32, bias : UInt32, ab_dot_product : UInt8, cd_dot_product : UInt8, mux_sum : UInt8) : Void
+fun glCombinerOutputNV(stage : UInt32, portion : UInt32, ab_output : UInt32, cd_output : UInt32, sum_output : UInt32, scale : UInt32, bias : UInt32, ab_dot_product : UInt8, cd_dot_product : UInt8, mux_sum : UInt8)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(261, "glCombinerOutputNV"), Pointer(Void).null).call(stage, portion, ab_output, cd_output, sum_output, scale, bias, ab_dot_product, cd_dot_product, mux_sum)
 end
-fun glCombinerParameterfNV(pname : UInt32, param : Float32) : Void
+fun glCombinerParameterfNV(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(262, "glCombinerParameterfNV"), Pointer(Void).null).call(pname, param)
 end
-fun glCombinerParameterfvNV(pname : UInt32, params : Pointer(Float32)) : Void
+fun glCombinerParameterfvNV(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(263, "glCombinerParameterfvNV"), Pointer(Void).null).call(pname, params)
 end
-fun glCombinerParameteriNV(pname : UInt32, param : Int32) : Void
+fun glCombinerParameteriNV(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(264, "glCombinerParameteriNV"), Pointer(Void).null).call(pname, param)
 end
-fun glCombinerParameterivNV(pname : UInt32, params : Pointer(Int32)) : Void
+fun glCombinerParameterivNV(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(265, "glCombinerParameterivNV"), Pointer(Void).null).call(pname, params)
 end
-fun glCombinerStageParameterfvNV(stage : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glCombinerStageParameterfvNV(stage : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(266, "glCombinerStageParameterfvNV"), Pointer(Void).null).call(stage, pname, params)
 end
-fun glCommandListSegmentsNV(list : UInt32, segments : UInt32) : Void
+fun glCommandListSegmentsNV(list : UInt32, segments : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(267, "glCommandListSegmentsNV"), Pointer(Void).null).call(list, segments)
 end
-fun glCompileCommandListNV(list : UInt32) : Void
+fun glCompileCommandListNV(list : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(268, "glCompileCommandListNV"), Pointer(Void).null).call(list)
 end
-fun glCompileShader(shader : UInt32) : Void
+fun glCompileShader(shader : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(269, "glCompileShader"), Pointer(Void).null).call(shader)
 end
-fun glCompileShaderARB(shader_obj : LibGL::HandleARB) : Void
+fun glCompileShaderARB(shader_obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, Nil).new(GL::Loader.command(270, "glCompileShaderARB"), Pointer(Void).null).call(shader_obj)
 end
-fun glCompileShaderIncludeARB(shader : UInt32, count : Int32, path : Pointer(Pointer(UInt8)), length : Pointer(Int32)) : Void
+fun glCompileShaderIncludeARB(shader : UInt32, count : Int32, path : Pointer(Pointer(UInt8)), length : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), Pointer(Int32), Nil).new(GL::Loader.command(271, "glCompileShaderIncludeARB"), Pointer(Void).null).call(shader, count, path, length)
 end
-fun glCompressedMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(272, "glCompressedMultiTexImage1DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, border, image_size, bits)
 end
-fun glCompressedMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(273, "glCompressedMultiTexImage2DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, height, border, image_size, bits)
 end
-fun glCompressedMultiTexImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(274, "glCompressedMultiTexImage3DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, height, depth, border, image_size, bits)
 end
-fun glCompressedMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(275, "glCompressedMultiTexSubImage1DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, width, format, image_size, bits)
 end
-fun glCompressedMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(276, "glCompressedMultiTexSubImage2DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, width, height, format, image_size, bits)
 end
-fun glCompressedMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(277, "glCompressedMultiTexSubImage3DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, bits)
 end
-fun glCompressedTexImage1D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage1D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(278, "glCompressedTexImage1D"), Pointer(Void).null).call(target, level, internalformat, width, border, image_size, data)
 end
-fun glCompressedTexImage1DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage1DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(279, "glCompressedTexImage1DARB"), Pointer(Void).null).call(target, level, internalformat, width, border, image_size, data)
 end
-fun glCompressedTexImage2D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage2D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(280, "glCompressedTexImage2D"), Pointer(Void).null).call(target, level, internalformat, width, height, border, image_size, data)
 end
-fun glCompressedTexImage2DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage2DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(281, "glCompressedTexImage2DARB"), Pointer(Void).null).call(target, level, internalformat, width, height, border, image_size, data)
 end
-fun glCompressedTexImage3D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage3D(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(282, "glCompressedTexImage3D"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, image_size, data)
 end
-fun glCompressedTexImage3DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage3DARB(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(283, "glCompressedTexImage3DARB"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, image_size, data)
 end
-fun glCompressedTexImage3DOES(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexImage3DOES(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(284, "glCompressedTexImage3DOES"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, image_size, data)
 end
-fun glCompressedTexSubImage1D(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage1D(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(285, "glCompressedTexSubImage1D"), Pointer(Void).null).call(target, level, xoffset, width, format, image_size, data)
 end
-fun glCompressedTexSubImage1DARB(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage1DARB(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(286, "glCompressedTexSubImage1DARB"), Pointer(Void).null).call(target, level, xoffset, width, format, image_size, data)
 end
-fun glCompressedTexSubImage2D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage2D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(287, "glCompressedTexSubImage2D"), Pointer(Void).null).call(target, level, xoffset, yoffset, width, height, format, image_size, data)
 end
-fun glCompressedTexSubImage2DARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage2DARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(288, "glCompressedTexSubImage2DARB"), Pointer(Void).null).call(target, level, xoffset, yoffset, width, height, format, image_size, data)
 end
-fun glCompressedTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(289, "glCompressedTexSubImage3D"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, data)
 end
-fun glCompressedTexSubImage3DARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage3DARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(290, "glCompressedTexSubImage3DARB"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, data)
 end
-fun glCompressedTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(291, "glCompressedTexSubImage3DOES"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, data)
 end
-fun glCompressedTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(292, "glCompressedTextureImage1DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, border, image_size, bits)
 end
-fun glCompressedTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(293, "glCompressedTextureImage2DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, height, border, image_size, bits)
 end
-fun glCompressedTextureImage3DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureImage3DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(294, "glCompressedTextureImage3DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, height, depth, border, image_size, bits)
 end
-fun glCompressedTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(295, "glCompressedTextureSubImage1D"), Pointer(Void).null).call(texture, level, xoffset, width, format, image_size, data)
 end
-fun glCompressedTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(296, "glCompressedTextureSubImage1DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, width, format, image_size, bits)
 end
-fun glCompressedTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(297, "glCompressedTextureSubImage2D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, width, height, format, image_size, data)
 end
-fun glCompressedTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(298, "glCompressedTextureSubImage2DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, width, height, format, image_size, bits)
 end
-fun glCompressedTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void)) : Void
+fun glCompressedTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, data : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(299, "glCompressedTextureSubImage3D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, data)
 end
-fun glCompressedTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void)) : Void
+fun glCompressedTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, image_size : Int32, bits : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(300, "glCompressedTextureSubImage3DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, zoffset, width, height, depth, format, image_size, bits)
 end
-fun glConservativeRasterParameterfNV(pname : UInt32, value : Float32) : Void
+fun glConservativeRasterParameterfNV(pname : UInt32, value : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(301, "glConservativeRasterParameterfNV"), Pointer(Void).null).call(pname, value)
 end
-fun glConservativeRasterParameteriNV(pname : UInt32, param : Int32) : Void
+fun glConservativeRasterParameteriNV(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(302, "glConservativeRasterParameteriNV"), Pointer(Void).null).call(pname, param)
 end
-fun glConvolutionFilter1D(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glConvolutionFilter1D(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(303, "glConvolutionFilter1D"), Pointer(Void).null).call(target, internalformat, width, format, type_, image)
 end
-fun glConvolutionFilter1DEXT(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glConvolutionFilter1DEXT(target : UInt32, internalformat : UInt32, width : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(304, "glConvolutionFilter1DEXT"), Pointer(Void).null).call(target, internalformat, width, format, type_, image)
 end
-fun glConvolutionFilter2D(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glConvolutionFilter2D(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(305, "glConvolutionFilter2D"), Pointer(Void).null).call(target, internalformat, width, height, format, type_, image)
 end
-fun glConvolutionFilter2DEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glConvolutionFilter2DEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(306, "glConvolutionFilter2DEXT"), Pointer(Void).null).call(target, internalformat, width, height, format, type_, image)
 end
-fun glConvolutionParameterf(target : UInt32, pname : UInt32, params : Float32) : Void
+fun glConvolutionParameterf(target : UInt32, pname : UInt32, params : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(307, "glConvolutionParameterf"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameterfEXT(target : UInt32, pname : UInt32, params : Float32) : Void
+fun glConvolutionParameterfEXT(target : UInt32, pname : UInt32, params : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(308, "glConvolutionParameterfEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glConvolutionParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(309, "glConvolutionParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glConvolutionParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(310, "glConvolutionParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameteri(target : UInt32, pname : UInt32, params : Int32) : Void
+fun glConvolutionParameteri(target : UInt32, pname : UInt32, params : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(311, "glConvolutionParameteri"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameteriEXT(target : UInt32, pname : UInt32, params : Int32) : Void
+fun glConvolutionParameteriEXT(target : UInt32, pname : UInt32, params : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(312, "glConvolutionParameteriEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glConvolutionParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(313, "glConvolutionParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glConvolutionParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(314, "glConvolutionParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glConvolutionParameterxOES(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glConvolutionParameterxOES(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(315, "glConvolutionParameterxOES"), Pointer(Void).null).call(target, pname, param)
 end
-fun glConvolutionParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glConvolutionParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(316, "glConvolutionParameterxvOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glCopyBufferSubData(read_target : UInt32, write_target : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glCopyBufferSubData(read_target : UInt32, write_target : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(317, "glCopyBufferSubData"), Pointer(Void).null).call(read_target, write_target, read_offset, write_offset, size)
 end
-fun glCopyBufferSubDataNV(read_target : UInt32, write_target : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glCopyBufferSubDataNV(read_target : UInt32, write_target : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(318, "glCopyBufferSubDataNV"), Pointer(Void).null).call(read_target, write_target, read_offset, write_offset, size)
 end
-fun glCopyColorSubTable(target : UInt32, start : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyColorSubTable(target : UInt32, start : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(319, "glCopyColorSubTable"), Pointer(Void).null).call(target, start, x, y, width)
 end
-fun glCopyColorSubTableEXT(target : UInt32, start : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyColorSubTableEXT(target : UInt32, start : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(320, "glCopyColorSubTableEXT"), Pointer(Void).null).call(target, start, x, y, width)
 end
-fun glCopyColorTable(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyColorTable(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(321, "glCopyColorTable"), Pointer(Void).null).call(target, internalformat, x, y, width)
 end
-fun glCopyColorTableSGI(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyColorTableSGI(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(322, "glCopyColorTableSGI"), Pointer(Void).null).call(target, internalformat, x, y, width)
 end
-fun glCopyConvolutionFilter1D(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyConvolutionFilter1D(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(323, "glCopyConvolutionFilter1D"), Pointer(Void).null).call(target, internalformat, x, y, width)
 end
-fun glCopyConvolutionFilter1DEXT(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyConvolutionFilter1DEXT(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(324, "glCopyConvolutionFilter1DEXT"), Pointer(Void).null).call(target, internalformat, x, y, width)
 end
-fun glCopyConvolutionFilter2D(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyConvolutionFilter2D(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(325, "glCopyConvolutionFilter2D"), Pointer(Void).null).call(target, internalformat, x, y, width, height)
 end
-fun glCopyConvolutionFilter2DEXT(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyConvolutionFilter2DEXT(target : UInt32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(326, "glCopyConvolutionFilter2DEXT"), Pointer(Void).null).call(target, internalformat, x, y, width, height)
 end
-fun glCopyImageSubData(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32) : Void
+fun glCopyImageSubData(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(327, "glCopyImageSubData"), Pointer(Void).null).call(src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, src_width, src_height, src_depth)
 end
-fun glCopyImageSubDataEXT(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32) : Void
+fun glCopyImageSubDataEXT(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(328, "glCopyImageSubDataEXT"), Pointer(Void).null).call(src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, src_width, src_height, src_depth)
 end
-fun glCopyImageSubDataNV(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, width : Int32, height : Int32, depth : Int32) : Void
+fun glCopyImageSubDataNV(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(329, "glCopyImageSubDataNV"), Pointer(Void).null).call(src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, width, height, depth)
 end
-fun glCopyImageSubDataOES(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32) : Void
+fun glCopyImageSubDataOES(src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(330, "glCopyImageSubDataOES"), Pointer(Void).null).call(src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, src_width, src_height, src_depth)
 end
-fun glCopyMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32) : Void
+fun glCopyMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(331, "glCopyMultiTexImage1DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, x, y, width, border)
 end
-fun glCopyMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32) : Void
+fun glCopyMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(332, "glCopyMultiTexImage2DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, x, y, width, height, border)
 end
-fun glCopyMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(333, "glCopyMultiTexSubImage1DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, x, y, width)
 end
-fun glCopyMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(334, "glCopyMultiTexSubImage2DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, x, y, width, height)
 end
-fun glCopyMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(335, "glCopyMultiTexSubImage3DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCopyNamedBufferSubData(read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glCopyNamedBufferSubData(read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(336, "glCopyNamedBufferSubData"), Pointer(Void).null).call(read_buffer, write_buffer, read_offset, write_offset, size)
 end
-fun glCopyPathNV(result_path : UInt32, src_path : UInt32) : Void
+fun glCopyPathNV(result_path : UInt32, src_path : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(337, "glCopyPathNV"), Pointer(Void).null).call(result_path, src_path)
 end
-fun glCopyTexImage1DEXT(target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32) : Void
+fun glCopyTexImage1DEXT(target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(338, "glCopyTexImage1DEXT"), Pointer(Void).null).call(target, level, internalformat, x, y, width, border)
 end
-fun glCopyTexImage2DEXT(target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32) : Void
+fun glCopyTexImage2DEXT(target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(339, "glCopyTexImage2DEXT"), Pointer(Void).null).call(target, level, internalformat, x, y, width, height, border)
 end
-fun glCopyTexSubImage1DEXT(target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyTexSubImage1DEXT(target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(340, "glCopyTexSubImage1DEXT"), Pointer(Void).null).call(target, level, xoffset, x, y, width)
 end
-fun glCopyTexSubImage2DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTexSubImage2DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(341, "glCopyTexSubImage2DEXT"), Pointer(Void).null).call(target, level, xoffset, yoffset, x, y, width, height)
 end
-fun glCopyTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(342, "glCopyTexSubImage3D"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCopyTexSubImage3DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTexSubImage3DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(343, "glCopyTexSubImage3DEXT"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCopyTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(344, "glCopyTexSubImage3DOES"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCopyTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32) : Void
+fun glCopyTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, border : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(345, "glCopyTextureImage1DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, x, y, width, border)
 end
-fun glCopyTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32) : Void
+fun glCopyTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : UInt32, x : Int32, y : Int32, width : Int32, height : Int32, border : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(346, "glCopyTextureImage2DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, x, y, width, height, border)
 end
-fun glCopyTextureLevelsAPPLE(destination_texture : UInt32, source_texture : UInt32, source_base_level : Int32, source_level_count : Int32) : Void
+fun glCopyTextureLevelsAPPLE(destination_texture : UInt32, source_texture : UInt32, source_base_level : Int32, source_level_count : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(347, "glCopyTextureLevelsAPPLE"), Pointer(Void).null).call(destination_texture, source_texture, source_base_level, source_level_count)
 end
-fun glCopyTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(348, "glCopyTextureSubImage1D"), Pointer(Void).null).call(texture, level, xoffset, x, y, width)
 end
-fun glCopyTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32) : Void
+fun glCopyTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, x : Int32, y : Int32, width : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(349, "glCopyTextureSubImage1DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, x, y, width)
 end
-fun glCopyTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(350, "glCopyTextureSubImage2D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, x, y, width, height)
 end
-fun glCopyTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(351, "glCopyTextureSubImage2DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, x, y, width, height)
 end
-fun glCopyTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(352, "glCopyTextureSubImage3D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCopyTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glCopyTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(353, "glCopyTextureSubImage3DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, zoffset, x, y, width, height)
 end
-fun glCoverFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glCoverFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(354, "glCoverFillPathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, cover_mode, transform_type, transform_values)
 end
-fun glCoverFillPathNV(path : UInt32, cover_mode : UInt32) : Void
+fun glCoverFillPathNV(path : UInt32, cover_mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(355, "glCoverFillPathNV"), Pointer(Void).null).call(path, cover_mode)
 end
-fun glCoverStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glCoverStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(356, "glCoverStrokePathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, cover_mode, transform_type, transform_values)
 end
-fun glCoverStrokePathNV(path : UInt32, cover_mode : UInt32) : Void
+fun glCoverStrokePathNV(path : UInt32, cover_mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(357, "glCoverStrokePathNV"), Pointer(Void).null).call(path, cover_mode)
 end
-fun glCoverageMaskNV(mask : UInt8) : Void
+fun glCoverageMaskNV(mask : UInt8)
   Proc(UInt8, Nil).new(GL::Loader.command(358, "glCoverageMaskNV"), Pointer(Void).null).call(mask)
 end
-fun glCoverageModulationNV(components : UInt32) : Void
+fun glCoverageModulationNV(components : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(359, "glCoverageModulationNV"), Pointer(Void).null).call(components)
 end
-fun glCoverageModulationTableNV(n : Int32, v : Pointer(Float32)) : Void
+fun glCoverageModulationTableNV(n : Int32, v : Pointer(Float32))
   Proc(Int32, Pointer(Float32), Nil).new(GL::Loader.command(360, "glCoverageModulationTableNV"), Pointer(Void).null).call(n, v)
 end
-fun glCoverageOperationNV(operation : UInt32) : Void
+fun glCoverageOperationNV(operation : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(361, "glCoverageOperationNV"), Pointer(Void).null).call(operation)
 end
-fun glCreateBuffers(n : Int32, buffers : Pointer(UInt32)) : Void
+fun glCreateBuffers(n : Int32, buffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(362, "glCreateBuffers"), Pointer(Void).null).call(n, buffers)
 end
-fun glCreateCommandListsNV(n : Int32, lists : Pointer(UInt32)) : Void
+fun glCreateCommandListsNV(n : Int32, lists : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(363, "glCreateCommandListsNV"), Pointer(Void).null).call(n, lists)
 end
-fun glCreateFramebuffers(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glCreateFramebuffers(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(364, "glCreateFramebuffers"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glCreateMemoryObjectsEXT(n : Int32, memory_objects : Pointer(UInt32)) : Void
+fun glCreateMemoryObjectsEXT(n : Int32, memory_objects : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(365, "glCreateMemoryObjectsEXT"), Pointer(Void).null).call(n, memory_objects)
 end
-fun glCreatePerfQueryINTEL(query_id : UInt32, query_handle : Pointer(UInt32)) : Void
+fun glCreatePerfQueryINTEL(query_id : UInt32, query_handle : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(366, "glCreatePerfQueryINTEL"), Pointer(Void).null).call(query_id, query_handle)
 end
 fun glCreateProgram : UInt32
@@ -1110,22 +1110,22 @@ end
 fun glCreateProgramObjectARB : LibGL::HandleARB
   Proc(LibGL::HandleARB).new(GL::Loader.command(368, "glCreateProgramObjectARB"), Pointer(Void).null).call
 end
-fun glCreateProgramPipelines(n : Int32, pipelines : Pointer(UInt32)) : Void
+fun glCreateProgramPipelines(n : Int32, pipelines : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(369, "glCreateProgramPipelines"), Pointer(Void).null).call(n, pipelines)
 end
 fun glCreateProgressFenceNVX : UInt32
   Proc(UInt32).new(GL::Loader.command(370, "glCreateProgressFenceNVX"), Pointer(Void).null).call
 end
-fun glCreateQueries(target : UInt32, n : Int32, ids : Pointer(UInt32)) : Void
+fun glCreateQueries(target : UInt32, n : Int32, ids : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(371, "glCreateQueries"), Pointer(Void).null).call(target, n, ids)
 end
-fun glCreateRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glCreateRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(372, "glCreateRenderbuffers"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glCreateSamplers(n : Int32, samplers : Pointer(UInt32)) : Void
+fun glCreateSamplers(n : Int32, samplers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(373, "glCreateSamplers"), Pointer(Void).null).call(n, samplers)
 end
-fun glCreateSemaphoresNV(n : Int32, semaphores : Pointer(UInt32)) : Void
+fun glCreateSemaphoresNV(n : Int32, semaphores : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(374, "glCreateSemaphoresNV"), Pointer(Void).null).call(n, semaphores)
 end
 fun glCreateShader(type_ : UInt32) : UInt32
@@ -1143,697 +1143,697 @@ end
 fun glCreateShaderProgramvEXT(type_ : UInt32, count : Int32, strings : Pointer(Pointer(UInt8))) : UInt32
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), UInt32).new(GL::Loader.command(379, "glCreateShaderProgramvEXT"), Pointer(Void).null).call(type_, count, strings)
 end
-fun glCreateStatesNV(n : Int32, states : Pointer(UInt32)) : Void
+fun glCreateStatesNV(n : Int32, states : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(380, "glCreateStatesNV"), Pointer(Void).null).call(n, states)
 end
 fun glCreateSyncFromCLeventARB(context : Pointer(Void), event : Pointer(Void), flags : UInt32) : Pointer(Void)
   Proc(Pointer(Void), Pointer(Void), UInt32, Pointer(Void)).new(GL::Loader.command(381, "glCreateSyncFromCLeventARB"), Pointer(Void).null).call(context, event, flags)
 end
-fun glCreateTextures(target : UInt32, n : Int32, textures : Pointer(UInt32)) : Void
+fun glCreateTextures(target : UInt32, n : Int32, textures : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(382, "glCreateTextures"), Pointer(Void).null).call(target, n, textures)
 end
-fun glCreateTransformFeedbacks(n : Int32, ids : Pointer(UInt32)) : Void
+fun glCreateTransformFeedbacks(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(383, "glCreateTransformFeedbacks"), Pointer(Void).null).call(n, ids)
 end
-fun glCreateVertexArrays(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glCreateVertexArrays(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(384, "glCreateVertexArrays"), Pointer(Void).null).call(n, arrays)
 end
-fun glCullParameterdvEXT(pname : UInt32, params : Pointer(Float64)) : Void
+fun glCullParameterdvEXT(pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(385, "glCullParameterdvEXT"), Pointer(Void).null).call(pname, params)
 end
-fun glCullParameterfvEXT(pname : UInt32, params : Pointer(Float32)) : Void
+fun glCullParameterfvEXT(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(386, "glCullParameterfvEXT"), Pointer(Void).null).call(pname, params)
 end
-fun glCurrentPaletteMatrixARB(index : Int32) : Void
+fun glCurrentPaletteMatrixARB(index : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(387, "glCurrentPaletteMatrixARB"), Pointer(Void).null).call(index)
 end
-fun glCurrentPaletteMatrixOES(matrixpaletteindex : UInt32) : Void
+fun glCurrentPaletteMatrixOES(matrixpaletteindex : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(388, "glCurrentPaletteMatrixOES"), Pointer(Void).null).call(matrixpaletteindex)
 end
-fun glDebugMessageCallback(callback : LibGL::Debugproc, user_param : Pointer(Void)) : Void
+fun glDebugMessageCallback(callback : LibGL::Debugproc, user_param : Pointer(Void))
   Proc(Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(389, "glDebugMessageCallback"), Pointer(Void).null).call(callback.pointer, user_param)
 end
-fun glDebugMessageCallbackAMD(callback : LibGL::DebugprocAMD, user_param : Pointer(Void)) : Void
+fun glDebugMessageCallbackAMD(callback : LibGL::DebugprocAMD, user_param : Pointer(Void))
   Proc(Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(390, "glDebugMessageCallbackAMD"), Pointer(Void).null).call(callback.pointer, user_param)
 end
-fun glDebugMessageCallbackARB(callback : LibGL::Debugproc, user_param : Pointer(Void)) : Void
+fun glDebugMessageCallbackARB(callback : LibGL::Debugproc, user_param : Pointer(Void))
   Proc(Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(391, "glDebugMessageCallbackARB"), Pointer(Void).null).call(callback.pointer, user_param)
 end
-fun glDebugMessageCallbackKHR(callback : LibGL::Debugproc, user_param : Pointer(Void)) : Void
+fun glDebugMessageCallbackKHR(callback : LibGL::Debugproc, user_param : Pointer(Void))
   Proc(Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(392, "glDebugMessageCallbackKHR"), Pointer(Void).null).call(callback.pointer, user_param)
 end
-fun glDebugMessageControl(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8) : Void
+fun glDebugMessageControl(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8)
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), UInt8, Nil).new(GL::Loader.command(393, "glDebugMessageControl"), Pointer(Void).null).call(source, type_, severity, count, ids, enabled)
 end
-fun glDebugMessageControlARB(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8) : Void
+fun glDebugMessageControlARB(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8)
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), UInt8, Nil).new(GL::Loader.command(394, "glDebugMessageControlARB"), Pointer(Void).null).call(source, type_, severity, count, ids, enabled)
 end
-fun glDebugMessageControlKHR(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8) : Void
+fun glDebugMessageControlKHR(source : UInt32, type_ : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8)
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), UInt8, Nil).new(GL::Loader.command(395, "glDebugMessageControlKHR"), Pointer(Void).null).call(source, type_, severity, count, ids, enabled)
 end
-fun glDebugMessageEnableAMD(category : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8) : Void
+fun glDebugMessageEnableAMD(category : UInt32, severity : UInt32, count : Int32, ids : Pointer(UInt32), enabled : UInt8)
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), UInt8, Nil).new(GL::Loader.command(396, "glDebugMessageEnableAMD"), Pointer(Void).null).call(category, severity, count, ids, enabled)
 end
-fun glDebugMessageInsert(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8)) : Void
+fun glDebugMessageInsert(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(397, "glDebugMessageInsert"), Pointer(Void).null).call(source, type_, id, severity, length, buf)
 end
-fun glDebugMessageInsertAMD(category : UInt32, severity : UInt32, id : UInt32, length : Int32, buf : Pointer(UInt8)) : Void
+fun glDebugMessageInsertAMD(category : UInt32, severity : UInt32, id : UInt32, length : Int32, buf : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(398, "glDebugMessageInsertAMD"), Pointer(Void).null).call(category, severity, id, length, buf)
 end
-fun glDebugMessageInsertARB(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8)) : Void
+fun glDebugMessageInsertARB(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(399, "glDebugMessageInsertARB"), Pointer(Void).null).call(source, type_, id, severity, length, buf)
 end
-fun glDebugMessageInsertKHR(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8)) : Void
+fun glDebugMessageInsertKHR(source : UInt32, type_ : UInt32, id : UInt32, severity : UInt32, length : Int32, buf : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(400, "glDebugMessageInsertKHR"), Pointer(Void).null).call(source, type_, id, severity, length, buf)
 end
-fun glDeformSGIX(mask : UInt32) : Void
+fun glDeformSGIX(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(401, "glDeformSGIX"), Pointer(Void).null).call(mask)
 end
-fun glDeformationMap3dSGIX(target : UInt32, u1 : Float64, u2 : Float64, ustride : Int32, uorder : Int32, v1 : Float64, v2 : Float64, vstride : Int32, vorder : Int32, w1 : Float64, w2 : Float64, wstride : Int32, worder : Int32, points : Pointer(Float64)) : Void
+fun glDeformationMap3dSGIX(target : UInt32, u1 : Float64, u2 : Float64, ustride : Int32, uorder : Int32, v1 : Float64, v2 : Float64, vstride : Int32, vorder : Int32, w1 : Float64, w2 : Float64, wstride : Int32, worder : Int32, points : Pointer(Float64))
   Proc(UInt32, Float64, Float64, Int32, Int32, Float64, Float64, Int32, Int32, Float64, Float64, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(402, "glDeformationMap3dSGIX"), Pointer(Void).null).call(target, u1, u2, ustride, uorder, v1, v2, vstride, vorder, w1, w2, wstride, worder, points)
 end
-fun glDeformationMap3fSGIX(target : UInt32, u1 : Float32, u2 : Float32, ustride : Int32, uorder : Int32, v1 : Float32, v2 : Float32, vstride : Int32, vorder : Int32, w1 : Float32, w2 : Float32, wstride : Int32, worder : Int32, points : Pointer(Float32)) : Void
+fun glDeformationMap3fSGIX(target : UInt32, u1 : Float32, u2 : Float32, ustride : Int32, uorder : Int32, v1 : Float32, v2 : Float32, vstride : Int32, vorder : Int32, w1 : Float32, w2 : Float32, wstride : Int32, worder : Int32, points : Pointer(Float32))
   Proc(UInt32, Float32, Float32, Int32, Int32, Float32, Float32, Int32, Int32, Float32, Float32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(403, "glDeformationMap3fSGIX"), Pointer(Void).null).call(target, u1, u2, ustride, uorder, v1, v2, vstride, vorder, w1, w2, wstride, worder, points)
 end
-fun glDeleteAsyncMarkersSGIX(marker : UInt32, range : Int32) : Void
+fun glDeleteAsyncMarkersSGIX(marker : UInt32, range : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(404, "glDeleteAsyncMarkersSGIX"), Pointer(Void).null).call(marker, range)
 end
-fun glDeleteBuffers(n : Int32, buffers : Pointer(UInt32)) : Void
+fun glDeleteBuffers(n : Int32, buffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(405, "glDeleteBuffers"), Pointer(Void).null).call(n, buffers)
 end
-fun glDeleteBuffersARB(n : Int32, buffers : Pointer(UInt32)) : Void
+fun glDeleteBuffersARB(n : Int32, buffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(406, "glDeleteBuffersARB"), Pointer(Void).null).call(n, buffers)
 end
-fun glDeleteCommandListsNV(n : Int32, lists : Pointer(UInt32)) : Void
+fun glDeleteCommandListsNV(n : Int32, lists : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(407, "glDeleteCommandListsNV"), Pointer(Void).null).call(n, lists)
 end
-fun glDeleteFencesAPPLE(n : Int32, fences : Pointer(UInt32)) : Void
+fun glDeleteFencesAPPLE(n : Int32, fences : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(408, "glDeleteFencesAPPLE"), Pointer(Void).null).call(n, fences)
 end
-fun glDeleteFencesNV(n : Int32, fences : Pointer(UInt32)) : Void
+fun glDeleteFencesNV(n : Int32, fences : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(409, "glDeleteFencesNV"), Pointer(Void).null).call(n, fences)
 end
-fun glDeleteFragmentShaderATI(id : UInt32) : Void
+fun glDeleteFragmentShaderATI(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(410, "glDeleteFragmentShaderATI"), Pointer(Void).null).call(id)
 end
-fun glDeleteFramebuffers(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glDeleteFramebuffers(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(411, "glDeleteFramebuffers"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glDeleteFramebuffersEXT(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glDeleteFramebuffersEXT(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(412, "glDeleteFramebuffersEXT"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glDeleteFramebuffersOES(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glDeleteFramebuffersOES(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(413, "glDeleteFramebuffersOES"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glDeleteMemoryObjectsEXT(n : Int32, memory_objects : Pointer(UInt32)) : Void
+fun glDeleteMemoryObjectsEXT(n : Int32, memory_objects : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(414, "glDeleteMemoryObjectsEXT"), Pointer(Void).null).call(n, memory_objects)
 end
-fun glDeleteNamedStringARB(namelen : Int32, name : Pointer(UInt8)) : Void
+fun glDeleteNamedStringARB(namelen : Int32, name : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(415, "glDeleteNamedStringARB"), Pointer(Void).null).call(namelen, name)
 end
-fun glDeleteNamesAMD(identifier : UInt32, num : UInt32, names : Pointer(UInt32)) : Void
+fun glDeleteNamesAMD(identifier : UInt32, num : UInt32, names : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(416, "glDeleteNamesAMD"), Pointer(Void).null).call(identifier, num, names)
 end
-fun glDeleteObjectARB(obj : LibGL::HandleARB) : Void
+fun glDeleteObjectARB(obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, Nil).new(GL::Loader.command(417, "glDeleteObjectARB"), Pointer(Void).null).call(obj)
 end
-fun glDeleteOcclusionQueriesNV(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteOcclusionQueriesNV(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(418, "glDeleteOcclusionQueriesNV"), Pointer(Void).null).call(n, ids)
 end
-fun glDeletePathsNV(path : UInt32, range : Int32) : Void
+fun glDeletePathsNV(path : UInt32, range : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(419, "glDeletePathsNV"), Pointer(Void).null).call(path, range)
 end
-fun glDeletePerfMonitorsAMD(n : Int32, monitors : Pointer(UInt32)) : Void
+fun glDeletePerfMonitorsAMD(n : Int32, monitors : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(420, "glDeletePerfMonitorsAMD"), Pointer(Void).null).call(n, monitors)
 end
-fun glDeletePerfQueryINTEL(query_handle : UInt32) : Void
+fun glDeletePerfQueryINTEL(query_handle : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(421, "glDeletePerfQueryINTEL"), Pointer(Void).null).call(query_handle)
 end
-fun glDeleteProgram(program : UInt32) : Void
+fun glDeleteProgram(program : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(422, "glDeleteProgram"), Pointer(Void).null).call(program)
 end
-fun glDeleteProgramPipelines(n : Int32, pipelines : Pointer(UInt32)) : Void
+fun glDeleteProgramPipelines(n : Int32, pipelines : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(423, "glDeleteProgramPipelines"), Pointer(Void).null).call(n, pipelines)
 end
-fun glDeleteProgramPipelinesEXT(n : Int32, pipelines : Pointer(UInt32)) : Void
+fun glDeleteProgramPipelinesEXT(n : Int32, pipelines : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(424, "glDeleteProgramPipelinesEXT"), Pointer(Void).null).call(n, pipelines)
 end
-fun glDeleteProgramsARB(n : Int32, programs : Pointer(UInt32)) : Void
+fun glDeleteProgramsARB(n : Int32, programs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(425, "glDeleteProgramsARB"), Pointer(Void).null).call(n, programs)
 end
-fun glDeleteProgramsNV(n : Int32, programs : Pointer(UInt32)) : Void
+fun glDeleteProgramsNV(n : Int32, programs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(426, "glDeleteProgramsNV"), Pointer(Void).null).call(n, programs)
 end
-fun glDeleteQueries(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteQueries(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(427, "glDeleteQueries"), Pointer(Void).null).call(n, ids)
 end
-fun glDeleteQueriesARB(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteQueriesARB(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(428, "glDeleteQueriesARB"), Pointer(Void).null).call(n, ids)
 end
-fun glDeleteQueriesEXT(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteQueriesEXT(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(429, "glDeleteQueriesEXT"), Pointer(Void).null).call(n, ids)
 end
-fun glDeleteQueryResourceTagNV(n : Int32, tag_ids : Pointer(Int32)) : Void
+fun glDeleteQueryResourceTagNV(n : Int32, tag_ids : Pointer(Int32))
   Proc(Int32, Pointer(Int32), Nil).new(GL::Loader.command(430, "glDeleteQueryResourceTagNV"), Pointer(Void).null).call(n, tag_ids)
 end
-fun glDeleteRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glDeleteRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(431, "glDeleteRenderbuffers"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glDeleteRenderbuffersEXT(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glDeleteRenderbuffersEXT(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(432, "glDeleteRenderbuffersEXT"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glDeleteRenderbuffersOES(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glDeleteRenderbuffersOES(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(433, "glDeleteRenderbuffersOES"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glDeleteSamplers(count : Int32, samplers : Pointer(UInt32)) : Void
+fun glDeleteSamplers(count : Int32, samplers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(434, "glDeleteSamplers"), Pointer(Void).null).call(count, samplers)
 end
-fun glDeleteSemaphoresEXT(n : Int32, semaphores : Pointer(UInt32)) : Void
+fun glDeleteSemaphoresEXT(n : Int32, semaphores : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(435, "glDeleteSemaphoresEXT"), Pointer(Void).null).call(n, semaphores)
 end
-fun glDeleteShader(shader : UInt32) : Void
+fun glDeleteShader(shader : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(436, "glDeleteShader"), Pointer(Void).null).call(shader)
 end
-fun glDeleteStatesNV(n : Int32, states : Pointer(UInt32)) : Void
+fun glDeleteStatesNV(n : Int32, states : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(437, "glDeleteStatesNV"), Pointer(Void).null).call(n, states)
 end
-fun glDeleteSync(sync : Pointer(Void)) : Void
+fun glDeleteSync(sync : Pointer(Void))
   Proc(Pointer(Void), Nil).new(GL::Loader.command(438, "glDeleteSync"), Pointer(Void).null).call(sync)
 end
-fun glDeleteSyncAPPLE(sync : Pointer(Void)) : Void
+fun glDeleteSyncAPPLE(sync : Pointer(Void))
   Proc(Pointer(Void), Nil).new(GL::Loader.command(439, "glDeleteSyncAPPLE"), Pointer(Void).null).call(sync)
 end
-fun glDeleteTexturesEXT(n : Int32, textures : Pointer(UInt32)) : Void
+fun glDeleteTexturesEXT(n : Int32, textures : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(440, "glDeleteTexturesEXT"), Pointer(Void).null).call(n, textures)
 end
-fun glDeleteTransformFeedbacks(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteTransformFeedbacks(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(441, "glDeleteTransformFeedbacks"), Pointer(Void).null).call(n, ids)
 end
-fun glDeleteTransformFeedbacksNV(n : Int32, ids : Pointer(UInt32)) : Void
+fun glDeleteTransformFeedbacksNV(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(442, "glDeleteTransformFeedbacksNV"), Pointer(Void).null).call(n, ids)
 end
-fun glDeleteVertexArrays(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glDeleteVertexArrays(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(443, "glDeleteVertexArrays"), Pointer(Void).null).call(n, arrays)
 end
-fun glDeleteVertexArraysAPPLE(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glDeleteVertexArraysAPPLE(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(444, "glDeleteVertexArraysAPPLE"), Pointer(Void).null).call(n, arrays)
 end
-fun glDeleteVertexArraysOES(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glDeleteVertexArraysOES(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(445, "glDeleteVertexArraysOES"), Pointer(Void).null).call(n, arrays)
 end
-fun glDeleteVertexShaderEXT(id : UInt32) : Void
+fun glDeleteVertexShaderEXT(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(446, "glDeleteVertexShaderEXT"), Pointer(Void).null).call(id)
 end
-fun glDepthBoundsEXT(zmin : Float64, zmax : Float64) : Void
+fun glDepthBoundsEXT(zmin : Float64, zmax : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(447, "glDepthBoundsEXT"), Pointer(Void).null).call(zmin, zmax)
 end
-fun glDepthBoundsdNV(zmin : Float64, zmax : Float64) : Void
+fun glDepthBoundsdNV(zmin : Float64, zmax : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(448, "glDepthBoundsdNV"), Pointer(Void).null).call(zmin, zmax)
 end
-fun glDepthRangeArraydvNV(first : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glDepthRangeArraydvNV(first : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(449, "glDepthRangeArraydvNV"), Pointer(Void).null).call(first, count, v)
 end
-fun glDepthRangeArrayfvNV(first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glDepthRangeArrayfvNV(first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(450, "glDepthRangeArrayfvNV"), Pointer(Void).null).call(first, count, v)
 end
-fun glDepthRangeArrayfvOES(first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glDepthRangeArrayfvOES(first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(451, "glDepthRangeArrayfvOES"), Pointer(Void).null).call(first, count, v)
 end
-fun glDepthRangeArrayv(first : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glDepthRangeArrayv(first : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(452, "glDepthRangeArrayv"), Pointer(Void).null).call(first, count, v)
 end
-fun glDepthRangeIndexed(index : UInt32, n : Float64, f : Float64) : Void
+fun glDepthRangeIndexed(index : UInt32, n : Float64, f : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(453, "glDepthRangeIndexed"), Pointer(Void).null).call(index, n, f)
 end
-fun glDepthRangeIndexeddNV(index : UInt32, n : Float64, f : Float64) : Void
+fun glDepthRangeIndexeddNV(index : UInt32, n : Float64, f : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(454, "glDepthRangeIndexeddNV"), Pointer(Void).null).call(index, n, f)
 end
-fun glDepthRangeIndexedfNV(index : UInt32, n : Float32, f : Float32) : Void
+fun glDepthRangeIndexedfNV(index : UInt32, n : Float32, f : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(455, "glDepthRangeIndexedfNV"), Pointer(Void).null).call(index, n, f)
 end
-fun glDepthRangeIndexedfOES(index : UInt32, n : Float32, f : Float32) : Void
+fun glDepthRangeIndexedfOES(index : UInt32, n : Float32, f : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(456, "glDepthRangeIndexedfOES"), Pointer(Void).null).call(index, n, f)
 end
-fun glDepthRangedNV(z_near : Float64, z_far : Float64) : Void
+fun glDepthRangedNV(z_near : Float64, z_far : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(457, "glDepthRangedNV"), Pointer(Void).null).call(z_near, z_far)
 end
-fun glDepthRangef(n : Float32, f : Float32) : Void
+fun glDepthRangef(n : Float32, f : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(458, "glDepthRangef"), Pointer(Void).null).call(n, f)
 end
-fun glDepthRangefOES(n : Float32, f : Float32) : Void
+fun glDepthRangefOES(n : Float32, f : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(459, "glDepthRangefOES"), Pointer(Void).null).call(n, f)
 end
-fun glDepthRangex(n : Int32, f : Int32) : Void
+fun glDepthRangex(n : Int32, f : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(460, "glDepthRangex"), Pointer(Void).null).call(n, f)
 end
-fun glDepthRangexOES(n : Int32, f : Int32) : Void
+fun glDepthRangexOES(n : Int32, f : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(461, "glDepthRangexOES"), Pointer(Void).null).call(n, f)
 end
-fun glDetachObjectARB(container_obj : LibGL::HandleARB, attached_obj : LibGL::HandleARB) : Void
+fun glDetachObjectARB(container_obj : LibGL::HandleARB, attached_obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, LibGL::HandleARB, Nil).new(GL::Loader.command(462, "glDetachObjectARB"), Pointer(Void).null).call(container_obj, attached_obj)
 end
-fun glDetachShader(program : UInt32, shader : UInt32) : Void
+fun glDetachShader(program : UInt32, shader : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(463, "glDetachShader"), Pointer(Void).null).call(program, shader)
 end
-fun glDetailTexFuncSGIS(target : UInt32, n : Int32, points : Pointer(Float32)) : Void
+fun glDetailTexFuncSGIS(target : UInt32, n : Int32, points : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(464, "glDetailTexFuncSGIS"), Pointer(Void).null).call(target, n, points)
 end
-fun glDisableClientStateIndexedEXT(array : UInt32, index : UInt32) : Void
+fun glDisableClientStateIndexedEXT(array : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(465, "glDisableClientStateIndexedEXT"), Pointer(Void).null).call(array, index)
 end
-fun glDisableClientStateiEXT(array : UInt32, index : UInt32) : Void
+fun glDisableClientStateiEXT(array : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(466, "glDisableClientStateiEXT"), Pointer(Void).null).call(array, index)
 end
-fun glDisableDriverControlQCOM(driver_control : UInt32) : Void
+fun glDisableDriverControlQCOM(driver_control : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(467, "glDisableDriverControlQCOM"), Pointer(Void).null).call(driver_control)
 end
-fun glDisableIndexedEXT(target : UInt32, index : UInt32) : Void
+fun glDisableIndexedEXT(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(468, "glDisableIndexedEXT"), Pointer(Void).null).call(target, index)
 end
-fun glDisableVariantClientStateEXT(id : UInt32) : Void
+fun glDisableVariantClientStateEXT(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(469, "glDisableVariantClientStateEXT"), Pointer(Void).null).call(id)
 end
-fun glDisableVertexArrayAttrib(vaobj : UInt32, index : UInt32) : Void
+fun glDisableVertexArrayAttrib(vaobj : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(470, "glDisableVertexArrayAttrib"), Pointer(Void).null).call(vaobj, index)
 end
-fun glDisableVertexArrayAttribEXT(vaobj : UInt32, index : UInt32) : Void
+fun glDisableVertexArrayAttribEXT(vaobj : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(471, "glDisableVertexArrayAttribEXT"), Pointer(Void).null).call(vaobj, index)
 end
-fun glDisableVertexArrayEXT(vaobj : UInt32, array : UInt32) : Void
+fun glDisableVertexArrayEXT(vaobj : UInt32, array : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(472, "glDisableVertexArrayEXT"), Pointer(Void).null).call(vaobj, array)
 end
-fun glDisableVertexAttribAPPLE(index : UInt32, pname : UInt32) : Void
+fun glDisableVertexAttribAPPLE(index : UInt32, pname : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(473, "glDisableVertexAttribAPPLE"), Pointer(Void).null).call(index, pname)
 end
-fun glDisableVertexAttribArray(index : UInt32) : Void
+fun glDisableVertexAttribArray(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(474, "glDisableVertexAttribArray"), Pointer(Void).null).call(index)
 end
-fun glDisableVertexAttribArrayARB(index : UInt32) : Void
+fun glDisableVertexAttribArrayARB(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(475, "glDisableVertexAttribArrayARB"), Pointer(Void).null).call(index)
 end
-fun glDisablei(target : UInt32, index : UInt32) : Void
+fun glDisablei(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(476, "glDisablei"), Pointer(Void).null).call(target, index)
 end
-fun glDisableiEXT(target : UInt32, index : UInt32) : Void
+fun glDisableiEXT(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(477, "glDisableiEXT"), Pointer(Void).null).call(target, index)
 end
-fun glDisableiNV(target : UInt32, index : UInt32) : Void
+fun glDisableiNV(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(478, "glDisableiNV"), Pointer(Void).null).call(target, index)
 end
-fun glDisableiOES(target : UInt32, index : UInt32) : Void
+fun glDisableiOES(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(479, "glDisableiOES"), Pointer(Void).null).call(target, index)
 end
-fun glDiscardFramebufferEXT(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32)) : Void
+fun glDiscardFramebufferEXT(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(480, "glDiscardFramebufferEXT"), Pointer(Void).null).call(target, num_attachments, attachments)
 end
-fun glDispatchCompute(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32) : Void
+fun glDispatchCompute(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(481, "glDispatchCompute"), Pointer(Void).null).call(num_groups_x, num_groups_y, num_groups_z)
 end
-fun glDispatchComputeGroupSizeARB(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32, group_size_x : UInt32, group_size_y : UInt32, group_size_z : UInt32) : Void
+fun glDispatchComputeGroupSizeARB(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32, group_size_x : UInt32, group_size_y : UInt32, group_size_z : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(482, "glDispatchComputeGroupSizeARB"), Pointer(Void).null).call(num_groups_x, num_groups_y, num_groups_z, group_size_x, group_size_y, group_size_z)
 end
-fun glDispatchComputeIndirect(indirect : LibGL::IntPtr) : Void
+fun glDispatchComputeIndirect(indirect : LibGL::IntPtr)
   Proc(LibGL::IntPtr, Nil).new(GL::Loader.command(483, "glDispatchComputeIndirect"), Pointer(Void).null).call(indirect)
 end
-fun glDrawArraysEXT(mode : UInt32, first : Int32, count : Int32) : Void
+fun glDrawArraysEXT(mode : UInt32, first : Int32, count : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(484, "glDrawArraysEXT"), Pointer(Void).null).call(mode, first, count)
 end
-fun glDrawArraysIndirect(mode : UInt32, indirect : Pointer(Void)) : Void
+fun glDrawArraysIndirect(mode : UInt32, indirect : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(485, "glDrawArraysIndirect"), Pointer(Void).null).call(mode, indirect)
 end
-fun glDrawArraysInstanced(mode : UInt32, first : Int32, count : Int32, instancecount : Int32) : Void
+fun glDrawArraysInstanced(mode : UInt32, first : Int32, count : Int32, instancecount : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(486, "glDrawArraysInstanced"), Pointer(Void).null).call(mode, first, count, instancecount)
 end
-fun glDrawArraysInstancedANGLE(mode : UInt32, first : Int32, count : Int32, primcount : Int32) : Void
+fun glDrawArraysInstancedANGLE(mode : UInt32, first : Int32, count : Int32, primcount : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(487, "glDrawArraysInstancedANGLE"), Pointer(Void).null).call(mode, first, count, primcount)
 end
-fun glDrawArraysInstancedARB(mode : UInt32, first : Int32, count : Int32, primcount : Int32) : Void
+fun glDrawArraysInstancedARB(mode : UInt32, first : Int32, count : Int32, primcount : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(488, "glDrawArraysInstancedARB"), Pointer(Void).null).call(mode, first, count, primcount)
 end
-fun glDrawArraysInstancedBaseInstance(mode : UInt32, first : Int32, count : Int32, instancecount : Int32, baseinstance : UInt32) : Void
+fun glDrawArraysInstancedBaseInstance(mode : UInt32, first : Int32, count : Int32, instancecount : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, Int32, Int32, UInt32, Nil).new(GL::Loader.command(489, "glDrawArraysInstancedBaseInstance"), Pointer(Void).null).call(mode, first, count, instancecount, baseinstance)
 end
-fun glDrawArraysInstancedBaseInstanceEXT(mode : UInt32, first : Int32, count : Int32, instancecount : Int32, baseinstance : UInt32) : Void
+fun glDrawArraysInstancedBaseInstanceEXT(mode : UInt32, first : Int32, count : Int32, instancecount : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, Int32, Int32, UInt32, Nil).new(GL::Loader.command(490, "glDrawArraysInstancedBaseInstanceEXT"), Pointer(Void).null).call(mode, first, count, instancecount, baseinstance)
 end
-fun glDrawArraysInstancedEXT(mode : UInt32, start : Int32, count : Int32, primcount : Int32) : Void
+fun glDrawArraysInstancedEXT(mode : UInt32, start : Int32, count : Int32, primcount : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(491, "glDrawArraysInstancedEXT"), Pointer(Void).null).call(mode, start, count, primcount)
 end
-fun glDrawArraysInstancedNV(mode : UInt32, first : Int32, count : Int32, primcount : Int32) : Void
+fun glDrawArraysInstancedNV(mode : UInt32, first : Int32, count : Int32, primcount : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(492, "glDrawArraysInstancedNV"), Pointer(Void).null).call(mode, first, count, primcount)
 end
-fun glDrawBuffers(n : Int32, bufs : Pointer(UInt32)) : Void
+fun glDrawBuffers(n : Int32, bufs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(493, "glDrawBuffers"), Pointer(Void).null).call(n, bufs)
 end
-fun glDrawBuffersARB(n : Int32, bufs : Pointer(UInt32)) : Void
+fun glDrawBuffersARB(n : Int32, bufs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(494, "glDrawBuffersARB"), Pointer(Void).null).call(n, bufs)
 end
-fun glDrawBuffersATI(n : Int32, bufs : Pointer(UInt32)) : Void
+fun glDrawBuffersATI(n : Int32, bufs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(495, "glDrawBuffersATI"), Pointer(Void).null).call(n, bufs)
 end
-fun glDrawBuffersEXT(n : Int32, bufs : Pointer(UInt32)) : Void
+fun glDrawBuffersEXT(n : Int32, bufs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(496, "glDrawBuffersEXT"), Pointer(Void).null).call(n, bufs)
 end
-fun glDrawBuffersIndexedEXT(n : Int32, location : Pointer(UInt32), indices : Pointer(Int32)) : Void
+fun glDrawBuffersIndexedEXT(n : Int32, location : Pointer(UInt32), indices : Pointer(Int32))
   Proc(Int32, Pointer(UInt32), Pointer(Int32), Nil).new(GL::Loader.command(497, "glDrawBuffersIndexedEXT"), Pointer(Void).null).call(n, location, indices)
 end
-fun glDrawBuffersNV(n : Int32, bufs : Pointer(UInt32)) : Void
+fun glDrawBuffersNV(n : Int32, bufs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(498, "glDrawBuffersNV"), Pointer(Void).null).call(n, bufs)
 end
-fun glDrawCommandsAddressNV(primitive_mode : UInt32, indirects : Pointer(UInt64), sizes : Pointer(Int32), count : UInt32) : Void
+fun glDrawCommandsAddressNV(primitive_mode : UInt32, indirects : Pointer(UInt64), sizes : Pointer(Int32), count : UInt32)
   Proc(UInt32, Pointer(UInt64), Pointer(Int32), UInt32, Nil).new(GL::Loader.command(499, "glDrawCommandsAddressNV"), Pointer(Void).null).call(primitive_mode, indirects, sizes, count)
 end
-fun glDrawCommandsNV(primitive_mode : UInt32, buffer : UInt32, indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), count : UInt32) : Void
+fun glDrawCommandsNV(primitive_mode : UInt32, buffer : UInt32, indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), count : UInt32)
   Proc(UInt32, UInt32, Pointer(LibGL::IntPtr), Pointer(Int32), UInt32, Nil).new(GL::Loader.command(500, "glDrawCommandsNV"), Pointer(Void).null).call(primitive_mode, buffer, indirects, sizes, count)
 end
-fun glDrawCommandsStatesAddressNV(indirects : Pointer(UInt64), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32) : Void
+fun glDrawCommandsStatesAddressNV(indirects : Pointer(UInt64), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32)
   Proc(Pointer(UInt64), Pointer(Int32), Pointer(UInt32), Pointer(UInt32), UInt32, Nil).new(GL::Loader.command(501, "glDrawCommandsStatesAddressNV"), Pointer(Void).null).call(indirects, sizes, states, fbos, count)
 end
-fun glDrawCommandsStatesNV(buffer : UInt32, indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32) : Void
+fun glDrawCommandsStatesNV(buffer : UInt32, indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32)
   Proc(UInt32, Pointer(LibGL::IntPtr), Pointer(Int32), Pointer(UInt32), Pointer(UInt32), UInt32, Nil).new(GL::Loader.command(502, "glDrawCommandsStatesNV"), Pointer(Void).null).call(buffer, indirects, sizes, states, fbos, count)
 end
-fun glDrawElementArrayAPPLE(mode : UInt32, first : Int32, count : Int32) : Void
+fun glDrawElementArrayAPPLE(mode : UInt32, first : Int32, count : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(503, "glDrawElementArrayAPPLE"), Pointer(Void).null).call(mode, first, count)
 end
-fun glDrawElementArrayATI(mode : UInt32, count : Int32) : Void
+fun glDrawElementArrayATI(mode : UInt32, count : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(504, "glDrawElementArrayATI"), Pointer(Void).null).call(mode, count)
 end
-fun glDrawElementsBaseVertex(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawElementsBaseVertex(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(505, "glDrawElementsBaseVertex"), Pointer(Void).null).call(mode, count, type_, indices, basevertex)
 end
-fun glDrawElementsBaseVertexEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawElementsBaseVertexEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(506, "glDrawElementsBaseVertexEXT"), Pointer(Void).null).call(mode, count, type_, indices, basevertex)
 end
-fun glDrawElementsBaseVertexOES(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawElementsBaseVertexOES(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(507, "glDrawElementsBaseVertexOES"), Pointer(Void).null).call(mode, count, type_, indices, basevertex)
 end
-fun glDrawElementsIndirect(mode : UInt32, type_ : UInt32, indirect : Pointer(Void)) : Void
+fun glDrawElementsIndirect(mode : UInt32, type_ : UInt32, indirect : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(508, "glDrawElementsIndirect"), Pointer(Void).null).call(mode, type_, indirect)
 end
-fun glDrawElementsInstanced(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32) : Void
+fun glDrawElementsInstanced(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(509, "glDrawElementsInstanced"), Pointer(Void).null).call(mode, count, type_, indices, instancecount)
 end
-fun glDrawElementsInstancedANGLE(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32) : Void
+fun glDrawElementsInstancedANGLE(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(510, "glDrawElementsInstancedANGLE"), Pointer(Void).null).call(mode, count, type_, indices, primcount)
 end
-fun glDrawElementsInstancedARB(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32) : Void
+fun glDrawElementsInstancedARB(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(511, "glDrawElementsInstancedARB"), Pointer(Void).null).call(mode, count, type_, indices, primcount)
 end
-fun glDrawElementsInstancedBaseInstance(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, baseinstance : UInt32) : Void
+fun glDrawElementsInstancedBaseInstance(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, UInt32, Nil).new(GL::Loader.command(512, "glDrawElementsInstancedBaseInstance"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, baseinstance)
 end
-fun glDrawElementsInstancedBaseInstanceEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, baseinstance : UInt32) : Void
+fun glDrawElementsInstancedBaseInstanceEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, UInt32, Nil).new(GL::Loader.command(513, "glDrawElementsInstancedBaseInstanceEXT"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, baseinstance)
 end
-fun glDrawElementsInstancedBaseVertex(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32) : Void
+fun glDrawElementsInstancedBaseVertex(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(514, "glDrawElementsInstancedBaseVertex"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, basevertex)
 end
-fun glDrawElementsInstancedBaseVertexBaseInstance(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32, baseinstance : UInt32) : Void
+fun glDrawElementsInstancedBaseVertexBaseInstance(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Int32, UInt32, Nil).new(GL::Loader.command(515, "glDrawElementsInstancedBaseVertexBaseInstance"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, basevertex, baseinstance)
 end
-fun glDrawElementsInstancedBaseVertexBaseInstanceEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32, baseinstance : UInt32) : Void
+fun glDrawElementsInstancedBaseVertexBaseInstanceEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32, baseinstance : UInt32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Int32, UInt32, Nil).new(GL::Loader.command(516, "glDrawElementsInstancedBaseVertexBaseInstanceEXT"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, basevertex, baseinstance)
 end
-fun glDrawElementsInstancedBaseVertexEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32) : Void
+fun glDrawElementsInstancedBaseVertexEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(517, "glDrawElementsInstancedBaseVertexEXT"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, basevertex)
 end
-fun glDrawElementsInstancedBaseVertexOES(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32) : Void
+fun glDrawElementsInstancedBaseVertexOES(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), instancecount : Int32, basevertex : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(518, "glDrawElementsInstancedBaseVertexOES"), Pointer(Void).null).call(mode, count, type_, indices, instancecount, basevertex)
 end
-fun glDrawElementsInstancedEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32) : Void
+fun glDrawElementsInstancedEXT(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(519, "glDrawElementsInstancedEXT"), Pointer(Void).null).call(mode, count, type_, indices, primcount)
 end
-fun glDrawElementsInstancedNV(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32) : Void
+fun glDrawElementsInstancedNV(mode : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), primcount : Int32)
   Proc(UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(520, "glDrawElementsInstancedNV"), Pointer(Void).null).call(mode, count, type_, indices, primcount)
 end
-fun glDrawMeshArraysSUN(mode : UInt32, first : Int32, count : Int32, width : Int32) : Void
+fun glDrawMeshArraysSUN(mode : UInt32, first : Int32, count : Int32, width : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(521, "glDrawMeshArraysSUN"), Pointer(Void).null).call(mode, first, count, width)
 end
-fun glDrawMeshTasksEXT(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32) : Void
+fun glDrawMeshTasksEXT(num_groups_x : UInt32, num_groups_y : UInt32, num_groups_z : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(522, "glDrawMeshTasksEXT"), Pointer(Void).null).call(num_groups_x, num_groups_y, num_groups_z)
 end
-fun glDrawMeshTasksNV(first : UInt32, count : UInt32) : Void
+fun glDrawMeshTasksNV(first : UInt32, count : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(523, "glDrawMeshTasksNV"), Pointer(Void).null).call(first, count)
 end
-fun glDrawMeshTasksIndirectEXT(indirect : LibGL::IntPtr) : Void
+fun glDrawMeshTasksIndirectEXT(indirect : LibGL::IntPtr)
   Proc(LibGL::IntPtr, Nil).new(GL::Loader.command(524, "glDrawMeshTasksIndirectEXT"), Pointer(Void).null).call(indirect)
 end
-fun glDrawMeshTasksIndirectNV(indirect : LibGL::IntPtr) : Void
+fun glDrawMeshTasksIndirectNV(indirect : LibGL::IntPtr)
   Proc(LibGL::IntPtr, Nil).new(GL::Loader.command(525, "glDrawMeshTasksIndirectNV"), Pointer(Void).null).call(indirect)
 end
-fun glDrawRangeElementArrayAPPLE(mode : UInt32, start : UInt32, end_ : UInt32, first : Int32, count : Int32) : Void
+fun glDrawRangeElementArrayAPPLE(mode : UInt32, start : UInt32, end_ : UInt32, first : Int32, count : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(526, "glDrawRangeElementArrayAPPLE"), Pointer(Void).null).call(mode, start, end_, first, count)
 end
-fun glDrawRangeElementArrayATI(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32) : Void
+fun glDrawRangeElementArrayATI(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(527, "glDrawRangeElementArrayATI"), Pointer(Void).null).call(mode, start, end_, count)
 end
-fun glDrawRangeElements(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void)) : Void
+fun glDrawRangeElements(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(528, "glDrawRangeElements"), Pointer(Void).null).call(mode, start, end_, count, type_, indices)
 end
-fun glDrawRangeElementsBaseVertex(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawRangeElementsBaseVertex(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(529, "glDrawRangeElementsBaseVertex"), Pointer(Void).null).call(mode, start, end_, count, type_, indices, basevertex)
 end
-fun glDrawRangeElementsBaseVertexEXT(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawRangeElementsBaseVertexEXT(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(530, "glDrawRangeElementsBaseVertexEXT"), Pointer(Void).null).call(mode, start, end_, count, type_, indices, basevertex)
 end
-fun glDrawRangeElementsBaseVertexOES(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32) : Void
+fun glDrawRangeElementsBaseVertexOES(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void), basevertex : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(531, "glDrawRangeElementsBaseVertexOES"), Pointer(Void).null).call(mode, start, end_, count, type_, indices, basevertex)
 end
-fun glDrawRangeElementsEXT(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void)) : Void
+fun glDrawRangeElementsEXT(mode : UInt32, start : UInt32, end_ : UInt32, count : Int32, type_ : UInt32, indices : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(532, "glDrawRangeElementsEXT"), Pointer(Void).null).call(mode, start, end_, count, type_, indices)
 end
-fun glDrawTexfOES(x : Float32, y : Float32, z : Float32, width : Float32, height : Float32) : Void
+fun glDrawTexfOES(x : Float32, y : Float32, z : Float32, width : Float32, height : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(533, "glDrawTexfOES"), Pointer(Void).null).call(x, y, z, width, height)
 end
-fun glDrawTexfvOES(coords : Pointer(Float32)) : Void
+fun glDrawTexfvOES(coords : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(534, "glDrawTexfvOES"), Pointer(Void).null).call(coords)
 end
-fun glDrawTexiOES(x : Int32, y : Int32, z : Int32, width : Int32, height : Int32) : Void
+fun glDrawTexiOES(x : Int32, y : Int32, z : Int32, width : Int32, height : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(535, "glDrawTexiOES"), Pointer(Void).null).call(x, y, z, width, height)
 end
-fun glDrawTexivOES(coords : Pointer(Int32)) : Void
+fun glDrawTexivOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(536, "glDrawTexivOES"), Pointer(Void).null).call(coords)
 end
-fun glDrawTexsOES(x : Int16, y : Int16, z : Int16, width : Int16, height : Int16) : Void
+fun glDrawTexsOES(x : Int16, y : Int16, z : Int16, width : Int16, height : Int16)
   Proc(Int16, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(537, "glDrawTexsOES"), Pointer(Void).null).call(x, y, z, width, height)
 end
-fun glDrawTexsvOES(coords : Pointer(Int16)) : Void
+fun glDrawTexsvOES(coords : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(538, "glDrawTexsvOES"), Pointer(Void).null).call(coords)
 end
-fun glDrawTextureNV(texture : UInt32, sampler : UInt32, x0 : Float32, y0 : Float32, x1 : Float32, y1 : Float32, z : Float32, s0 : Float32, t0 : Float32, s1 : Float32, t1 : Float32) : Void
+fun glDrawTextureNV(texture : UInt32, sampler : UInt32, x0 : Float32, y0 : Float32, x1 : Float32, y1 : Float32, z : Float32, s0 : Float32, t0 : Float32, s1 : Float32, t1 : Float32)
   Proc(UInt32, UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(539, "glDrawTextureNV"), Pointer(Void).null).call(texture, sampler, x0, y0, x1, y1, z, s0, t0, s1, t1)
 end
-fun glDrawTexxOES(x : Int32, y : Int32, z : Int32, width : Int32, height : Int32) : Void
+fun glDrawTexxOES(x : Int32, y : Int32, z : Int32, width : Int32, height : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(540, "glDrawTexxOES"), Pointer(Void).null).call(x, y, z, width, height)
 end
-fun glDrawTexxvOES(coords : Pointer(Int32)) : Void
+fun glDrawTexxvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(541, "glDrawTexxvOES"), Pointer(Void).null).call(coords)
 end
-fun glDrawTransformFeedback(mode : UInt32, id : UInt32) : Void
+fun glDrawTransformFeedback(mode : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(542, "glDrawTransformFeedback"), Pointer(Void).null).call(mode, id)
 end
-fun glDrawTransformFeedbackEXT(mode : UInt32, id : UInt32) : Void
+fun glDrawTransformFeedbackEXT(mode : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(543, "glDrawTransformFeedbackEXT"), Pointer(Void).null).call(mode, id)
 end
-fun glDrawTransformFeedbackInstanced(mode : UInt32, id : UInt32, instancecount : Int32) : Void
+fun glDrawTransformFeedbackInstanced(mode : UInt32, id : UInt32, instancecount : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(544, "glDrawTransformFeedbackInstanced"), Pointer(Void).null).call(mode, id, instancecount)
 end
-fun glDrawTransformFeedbackInstancedEXT(mode : UInt32, id : UInt32, instancecount : Int32) : Void
+fun glDrawTransformFeedbackInstancedEXT(mode : UInt32, id : UInt32, instancecount : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(545, "glDrawTransformFeedbackInstancedEXT"), Pointer(Void).null).call(mode, id, instancecount)
 end
-fun glDrawTransformFeedbackNV(mode : UInt32, id : UInt32) : Void
+fun glDrawTransformFeedbackNV(mode : UInt32, id : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(546, "glDrawTransformFeedbackNV"), Pointer(Void).null).call(mode, id)
 end
-fun glDrawTransformFeedbackStream(mode : UInt32, id : UInt32, stream : UInt32) : Void
+fun glDrawTransformFeedbackStream(mode : UInt32, id : UInt32, stream : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(547, "glDrawTransformFeedbackStream"), Pointer(Void).null).call(mode, id, stream)
 end
-fun glDrawTransformFeedbackStreamInstanced(mode : UInt32, id : UInt32, stream : UInt32, instancecount : Int32) : Void
+fun glDrawTransformFeedbackStreamInstanced(mode : UInt32, id : UInt32, stream : UInt32, instancecount : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(548, "glDrawTransformFeedbackStreamInstanced"), Pointer(Void).null).call(mode, id, stream, instancecount)
 end
-fun glEGLImageTargetRenderbufferStorageOES(target : UInt32, image : Pointer(Void)) : Void
+fun glEGLImageTargetRenderbufferStorageOES(target : UInt32, image : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(549, "glEGLImageTargetRenderbufferStorageOES"), Pointer(Void).null).call(target, image)
 end
-fun glEGLImageTargetTexStorageEXT(target : UInt32, image : Pointer(Void), attrib_list : Pointer(Int32)) : Void
+fun glEGLImageTargetTexStorageEXT(target : UInt32, image : Pointer(Void), attrib_list : Pointer(Int32))
   Proc(UInt32, Pointer(Void), Pointer(Int32), Nil).new(GL::Loader.command(550, "glEGLImageTargetTexStorageEXT"), Pointer(Void).null).call(target, image, attrib_list)
 end
-fun glEGLImageTargetTexture2DOES(target : UInt32, image : Pointer(Void)) : Void
+fun glEGLImageTargetTexture2DOES(target : UInt32, image : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(551, "glEGLImageTargetTexture2DOES"), Pointer(Void).null).call(target, image)
 end
-fun glEGLImageTargetTextureStorageEXT(texture : UInt32, image : Pointer(Void), attrib_list : Pointer(Int32)) : Void
+fun glEGLImageTargetTextureStorageEXT(texture : UInt32, image : Pointer(Void), attrib_list : Pointer(Int32))
   Proc(UInt32, Pointer(Void), Pointer(Int32), Nil).new(GL::Loader.command(552, "glEGLImageTargetTextureStorageEXT"), Pointer(Void).null).call(texture, image, attrib_list)
 end
-fun glEdgeFlagFormatNV(stride : Int32) : Void
+fun glEdgeFlagFormatNV(stride : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(553, "glEdgeFlagFormatNV"), Pointer(Void).null).call(stride)
 end
-fun glEdgeFlagPointerEXT(stride : Int32, count : Int32, pointer : Pointer(UInt8)) : Void
+fun glEdgeFlagPointerEXT(stride : Int32, count : Int32, pointer : Pointer(UInt8))
   Proc(Int32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(554, "glEdgeFlagPointerEXT"), Pointer(Void).null).call(stride, count, pointer)
 end
-fun glEdgeFlagPointerListIBM(stride : Int32, pointer : Pointer(Pointer(UInt8)), ptrstride : Int32) : Void
+fun glEdgeFlagPointerListIBM(stride : Int32, pointer : Pointer(Pointer(UInt8)), ptrstride : Int32)
   Proc(Int32, Pointer(Pointer(UInt8)), Int32, Nil).new(GL::Loader.command(555, "glEdgeFlagPointerListIBM"), Pointer(Void).null).call(stride, pointer, ptrstride)
 end
-fun glElementPointerAPPLE(type_ : UInt32, pointer : Pointer(Void)) : Void
+fun glElementPointerAPPLE(type_ : UInt32, pointer : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(556, "glElementPointerAPPLE"), Pointer(Void).null).call(type_, pointer)
 end
-fun glElementPointerATI(type_ : UInt32, pointer : Pointer(Void)) : Void
+fun glElementPointerATI(type_ : UInt32, pointer : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(557, "glElementPointerATI"), Pointer(Void).null).call(type_, pointer)
 end
-fun glEnableClientStateIndexedEXT(array : UInt32, index : UInt32) : Void
+fun glEnableClientStateIndexedEXT(array : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(558, "glEnableClientStateIndexedEXT"), Pointer(Void).null).call(array, index)
 end
-fun glEnableClientStateiEXT(array : UInt32, index : UInt32) : Void
+fun glEnableClientStateiEXT(array : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(559, "glEnableClientStateiEXT"), Pointer(Void).null).call(array, index)
 end
-fun glEnableDriverControlQCOM(driver_control : UInt32) : Void
+fun glEnableDriverControlQCOM(driver_control : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(560, "glEnableDriverControlQCOM"), Pointer(Void).null).call(driver_control)
 end
-fun glEnableIndexedEXT(target : UInt32, index : UInt32) : Void
+fun glEnableIndexedEXT(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(561, "glEnableIndexedEXT"), Pointer(Void).null).call(target, index)
 end
-fun glEnableVariantClientStateEXT(id : UInt32) : Void
+fun glEnableVariantClientStateEXT(id : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(562, "glEnableVariantClientStateEXT"), Pointer(Void).null).call(id)
 end
-fun glEnableVertexArrayAttrib(vaobj : UInt32, index : UInt32) : Void
+fun glEnableVertexArrayAttrib(vaobj : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(563, "glEnableVertexArrayAttrib"), Pointer(Void).null).call(vaobj, index)
 end
-fun glEnableVertexArrayAttribEXT(vaobj : UInt32, index : UInt32) : Void
+fun glEnableVertexArrayAttribEXT(vaobj : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(564, "glEnableVertexArrayAttribEXT"), Pointer(Void).null).call(vaobj, index)
 end
-fun glEnableVertexArrayEXT(vaobj : UInt32, array : UInt32) : Void
+fun glEnableVertexArrayEXT(vaobj : UInt32, array : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(565, "glEnableVertexArrayEXT"), Pointer(Void).null).call(vaobj, array)
 end
-fun glEnableVertexAttribAPPLE(index : UInt32, pname : UInt32) : Void
+fun glEnableVertexAttribAPPLE(index : UInt32, pname : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(566, "glEnableVertexAttribAPPLE"), Pointer(Void).null).call(index, pname)
 end
-fun glEnableVertexAttribArray(index : UInt32) : Void
+fun glEnableVertexAttribArray(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(567, "glEnableVertexAttribArray"), Pointer(Void).null).call(index)
 end
-fun glEnableVertexAttribArrayARB(index : UInt32) : Void
+fun glEnableVertexAttribArrayARB(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(568, "glEnableVertexAttribArrayARB"), Pointer(Void).null).call(index)
 end
-fun glEnablei(target : UInt32, index : UInt32) : Void
+fun glEnablei(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(569, "glEnablei"), Pointer(Void).null).call(target, index)
 end
-fun glEnableiEXT(target : UInt32, index : UInt32) : Void
+fun glEnableiEXT(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(570, "glEnableiEXT"), Pointer(Void).null).call(target, index)
 end
-fun glEnableiNV(target : UInt32, index : UInt32) : Void
+fun glEnableiNV(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(571, "glEnableiNV"), Pointer(Void).null).call(target, index)
 end
-fun glEnableiOES(target : UInt32, index : UInt32) : Void
+fun glEnableiOES(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(572, "glEnableiOES"), Pointer(Void).null).call(target, index)
 end
-fun glEndConditionalRender : Void
+fun glEndConditionalRender
   Proc(Nil).new(GL::Loader.command(573, "glEndConditionalRender"), Pointer(Void).null).call
 end
-fun glEndConditionalRenderNV : Void
+fun glEndConditionalRenderNV
   Proc(Nil).new(GL::Loader.command(574, "glEndConditionalRenderNV"), Pointer(Void).null).call
 end
-fun glEndConditionalRenderNVX : Void
+fun glEndConditionalRenderNVX
   Proc(Nil).new(GL::Loader.command(575, "glEndConditionalRenderNVX"), Pointer(Void).null).call
 end
-fun glEndFragmentShaderATI : Void
+fun glEndFragmentShaderATI
   Proc(Nil).new(GL::Loader.command(576, "glEndFragmentShaderATI"), Pointer(Void).null).call
 end
-fun glEndOcclusionQueryNV : Void
+fun glEndOcclusionQueryNV
   Proc(Nil).new(GL::Loader.command(577, "glEndOcclusionQueryNV"), Pointer(Void).null).call
 end
-fun glEndPerfMonitorAMD(monitor : UInt32) : Void
+fun glEndPerfMonitorAMD(monitor : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(578, "glEndPerfMonitorAMD"), Pointer(Void).null).call(monitor)
 end
-fun glEndPerfQueryINTEL(query_handle : UInt32) : Void
+fun glEndPerfQueryINTEL(query_handle : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(579, "glEndPerfQueryINTEL"), Pointer(Void).null).call(query_handle)
 end
-fun glEndQuery(target : UInt32) : Void
+fun glEndQuery(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(580, "glEndQuery"), Pointer(Void).null).call(target)
 end
-fun glEndQueryARB(target : UInt32) : Void
+fun glEndQueryARB(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(581, "glEndQueryARB"), Pointer(Void).null).call(target)
 end
-fun glEndQueryEXT(target : UInt32) : Void
+fun glEndQueryEXT(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(582, "glEndQueryEXT"), Pointer(Void).null).call(target)
 end
-fun glEndQueryIndexed(target : UInt32, index : UInt32) : Void
+fun glEndQueryIndexed(target : UInt32, index : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(583, "glEndQueryIndexed"), Pointer(Void).null).call(target, index)
 end
-fun glEndTilingQCOM(preserve_mask : UInt32) : Void
+fun glEndTilingQCOM(preserve_mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(584, "glEndTilingQCOM"), Pointer(Void).null).call(preserve_mask)
 end
-fun glEndTransformFeedback : Void
+fun glEndTransformFeedback
   Proc(Nil).new(GL::Loader.command(585, "glEndTransformFeedback"), Pointer(Void).null).call
 end
-fun glEndTransformFeedbackEXT : Void
+fun glEndTransformFeedbackEXT
   Proc(Nil).new(GL::Loader.command(586, "glEndTransformFeedbackEXT"), Pointer(Void).null).call
 end
-fun glEndTransformFeedbackNV : Void
+fun glEndTransformFeedbackNV
   Proc(Nil).new(GL::Loader.command(587, "glEndTransformFeedbackNV"), Pointer(Void).null).call
 end
-fun glEndVertexShaderEXT : Void
+fun glEndVertexShaderEXT
   Proc(Nil).new(GL::Loader.command(588, "glEndVertexShaderEXT"), Pointer(Void).null).call
 end
-fun glEndVideoCaptureNV(video_capture_slot : UInt32) : Void
+fun glEndVideoCaptureNV(video_capture_slot : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(589, "glEndVideoCaptureNV"), Pointer(Void).null).call(video_capture_slot)
 end
-fun glEvalCoord1xOES(u : Int32) : Void
+fun glEvalCoord1xOES(u : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(590, "glEvalCoord1xOES"), Pointer(Void).null).call(u)
 end
-fun glEvalCoord1xvOES(coords : Pointer(Int32)) : Void
+fun glEvalCoord1xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(591, "glEvalCoord1xvOES"), Pointer(Void).null).call(coords)
 end
-fun glEvalCoord2xOES(u : Int32, v : Int32) : Void
+fun glEvalCoord2xOES(u : Int32, v : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(592, "glEvalCoord2xOES"), Pointer(Void).null).call(u, v)
 end
-fun glEvalCoord2xvOES(coords : Pointer(Int32)) : Void
+fun glEvalCoord2xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(593, "glEvalCoord2xvOES"), Pointer(Void).null).call(coords)
 end
-fun glEvalMapsNV(target : UInt32, mode : UInt32) : Void
+fun glEvalMapsNV(target : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(594, "glEvalMapsNV"), Pointer(Void).null).call(target, mode)
 end
-fun glEvaluateDepthValuesARB : Void
+fun glEvaluateDepthValuesARB
   Proc(Nil).new(GL::Loader.command(595, "glEvaluateDepthValuesARB"), Pointer(Void).null).call
 end
-fun glExecuteProgramNV(target : UInt32, id : UInt32, params : Pointer(Float32)) : Void
+fun glExecuteProgramNV(target : UInt32, id : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(596, "glExecuteProgramNV"), Pointer(Void).null).call(target, id, params)
 end
-fun glExtGetBufferPointervQCOM(target : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glExtGetBufferPointervQCOM(target : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(597, "glExtGetBufferPointervQCOM"), Pointer(Void).null).call(target, params)
 end
-fun glExtGetBuffersQCOM(buffers : Pointer(UInt32), max_buffers : Int32, num_buffers : Pointer(Int32)) : Void
+fun glExtGetBuffersQCOM(buffers : Pointer(UInt32), max_buffers : Int32, num_buffers : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(598, "glExtGetBuffersQCOM"), Pointer(Void).null).call(buffers, max_buffers, num_buffers)
 end
-fun glExtGetFramebuffersQCOM(framebuffers : Pointer(UInt32), max_framebuffers : Int32, num_framebuffers : Pointer(Int32)) : Void
+fun glExtGetFramebuffersQCOM(framebuffers : Pointer(UInt32), max_framebuffers : Int32, num_framebuffers : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(599, "glExtGetFramebuffersQCOM"), Pointer(Void).null).call(framebuffers, max_framebuffers, num_framebuffers)
 end
-fun glExtGetProgramBinarySourceQCOM(program : UInt32, shadertype : UInt32, source : Pointer(UInt8), length : Pointer(Int32)) : Void
+fun glExtGetProgramBinarySourceQCOM(program : UInt32, shadertype : UInt32, source : Pointer(UInt8), length : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(UInt8), Pointer(Int32), Nil).new(GL::Loader.command(600, "glExtGetProgramBinarySourceQCOM"), Pointer(Void).null).call(program, shadertype, source, length)
 end
-fun glExtGetProgramsQCOM(programs : Pointer(UInt32), max_programs : Int32, num_programs : Pointer(Int32)) : Void
+fun glExtGetProgramsQCOM(programs : Pointer(UInt32), max_programs : Int32, num_programs : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(601, "glExtGetProgramsQCOM"), Pointer(Void).null).call(programs, max_programs, num_programs)
 end
-fun glExtGetRenderbuffersQCOM(renderbuffers : Pointer(UInt32), max_renderbuffers : Int32, num_renderbuffers : Pointer(Int32)) : Void
+fun glExtGetRenderbuffersQCOM(renderbuffers : Pointer(UInt32), max_renderbuffers : Int32, num_renderbuffers : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(602, "glExtGetRenderbuffersQCOM"), Pointer(Void).null).call(renderbuffers, max_renderbuffers, num_renderbuffers)
 end
-fun glExtGetShadersQCOM(shaders : Pointer(UInt32), max_shaders : Int32, num_shaders : Pointer(Int32)) : Void
+fun glExtGetShadersQCOM(shaders : Pointer(UInt32), max_shaders : Int32, num_shaders : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(603, "glExtGetShadersQCOM"), Pointer(Void).null).call(shaders, max_shaders, num_shaders)
 end
-fun glExtGetTexLevelParameterivQCOM(texture : UInt32, face : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glExtGetTexLevelParameterivQCOM(texture : UInt32, face : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(604, "glExtGetTexLevelParameterivQCOM"), Pointer(Void).null).call(texture, face, level, pname, params)
 end
-fun glExtGetTexSubImageQCOM(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, texels : Pointer(Void)) : Void
+fun glExtGetTexSubImageQCOM(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, texels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(605, "glExtGetTexSubImageQCOM"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, texels)
 end
-fun glExtGetTexturesQCOM(textures : Pointer(UInt32), max_textures : Int32, num_textures : Pointer(Int32)) : Void
+fun glExtGetTexturesQCOM(textures : Pointer(UInt32), max_textures : Int32, num_textures : Pointer(Int32))
   Proc(Pointer(UInt32), Int32, Pointer(Int32), Nil).new(GL::Loader.command(606, "glExtGetTexturesQCOM"), Pointer(Void).null).call(textures, max_textures, num_textures)
 end
 fun glExtIsProgramBinaryQCOM(program : UInt32) : UInt8
   Proc(UInt32, UInt8).new(GL::Loader.command(607, "glExtIsProgramBinaryQCOM"), Pointer(Void).null).call(program)
 end
-fun glExtTexObjectStateOverrideiQCOM(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glExtTexObjectStateOverrideiQCOM(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(608, "glExtTexObjectStateOverrideiQCOM"), Pointer(Void).null).call(target, pname, param)
 end
-fun glExtractComponentEXT(res : UInt32, src : UInt32, num : UInt32) : Void
+fun glExtractComponentEXT(res : UInt32, src : UInt32, num : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(609, "glExtractComponentEXT"), Pointer(Void).null).call(res, src, num)
 end
-fun glFeedbackBufferxOES(n : Int32, type_ : UInt32, buffer : Pointer(Int32)) : Void
+fun glFeedbackBufferxOES(n : Int32, type_ : UInt32, buffer : Pointer(Int32))
   Proc(Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(610, "glFeedbackBufferxOES"), Pointer(Void).null).call(n, type_, buffer)
 end
 fun glFenceSync(condition : UInt32, flags : UInt32) : Pointer(Void)
@@ -1842,460 +1842,460 @@ end
 fun glFenceSyncAPPLE(condition : UInt32, flags : UInt32) : Pointer(Void)
   Proc(UInt32, UInt32, Pointer(Void)).new(GL::Loader.command(612, "glFenceSyncAPPLE"), Pointer(Void).null).call(condition, flags)
 end
-fun glFinalCombinerInputNV(variable : UInt32, input : UInt32, mapping : UInt32, component_usage : UInt32) : Void
+fun glFinalCombinerInputNV(variable : UInt32, input : UInt32, mapping : UInt32, component_usage : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(613, "glFinalCombinerInputNV"), Pointer(Void).null).call(variable, input, mapping, component_usage)
 end
 fun glFinishAsyncSGIX(markerp : Pointer(UInt32)) : Int32
   Proc(Pointer(UInt32), Int32).new(GL::Loader.command(614, "glFinishAsyncSGIX"), Pointer(Void).null).call(markerp)
 end
-fun glFinishFenceAPPLE(fence : UInt32) : Void
+fun glFinishFenceAPPLE(fence : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(615, "glFinishFenceAPPLE"), Pointer(Void).null).call(fence)
 end
-fun glFinishFenceNV(fence : UInt32) : Void
+fun glFinishFenceNV(fence : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(616, "glFinishFenceNV"), Pointer(Void).null).call(fence)
 end
-fun glFinishObjectAPPLE(object : UInt32, name : Int32) : Void
+fun glFinishObjectAPPLE(object : UInt32, name : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(617, "glFinishObjectAPPLE"), Pointer(Void).null).call(object, name)
 end
-fun glFinishTextureSUNX : Void
+fun glFinishTextureSUNX
   Proc(Nil).new(GL::Loader.command(618, "glFinishTextureSUNX"), Pointer(Void).null).call
 end
-fun glFlushMappedBufferRange(target : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr) : Void
+fun glFlushMappedBufferRange(target : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(619, "glFlushMappedBufferRange"), Pointer(Void).null).call(target, offset, length)
 end
-fun glFlushMappedBufferRangeAPPLE(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glFlushMappedBufferRangeAPPLE(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(620, "glFlushMappedBufferRangeAPPLE"), Pointer(Void).null).call(target, offset, size)
 end
-fun glFlushMappedBufferRangeEXT(target : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr) : Void
+fun glFlushMappedBufferRangeEXT(target : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(621, "glFlushMappedBufferRangeEXT"), Pointer(Void).null).call(target, offset, length)
 end
-fun glFlushMappedNamedBufferRange(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr) : Void
+fun glFlushMappedNamedBufferRange(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(622, "glFlushMappedNamedBufferRange"), Pointer(Void).null).call(buffer, offset, length)
 end
-fun glFlushMappedNamedBufferRangeEXT(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr) : Void
+fun glFlushMappedNamedBufferRangeEXT(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(623, "glFlushMappedNamedBufferRangeEXT"), Pointer(Void).null).call(buffer, offset, length)
 end
-fun glFlushPixelDataRangeNV(target : UInt32) : Void
+fun glFlushPixelDataRangeNV(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(624, "glFlushPixelDataRangeNV"), Pointer(Void).null).call(target)
 end
-fun glFlushRasterSGIX : Void
+fun glFlushRasterSGIX
   Proc(Nil).new(GL::Loader.command(625, "glFlushRasterSGIX"), Pointer(Void).null).call
 end
-fun glFlushStaticDataIBM(target : UInt32) : Void
+fun glFlushStaticDataIBM(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(626, "glFlushStaticDataIBM"), Pointer(Void).null).call(target)
 end
-fun glFlushVertexArrayRangeAPPLE(length : Int32, pointer : Pointer(Void)) : Void
+fun glFlushVertexArrayRangeAPPLE(length : Int32, pointer : Pointer(Void))
   Proc(Int32, Pointer(Void), Nil).new(GL::Loader.command(627, "glFlushVertexArrayRangeAPPLE"), Pointer(Void).null).call(length, pointer)
 end
-fun glFlushVertexArrayRangeNV : Void
+fun glFlushVertexArrayRangeNV
   Proc(Nil).new(GL::Loader.command(628, "glFlushVertexArrayRangeNV"), Pointer(Void).null).call
 end
-fun glFogCoordFormatNV(type_ : UInt32, stride : Int32) : Void
+fun glFogCoordFormatNV(type_ : UInt32, stride : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(629, "glFogCoordFormatNV"), Pointer(Void).null).call(type_, stride)
 end
-fun glFogCoordPointer(type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glFogCoordPointer(type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(630, "glFogCoordPointer"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glFogCoordPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glFogCoordPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(631, "glFogCoordPointerEXT"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glFogCoordPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glFogCoordPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(632, "glFogCoordPointerListIBM"), Pointer(Void).null).call(type_, stride, pointer, ptrstride)
 end
-fun glFogCoordd(coord : Float64) : Void
+fun glFogCoordd(coord : Float64)
   Proc(Float64, Nil).new(GL::Loader.command(633, "glFogCoordd"), Pointer(Void).null).call(coord)
 end
-fun glFogCoorddEXT(coord : Float64) : Void
+fun glFogCoorddEXT(coord : Float64)
   Proc(Float64, Nil).new(GL::Loader.command(634, "glFogCoorddEXT"), Pointer(Void).null).call(coord)
 end
-fun glFogCoorddv(coord : Pointer(Float64)) : Void
+fun glFogCoorddv(coord : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(635, "glFogCoorddv"), Pointer(Void).null).call(coord)
 end
-fun glFogCoorddvEXT(coord : Pointer(Float64)) : Void
+fun glFogCoorddvEXT(coord : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(636, "glFogCoorddvEXT"), Pointer(Void).null).call(coord)
 end
-fun glFogCoordf(coord : Float32) : Void
+fun glFogCoordf(coord : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(637, "glFogCoordf"), Pointer(Void).null).call(coord)
 end
-fun glFogCoordfEXT(coord : Float32) : Void
+fun glFogCoordfEXT(coord : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(638, "glFogCoordfEXT"), Pointer(Void).null).call(coord)
 end
-fun glFogCoordfv(coord : Pointer(Float32)) : Void
+fun glFogCoordfv(coord : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(639, "glFogCoordfv"), Pointer(Void).null).call(coord)
 end
-fun glFogCoordfvEXT(coord : Pointer(Float32)) : Void
+fun glFogCoordfvEXT(coord : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(640, "glFogCoordfvEXT"), Pointer(Void).null).call(coord)
 end
-fun glFogCoordhNV(fog : UInt16) : Void
+fun glFogCoordhNV(fog : UInt16)
   Proc(UInt16, Nil).new(GL::Loader.command(641, "glFogCoordhNV"), Pointer(Void).null).call(fog)
 end
-fun glFogCoordhvNV(fog : Pointer(UInt16)) : Void
+fun glFogCoordhvNV(fog : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(642, "glFogCoordhvNV"), Pointer(Void).null).call(fog)
 end
-fun glFogFuncSGIS(n : Int32, points : Pointer(Float32)) : Void
+fun glFogFuncSGIS(n : Int32, points : Pointer(Float32))
   Proc(Int32, Pointer(Float32), Nil).new(GL::Loader.command(643, "glFogFuncSGIS"), Pointer(Void).null).call(n, points)
 end
-fun glFogx(pname : UInt32, param : Int32) : Void
+fun glFogx(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(644, "glFogx"), Pointer(Void).null).call(pname, param)
 end
-fun glFogxOES(pname : UInt32, param : Int32) : Void
+fun glFogxOES(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(645, "glFogxOES"), Pointer(Void).null).call(pname, param)
 end
-fun glFogxv(pname : UInt32, param : Pointer(Int32)) : Void
+fun glFogxv(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(646, "glFogxv"), Pointer(Void).null).call(pname, param)
 end
-fun glFogxvOES(pname : UInt32, param : Pointer(Int32)) : Void
+fun glFogxvOES(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(647, "glFogxvOES"), Pointer(Void).null).call(pname, param)
 end
-fun glFragmentColorMaterialSGIX(face : UInt32, mode : UInt32) : Void
+fun glFragmentColorMaterialSGIX(face : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(648, "glFragmentColorMaterialSGIX"), Pointer(Void).null).call(face, mode)
 end
-fun glFragmentCoverageColorNV(color : UInt32) : Void
+fun glFragmentCoverageColorNV(color : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(649, "glFragmentCoverageColorNV"), Pointer(Void).null).call(color)
 end
-fun glFragmentLightModelfSGIX(pname : UInt32, param : Float32) : Void
+fun glFragmentLightModelfSGIX(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(650, "glFragmentLightModelfSGIX"), Pointer(Void).null).call(pname, param)
 end
-fun glFragmentLightModelfvSGIX(pname : UInt32, params : Pointer(Float32)) : Void
+fun glFragmentLightModelfvSGIX(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(651, "glFragmentLightModelfvSGIX"), Pointer(Void).null).call(pname, params)
 end
-fun glFragmentLightModeliSGIX(pname : UInt32, param : Int32) : Void
+fun glFragmentLightModeliSGIX(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(652, "glFragmentLightModeliSGIX"), Pointer(Void).null).call(pname, param)
 end
-fun glFragmentLightModelivSGIX(pname : UInt32, params : Pointer(Int32)) : Void
+fun glFragmentLightModelivSGIX(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(653, "glFragmentLightModelivSGIX"), Pointer(Void).null).call(pname, params)
 end
-fun glFragmentLightfSGIX(light : UInt32, pname : UInt32, param : Float32) : Void
+fun glFragmentLightfSGIX(light : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(654, "glFragmentLightfSGIX"), Pointer(Void).null).call(light, pname, param)
 end
-fun glFragmentLightfvSGIX(light : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glFragmentLightfvSGIX(light : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(655, "glFragmentLightfvSGIX"), Pointer(Void).null).call(light, pname, params)
 end
-fun glFragmentLightiSGIX(light : UInt32, pname : UInt32, param : Int32) : Void
+fun glFragmentLightiSGIX(light : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(656, "glFragmentLightiSGIX"), Pointer(Void).null).call(light, pname, param)
 end
-fun glFragmentLightivSGIX(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glFragmentLightivSGIX(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(657, "glFragmentLightivSGIX"), Pointer(Void).null).call(light, pname, params)
 end
-fun glFragmentMaterialfSGIX(face : UInt32, pname : UInt32, param : Float32) : Void
+fun glFragmentMaterialfSGIX(face : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(658, "glFragmentMaterialfSGIX"), Pointer(Void).null).call(face, pname, param)
 end
-fun glFragmentMaterialfvSGIX(face : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glFragmentMaterialfvSGIX(face : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(659, "glFragmentMaterialfvSGIX"), Pointer(Void).null).call(face, pname, params)
 end
-fun glFragmentMaterialiSGIX(face : UInt32, pname : UInt32, param : Int32) : Void
+fun glFragmentMaterialiSGIX(face : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(660, "glFragmentMaterialiSGIX"), Pointer(Void).null).call(face, pname, param)
 end
-fun glFragmentMaterialivSGIX(face : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glFragmentMaterialivSGIX(face : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(661, "glFragmentMaterialivSGIX"), Pointer(Void).null).call(face, pname, params)
 end
-fun glFrameTerminatorGREMEDY : Void
+fun glFrameTerminatorGREMEDY
   Proc(Nil).new(GL::Loader.command(662, "glFrameTerminatorGREMEDY"), Pointer(Void).null).call
 end
-fun glFrameZoomSGIX(factor : Int32) : Void
+fun glFrameZoomSGIX(factor : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(663, "glFrameZoomSGIX"), Pointer(Void).null).call(factor)
 end
-fun glFramebufferDrawBufferEXT(framebuffer : UInt32, mode : UInt32) : Void
+fun glFramebufferDrawBufferEXT(framebuffer : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(664, "glFramebufferDrawBufferEXT"), Pointer(Void).null).call(framebuffer, mode)
 end
-fun glFramebufferDrawBuffersEXT(framebuffer : UInt32, n : Int32, bufs : Pointer(UInt32)) : Void
+fun glFramebufferDrawBuffersEXT(framebuffer : UInt32, n : Int32, bufs : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(665, "glFramebufferDrawBuffersEXT"), Pointer(Void).null).call(framebuffer, n, bufs)
 end
-fun glFramebufferFetchBarrierEXT : Void
+fun glFramebufferFetchBarrierEXT
   Proc(Nil).new(GL::Loader.command(666, "glFramebufferFetchBarrierEXT"), Pointer(Void).null).call
 end
-fun glFramebufferFetchBarrierQCOM : Void
+fun glFramebufferFetchBarrierQCOM
   Proc(Nil).new(GL::Loader.command(667, "glFramebufferFetchBarrierQCOM"), Pointer(Void).null).call
 end
-fun glFramebufferFoveationConfigQCOM(framebuffer : UInt32, num_layers : UInt32, focal_points_per_layer : UInt32, requested_features : UInt32, provided_features : Pointer(UInt32)) : Void
+fun glFramebufferFoveationConfigQCOM(framebuffer : UInt32, num_layers : UInt32, focal_points_per_layer : UInt32, requested_features : UInt32, provided_features : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(668, "glFramebufferFoveationConfigQCOM"), Pointer(Void).null).call(framebuffer, num_layers, focal_points_per_layer, requested_features, provided_features)
 end
-fun glFramebufferFoveationParametersQCOM(framebuffer : UInt32, layer : UInt32, focal_point : UInt32, focal_x : Float32, focal_y : Float32, gain_x : Float32, gain_y : Float32, fovea_area : Float32) : Void
+fun glFramebufferFoveationParametersQCOM(framebuffer : UInt32, layer : UInt32, focal_point : UInt32, focal_x : Float32, focal_y : Float32, gain_x : Float32, gain_y : Float32, fovea_area : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(669, "glFramebufferFoveationParametersQCOM"), Pointer(Void).null).call(framebuffer, layer, focal_point, focal_x, focal_y, gain_x, gain_y, fovea_area)
 end
-fun glFramebufferParameteri(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glFramebufferParameteri(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(670, "glFramebufferParameteri"), Pointer(Void).null).call(target, pname, param)
 end
-fun glFramebufferPixelLocalStorageSizeEXT(target : UInt32, size : Int32) : Void
+fun glFramebufferPixelLocalStorageSizeEXT(target : UInt32, size : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(671, "glFramebufferPixelLocalStorageSizeEXT"), Pointer(Void).null).call(target, size)
 end
-fun glFramebufferReadBufferEXT(framebuffer : UInt32, mode : UInt32) : Void
+fun glFramebufferReadBufferEXT(framebuffer : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(672, "glFramebufferReadBufferEXT"), Pointer(Void).null).call(framebuffer, mode)
 end
-fun glFramebufferRenderbuffer(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32) : Void
+fun glFramebufferRenderbuffer(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(673, "glFramebufferRenderbuffer"), Pointer(Void).null).call(target, attachment, renderbuffertarget, renderbuffer)
 end
-fun glFramebufferRenderbufferEXT(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32) : Void
+fun glFramebufferRenderbufferEXT(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(674, "glFramebufferRenderbufferEXT"), Pointer(Void).null).call(target, attachment, renderbuffertarget, renderbuffer)
 end
-fun glFramebufferRenderbufferOES(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32) : Void
+fun glFramebufferRenderbufferOES(target : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(675, "glFramebufferRenderbufferOES"), Pointer(Void).null).call(target, attachment, renderbuffertarget, renderbuffer)
 end
-fun glFramebufferSampleLocationsfvARB(target : UInt32, start : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glFramebufferSampleLocationsfvARB(target : UInt32, start : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(676, "glFramebufferSampleLocationsfvARB"), Pointer(Void).null).call(target, start, count, v)
 end
-fun glFramebufferSampleLocationsfvNV(target : UInt32, start : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glFramebufferSampleLocationsfvNV(target : UInt32, start : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(677, "glFramebufferSampleLocationsfvNV"), Pointer(Void).null).call(target, start, count, v)
 end
-fun glFramebufferSamplePositionsfvAMD(target : UInt32, numsamples : UInt32, pixelindex : UInt32, values : Pointer(Float32)) : Void
+fun glFramebufferSamplePositionsfvAMD(target : UInt32, numsamples : UInt32, pixelindex : UInt32, values : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(678, "glFramebufferSamplePositionsfvAMD"), Pointer(Void).null).call(target, numsamples, pixelindex, values)
 end
-fun glFramebufferShadingRateEXT(target : UInt32, attachment : UInt32, texture : UInt32, base_layer : Int32, num_layers : Int32, texel_width : Int32, texel_height : Int32) : Void
+fun glFramebufferShadingRateEXT(target : UInt32, attachment : UInt32, texture : UInt32, base_layer : Int32, num_layers : Int32, texel_width : Int32, texel_height : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(679, "glFramebufferShadingRateEXT"), Pointer(Void).null).call(target, attachment, texture, base_layer, num_layers, texel_width, texel_height)
 end
-fun glFramebufferTexture(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(680, "glFramebufferTexture"), Pointer(Void).null).call(target, attachment, texture, level)
 end
-fun glFramebufferTexture1D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture1D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(681, "glFramebufferTexture1D"), Pointer(Void).null).call(target, attachment, textarget, texture, level)
 end
-fun glFramebufferTexture1DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture1DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(682, "glFramebufferTexture1DEXT"), Pointer(Void).null).call(target, attachment, textarget, texture, level)
 end
-fun glFramebufferTexture2D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture2D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(683, "glFramebufferTexture2D"), Pointer(Void).null).call(target, attachment, textarget, texture, level)
 end
-fun glFramebufferTexture2DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture2DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(684, "glFramebufferTexture2DEXT"), Pointer(Void).null).call(target, attachment, textarget, texture, level)
 end
-fun glFramebufferTexture2DDownsampleIMG(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, xscale : Int32, yscale : Int32) : Void
+fun glFramebufferTexture2DDownsampleIMG(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, xscale : Int32, yscale : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(685, "glFramebufferTexture2DDownsampleIMG"), Pointer(Void).null).call(target, attachment, textarget, texture, level, xscale, yscale)
 end
-fun glFramebufferTexture2DMultisampleEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, samples : Int32) : Void
+fun glFramebufferTexture2DMultisampleEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, samples : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(686, "glFramebufferTexture2DMultisampleEXT"), Pointer(Void).null).call(target, attachment, textarget, texture, level, samples)
 end
-fun glFramebufferTexture2DMultisampleIMG(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, samples : Int32) : Void
+fun glFramebufferTexture2DMultisampleIMG(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, samples : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(687, "glFramebufferTexture2DMultisampleIMG"), Pointer(Void).null).call(target, attachment, textarget, texture, level, samples)
 end
-fun glFramebufferTexture2DOES(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTexture2DOES(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(688, "glFramebufferTexture2DOES"), Pointer(Void).null).call(target, attachment, textarget, texture, level)
 end
-fun glFramebufferTexture3D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32) : Void
+fun glFramebufferTexture3D(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(689, "glFramebufferTexture3D"), Pointer(Void).null).call(target, attachment, textarget, texture, level, zoffset)
 end
-fun glFramebufferTexture3DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32) : Void
+fun glFramebufferTexture3DEXT(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(690, "glFramebufferTexture3DEXT"), Pointer(Void).null).call(target, attachment, textarget, texture, level, zoffset)
 end
-fun glFramebufferTexture3DOES(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32) : Void
+fun glFramebufferTexture3DOES(target : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(691, "glFramebufferTexture3DOES"), Pointer(Void).null).call(target, attachment, textarget, texture, level, zoffset)
 end
-fun glFramebufferTextureARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTextureARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(692, "glFramebufferTextureARB"), Pointer(Void).null).call(target, attachment, texture, level)
 end
-fun glFramebufferTextureEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTextureEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(693, "glFramebufferTextureEXT"), Pointer(Void).null).call(target, attachment, texture, level)
 end
-fun glFramebufferTextureFaceARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32) : Void
+fun glFramebufferTextureFaceARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Nil).new(GL::Loader.command(694, "glFramebufferTextureFaceARB"), Pointer(Void).null).call(target, attachment, texture, level, face)
 end
-fun glFramebufferTextureFaceEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32) : Void
+fun glFramebufferTextureFaceEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Nil).new(GL::Loader.command(695, "glFramebufferTextureFaceEXT"), Pointer(Void).null).call(target, attachment, texture, level, face)
 end
-fun glFramebufferTextureLayer(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32) : Void
+fun glFramebufferTextureLayer(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(696, "glFramebufferTextureLayer"), Pointer(Void).null).call(target, attachment, texture, level, layer)
 end
-fun glFramebufferTextureLayerARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32) : Void
+fun glFramebufferTextureLayerARB(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(697, "glFramebufferTextureLayerARB"), Pointer(Void).null).call(target, attachment, texture, level, layer)
 end
-fun glFramebufferTextureLayerEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32) : Void
+fun glFramebufferTextureLayerEXT(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(698, "glFramebufferTextureLayerEXT"), Pointer(Void).null).call(target, attachment, texture, level, layer)
 end
-fun glFramebufferTextureLayerDownsampleIMG(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32, xscale : Int32, yscale : Int32) : Void
+fun glFramebufferTextureLayerDownsampleIMG(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32, xscale : Int32, yscale : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(699, "glFramebufferTextureLayerDownsampleIMG"), Pointer(Void).null).call(target, attachment, texture, level, layer, xscale, yscale)
 end
-fun glFramebufferTextureMultisampleMultiviewOVR(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, samples : Int32, base_view_index : Int32, num_views : Int32) : Void
+fun glFramebufferTextureMultisampleMultiviewOVR(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, samples : Int32, base_view_index : Int32, num_views : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(700, "glFramebufferTextureMultisampleMultiviewOVR"), Pointer(Void).null).call(target, attachment, texture, level, samples, base_view_index, num_views)
 end
-fun glFramebufferTextureMultiviewOVR(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, base_view_index : Int32, num_views : Int32) : Void
+fun glFramebufferTextureMultiviewOVR(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32, base_view_index : Int32, num_views : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(701, "glFramebufferTextureMultiviewOVR"), Pointer(Void).null).call(target, attachment, texture, level, base_view_index, num_views)
 end
-fun glFramebufferTextureOES(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glFramebufferTextureOES(target : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(702, "glFramebufferTextureOES"), Pointer(Void).null).call(target, attachment, texture, level)
 end
-fun glFreeObjectBufferATI(buffer : UInt32) : Void
+fun glFreeObjectBufferATI(buffer : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(703, "glFreeObjectBufferATI"), Pointer(Void).null).call(buffer)
 end
-fun glFrustumf(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32) : Void
+fun glFrustumf(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(704, "glFrustumf"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glFrustumfOES(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32) : Void
+fun glFrustumfOES(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(705, "glFrustumfOES"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glFrustumx(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32) : Void
+fun glFrustumx(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(706, "glFrustumx"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glFrustumxOES(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32) : Void
+fun glFrustumxOES(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(707, "glFrustumxOES"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
 fun glGenAsyncMarkersSGIX(range : Int32) : UInt32
   Proc(Int32, UInt32).new(GL::Loader.command(708, "glGenAsyncMarkersSGIX"), Pointer(Void).null).call(range)
 end
-fun glGenBuffers(n : Int32, buffers : Pointer(UInt32)) : Void
+fun glGenBuffers(n : Int32, buffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(709, "glGenBuffers"), Pointer(Void).null).call(n, buffers)
 end
-fun glGenBuffersARB(n : Int32, buffers : Pointer(UInt32)) : Void
+fun glGenBuffersARB(n : Int32, buffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(710, "glGenBuffersARB"), Pointer(Void).null).call(n, buffers)
 end
-fun glGenFencesAPPLE(n : Int32, fences : Pointer(UInt32)) : Void
+fun glGenFencesAPPLE(n : Int32, fences : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(711, "glGenFencesAPPLE"), Pointer(Void).null).call(n, fences)
 end
-fun glGenFencesNV(n : Int32, fences : Pointer(UInt32)) : Void
+fun glGenFencesNV(n : Int32, fences : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(712, "glGenFencesNV"), Pointer(Void).null).call(n, fences)
 end
 fun glGenFragmentShadersATI(range : UInt32) : UInt32
   Proc(UInt32, UInt32).new(GL::Loader.command(713, "glGenFragmentShadersATI"), Pointer(Void).null).call(range)
 end
-fun glGenFramebuffers(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glGenFramebuffers(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(714, "glGenFramebuffers"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glGenFramebuffersEXT(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glGenFramebuffersEXT(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(715, "glGenFramebuffersEXT"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glGenFramebuffersOES(n : Int32, framebuffers : Pointer(UInt32)) : Void
+fun glGenFramebuffersOES(n : Int32, framebuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(716, "glGenFramebuffersOES"), Pointer(Void).null).call(n, framebuffers)
 end
-fun glGenNamesAMD(identifier : UInt32, num : UInt32, names : Pointer(UInt32)) : Void
+fun glGenNamesAMD(identifier : UInt32, num : UInt32, names : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(717, "glGenNamesAMD"), Pointer(Void).null).call(identifier, num, names)
 end
-fun glGenOcclusionQueriesNV(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenOcclusionQueriesNV(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(718, "glGenOcclusionQueriesNV"), Pointer(Void).null).call(n, ids)
 end
 fun glGenPathsNV(range : Int32) : UInt32
   Proc(Int32, UInt32).new(GL::Loader.command(719, "glGenPathsNV"), Pointer(Void).null).call(range)
 end
-fun glGenPerfMonitorsAMD(n : Int32, monitors : Pointer(UInt32)) : Void
+fun glGenPerfMonitorsAMD(n : Int32, monitors : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(720, "glGenPerfMonitorsAMD"), Pointer(Void).null).call(n, monitors)
 end
-fun glGenProgramPipelines(n : Int32, pipelines : Pointer(UInt32)) : Void
+fun glGenProgramPipelines(n : Int32, pipelines : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(721, "glGenProgramPipelines"), Pointer(Void).null).call(n, pipelines)
 end
-fun glGenProgramPipelinesEXT(n : Int32, pipelines : Pointer(UInt32)) : Void
+fun glGenProgramPipelinesEXT(n : Int32, pipelines : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(722, "glGenProgramPipelinesEXT"), Pointer(Void).null).call(n, pipelines)
 end
-fun glGenProgramsARB(n : Int32, programs : Pointer(UInt32)) : Void
+fun glGenProgramsARB(n : Int32, programs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(723, "glGenProgramsARB"), Pointer(Void).null).call(n, programs)
 end
-fun glGenProgramsNV(n : Int32, programs : Pointer(UInt32)) : Void
+fun glGenProgramsNV(n : Int32, programs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(724, "glGenProgramsNV"), Pointer(Void).null).call(n, programs)
 end
-fun glGenQueries(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenQueries(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(725, "glGenQueries"), Pointer(Void).null).call(n, ids)
 end
-fun glGenQueriesARB(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenQueriesARB(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(726, "glGenQueriesARB"), Pointer(Void).null).call(n, ids)
 end
-fun glGenQueriesEXT(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenQueriesEXT(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(727, "glGenQueriesEXT"), Pointer(Void).null).call(n, ids)
 end
-fun glGenQueryResourceTagNV(n : Int32, tag_ids : Pointer(Int32)) : Void
+fun glGenQueryResourceTagNV(n : Int32, tag_ids : Pointer(Int32))
   Proc(Int32, Pointer(Int32), Nil).new(GL::Loader.command(728, "glGenQueryResourceTagNV"), Pointer(Void).null).call(n, tag_ids)
 end
-fun glGenRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glGenRenderbuffers(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(729, "glGenRenderbuffers"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glGenRenderbuffersEXT(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glGenRenderbuffersEXT(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(730, "glGenRenderbuffersEXT"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glGenRenderbuffersOES(n : Int32, renderbuffers : Pointer(UInt32)) : Void
+fun glGenRenderbuffersOES(n : Int32, renderbuffers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(731, "glGenRenderbuffersOES"), Pointer(Void).null).call(n, renderbuffers)
 end
-fun glGenSamplers(count : Int32, samplers : Pointer(UInt32)) : Void
+fun glGenSamplers(count : Int32, samplers : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(732, "glGenSamplers"), Pointer(Void).null).call(count, samplers)
 end
-fun glGenSemaphoresEXT(n : Int32, semaphores : Pointer(UInt32)) : Void
+fun glGenSemaphoresEXT(n : Int32, semaphores : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(733, "glGenSemaphoresEXT"), Pointer(Void).null).call(n, semaphores)
 end
 fun glGenSymbolsEXT(datatype : UInt32, storagetype : UInt32, range : UInt32, components : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32).new(GL::Loader.command(734, "glGenSymbolsEXT"), Pointer(Void).null).call(datatype, storagetype, range, components)
 end
-fun glGenTexturesEXT(n : Int32, textures : Pointer(UInt32)) : Void
+fun glGenTexturesEXT(n : Int32, textures : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(735, "glGenTexturesEXT"), Pointer(Void).null).call(n, textures)
 end
-fun glGenTransformFeedbacks(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenTransformFeedbacks(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(736, "glGenTransformFeedbacks"), Pointer(Void).null).call(n, ids)
 end
-fun glGenTransformFeedbacksNV(n : Int32, ids : Pointer(UInt32)) : Void
+fun glGenTransformFeedbacksNV(n : Int32, ids : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(737, "glGenTransformFeedbacksNV"), Pointer(Void).null).call(n, ids)
 end
-fun glGenVertexArrays(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glGenVertexArrays(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(738, "glGenVertexArrays"), Pointer(Void).null).call(n, arrays)
 end
-fun glGenVertexArraysAPPLE(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glGenVertexArraysAPPLE(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(739, "glGenVertexArraysAPPLE"), Pointer(Void).null).call(n, arrays)
 end
-fun glGenVertexArraysOES(n : Int32, arrays : Pointer(UInt32)) : Void
+fun glGenVertexArraysOES(n : Int32, arrays : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(740, "glGenVertexArraysOES"), Pointer(Void).null).call(n, arrays)
 end
 fun glGenVertexShadersEXT(range : UInt32) : UInt32
   Proc(UInt32, UInt32).new(GL::Loader.command(741, "glGenVertexShadersEXT"), Pointer(Void).null).call(range)
 end
-fun glGenerateMipmap(target : UInt32) : Void
+fun glGenerateMipmap(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(742, "glGenerateMipmap"), Pointer(Void).null).call(target)
 end
-fun glGenerateMipmapEXT(target : UInt32) : Void
+fun glGenerateMipmapEXT(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(743, "glGenerateMipmapEXT"), Pointer(Void).null).call(target)
 end
-fun glGenerateMipmapOES(target : UInt32) : Void
+fun glGenerateMipmapOES(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(744, "glGenerateMipmapOES"), Pointer(Void).null).call(target)
 end
-fun glGenerateMultiTexMipmapEXT(texunit : UInt32, target : UInt32) : Void
+fun glGenerateMultiTexMipmapEXT(texunit : UInt32, target : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(745, "glGenerateMultiTexMipmapEXT"), Pointer(Void).null).call(texunit, target)
 end
-fun glGenerateTextureMipmap(texture : UInt32) : Void
+fun glGenerateTextureMipmap(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(746, "glGenerateTextureMipmap"), Pointer(Void).null).call(texture)
 end
-fun glGenerateTextureMipmapEXT(texture : UInt32, target : UInt32) : Void
+fun glGenerateTextureMipmapEXT(texture : UInt32, target : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(747, "glGenerateTextureMipmapEXT"), Pointer(Void).null).call(texture, target)
 end
-fun glGetActiveAtomicCounterBufferiv(program : UInt32, buffer_index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetActiveAtomicCounterBufferiv(program : UInt32, buffer_index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(748, "glGetActiveAtomicCounterBufferiv"), Pointer(Void).null).call(program, buffer_index, pname, params)
 end
-fun glGetActiveAttrib(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetActiveAttrib(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(749, "glGetActiveAttrib"), Pointer(Void).null).call(program, index, buf_size, length, size, type_, name)
 end
-fun glGetActiveAttribARB(program_obj : LibGL::HandleARB, index : UInt32, max_length : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetActiveAttribARB(program_obj : LibGL::HandleARB, index : UInt32, max_length : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(LibGL::HandleARB, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(750, "glGetActiveAttribARB"), Pointer(Void).null).call(program_obj, index, max_length, length, size, type_, name)
 end
-fun glGetActiveSubroutineName(program : UInt32, shadertype : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8)) : Void
+fun glGetActiveSubroutineName(program : UInt32, shadertype : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(751, "glGetActiveSubroutineName"), Pointer(Void).null).call(program, shadertype, index, buf_size, length, name)
 end
-fun glGetActiveSubroutineUniformName(program : UInt32, shadertype : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8)) : Void
+fun glGetActiveSubroutineUniformName(program : UInt32, shadertype : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(752, "glGetActiveSubroutineUniformName"), Pointer(Void).null).call(program, shadertype, index, buf_size, length, name)
 end
-fun glGetActiveSubroutineUniformiv(program : UInt32, shadertype : UInt32, index : UInt32, pname : UInt32, values : Pointer(Int32)) : Void
+fun glGetActiveSubroutineUniformiv(program : UInt32, shadertype : UInt32, index : UInt32, pname : UInt32, values : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(753, "glGetActiveSubroutineUniformiv"), Pointer(Void).null).call(program, shadertype, index, pname, values)
 end
-fun glGetActiveUniform(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetActiveUniform(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(754, "glGetActiveUniform"), Pointer(Void).null).call(program, index, buf_size, length, size, type_, name)
 end
-fun glGetActiveUniformARB(program_obj : LibGL::HandleARB, index : UInt32, max_length : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetActiveUniformARB(program_obj : LibGL::HandleARB, index : UInt32, max_length : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(LibGL::HandleARB, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(755, "glGetActiveUniformARB"), Pointer(Void).null).call(program_obj, index, max_length, length, size, type_, name)
 end
-fun glGetActiveUniformBlockName(program : UInt32, uniform_block_index : UInt32, buf_size : Int32, length : Pointer(Int32), uniform_block_name : Pointer(UInt8)) : Void
+fun glGetActiveUniformBlockName(program : UInt32, uniform_block_index : UInt32, buf_size : Int32, length : Pointer(Int32), uniform_block_name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(756, "glGetActiveUniformBlockName"), Pointer(Void).null).call(program, uniform_block_index, buf_size, length, uniform_block_name)
 end
-fun glGetActiveUniformBlockiv(program : UInt32, uniform_block_index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetActiveUniformBlockiv(program : UInt32, uniform_block_index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(757, "glGetActiveUniformBlockiv"), Pointer(Void).null).call(program, uniform_block_index, pname, params)
 end
-fun glGetActiveUniformName(program : UInt32, uniform_index : UInt32, buf_size : Int32, length : Pointer(Int32), uniform_name : Pointer(UInt8)) : Void
+fun glGetActiveUniformName(program : UInt32, uniform_index : UInt32, buf_size : Int32, length : Pointer(Int32), uniform_name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(758, "glGetActiveUniformName"), Pointer(Void).null).call(program, uniform_index, buf_size, length, uniform_name)
 end
-fun glGetActiveUniformsiv(program : UInt32, uniform_count : Int32, uniform_indices : Pointer(UInt32), pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetActiveUniformsiv(program : UInt32, uniform_count : Int32, uniform_indices : Pointer(UInt32), pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(UInt32), UInt32, Pointer(Int32), Nil).new(GL::Loader.command(759, "glGetActiveUniformsiv"), Pointer(Void).null).call(program, uniform_count, uniform_indices, pname, params)
 end
-fun glGetActiveVaryingNV(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetActiveVaryingNV(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(760, "glGetActiveVaryingNV"), Pointer(Void).null).call(program, index, buf_size, length, size, type_, name)
 end
-fun glGetArrayObjectfvATI(array : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetArrayObjectfvATI(array : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(761, "glGetArrayObjectfvATI"), Pointer(Void).null).call(array, pname, params)
 end
-fun glGetArrayObjectivATI(array : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetArrayObjectivATI(array : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(762, "glGetArrayObjectivATI"), Pointer(Void).null).call(array, pname, params)
 end
-fun glGetAttachedObjectsARB(container_obj : LibGL::HandleARB, max_count : Int32, count : Pointer(Int32), obj : Pointer(LibGL::HandleARB)) : Void
+fun glGetAttachedObjectsARB(container_obj : LibGL::HandleARB, max_count : Int32, count : Pointer(Int32), obj : Pointer(LibGL::HandleARB))
   Proc(LibGL::HandleARB, Int32, Pointer(Int32), Pointer(LibGL::HandleARB), Nil).new(GL::Loader.command(763, "glGetAttachedObjectsARB"), Pointer(Void).null).call(container_obj, max_count, count, obj)
 end
-fun glGetAttachedShaders(program : UInt32, max_count : Int32, count : Pointer(Int32), shaders : Pointer(UInt32)) : Void
+fun glGetAttachedShaders(program : UInt32, max_count : Int32, count : Pointer(Int32), shaders : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt32), Nil).new(GL::Loader.command(764, "glGetAttachedShaders"), Pointer(Void).null).call(program, max_count, count, shaders)
 end
 fun glGetAttribLocation(program : UInt32, name : Pointer(UInt8)) : Int32
@@ -2304,136 +2304,136 @@ end
 fun glGetAttribLocationARB(program_obj : LibGL::HandleARB, name : Pointer(UInt8)) : Int32
   Proc(LibGL::HandleARB, Pointer(UInt8), Int32).new(GL::Loader.command(766, "glGetAttribLocationARB"), Pointer(Void).null).call(program_obj, name)
 end
-fun glGetBooleanIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(UInt8)) : Void
+fun glGetBooleanIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(767, "glGetBooleanIndexedvEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetBooleani_v(target : UInt32, index : UInt32, data : Pointer(UInt8)) : Void
+fun glGetBooleani_v(target : UInt32, index : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(768, "glGetBooleani_v"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetBufferParameteri64v(target : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetBufferParameteri64v(target : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(769, "glGetBufferParameteri64v"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetBufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(770, "glGetBufferParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferParameterivARB(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetBufferParameterivARB(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(771, "glGetBufferParameterivARB"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferParameterui64vNV(target : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetBufferParameterui64vNV(target : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(772, "glGetBufferParameterui64vNV"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferPointerv(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetBufferPointerv(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(773, "glGetBufferPointerv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferPointervARB(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetBufferPointervARB(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(774, "glGetBufferPointervARB"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferPointervOES(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetBufferPointervOES(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(775, "glGetBufferPointervOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetBufferSubData(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glGetBufferSubData(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(776, "glGetBufferSubData"), Pointer(Void).null).call(target, offset, size, data)
 end
-fun glGetBufferSubDataARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glGetBufferSubDataARB(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(777, "glGetBufferSubDataARB"), Pointer(Void).null).call(target, offset, size, data)
 end
-fun glGetClipPlanef(plane : UInt32, equation : Pointer(Float32)) : Void
+fun glGetClipPlanef(plane : UInt32, equation : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(778, "glGetClipPlanef"), Pointer(Void).null).call(plane, equation)
 end
-fun glGetClipPlanefOES(plane : UInt32, equation : Pointer(Float32)) : Void
+fun glGetClipPlanefOES(plane : UInt32, equation : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(779, "glGetClipPlanefOES"), Pointer(Void).null).call(plane, equation)
 end
-fun glGetClipPlanex(plane : UInt32, equation : Pointer(Int32)) : Void
+fun glGetClipPlanex(plane : UInt32, equation : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(780, "glGetClipPlanex"), Pointer(Void).null).call(plane, equation)
 end
-fun glGetClipPlanexOES(plane : UInt32, equation : Pointer(Int32)) : Void
+fun glGetClipPlanexOES(plane : UInt32, equation : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(781, "glGetClipPlanexOES"), Pointer(Void).null).call(plane, equation)
 end
-fun glGetColorTable(target : UInt32, format : UInt32, type_ : UInt32, table : Pointer(Void)) : Void
+fun glGetColorTable(target : UInt32, format : UInt32, type_ : UInt32, table : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(782, "glGetColorTable"), Pointer(Void).null).call(target, format, type_, table)
 end
-fun glGetColorTableEXT(target : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void)) : Void
+fun glGetColorTableEXT(target : UInt32, format : UInt32, type_ : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(783, "glGetColorTableEXT"), Pointer(Void).null).call(target, format, type_, data)
 end
-fun glGetColorTableParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetColorTableParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(784, "glGetColorTableParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetColorTableParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(785, "glGetColorTableParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableParameterfvSGI(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetColorTableParameterfvSGI(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(786, "glGetColorTableParameterfvSGI"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetColorTableParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(787, "glGetColorTableParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetColorTableParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(788, "glGetColorTableParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableParameterivSGI(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetColorTableParameterivSGI(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(789, "glGetColorTableParameterivSGI"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetColorTableSGI(target : UInt32, format : UInt32, type_ : UInt32, table : Pointer(Void)) : Void
+fun glGetColorTableSGI(target : UInt32, format : UInt32, type_ : UInt32, table : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(790, "glGetColorTableSGI"), Pointer(Void).null).call(target, format, type_, table)
 end
-fun glGetCombinerInputParameterfvNV(stage : UInt32, portion : UInt32, variable : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetCombinerInputParameterfvNV(stage : UInt32, portion : UInt32, variable : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(791, "glGetCombinerInputParameterfvNV"), Pointer(Void).null).call(stage, portion, variable, pname, params)
 end
-fun glGetCombinerInputParameterivNV(stage : UInt32, portion : UInt32, variable : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetCombinerInputParameterivNV(stage : UInt32, portion : UInt32, variable : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(792, "glGetCombinerInputParameterivNV"), Pointer(Void).null).call(stage, portion, variable, pname, params)
 end
-fun glGetCombinerOutputParameterfvNV(stage : UInt32, portion : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetCombinerOutputParameterfvNV(stage : UInt32, portion : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(793, "glGetCombinerOutputParameterfvNV"), Pointer(Void).null).call(stage, portion, pname, params)
 end
-fun glGetCombinerOutputParameterivNV(stage : UInt32, portion : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetCombinerOutputParameterivNV(stage : UInt32, portion : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(794, "glGetCombinerOutputParameterivNV"), Pointer(Void).null).call(stage, portion, pname, params)
 end
-fun glGetCombinerStageParameterfvNV(stage : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetCombinerStageParameterfvNV(stage : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(795, "glGetCombinerStageParameterfvNV"), Pointer(Void).null).call(stage, pname, params)
 end
 fun glGetCommandHeaderNV(token_id : UInt32, size : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32).new(GL::Loader.command(796, "glGetCommandHeaderNV"), Pointer(Void).null).call(token_id, size)
 end
-fun glGetCompressedMultiTexImageEXT(texunit : UInt32, target : UInt32, lod : Int32, img : Pointer(Void)) : Void
+fun glGetCompressedMultiTexImageEXT(texunit : UInt32, target : UInt32, lod : Int32, img : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(797, "glGetCompressedMultiTexImageEXT"), Pointer(Void).null).call(texunit, target, lod, img)
 end
-fun glGetCompressedTexImage(target : UInt32, level : Int32, img : Pointer(Void)) : Void
+fun glGetCompressedTexImage(target : UInt32, level : Int32, img : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(798, "glGetCompressedTexImage"), Pointer(Void).null).call(target, level, img)
 end
-fun glGetCompressedTexImageARB(target : UInt32, level : Int32, img : Pointer(Void)) : Void
+fun glGetCompressedTexImageARB(target : UInt32, level : Int32, img : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(799, "glGetCompressedTexImageARB"), Pointer(Void).null).call(target, level, img)
 end
-fun glGetCompressedTextureImage(texture : UInt32, level : Int32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetCompressedTextureImage(texture : UInt32, level : Int32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(800, "glGetCompressedTextureImage"), Pointer(Void).null).call(texture, level, buf_size, pixels)
 end
-fun glGetCompressedTextureImageEXT(texture : UInt32, target : UInt32, lod : Int32, img : Pointer(Void)) : Void
+fun glGetCompressedTextureImageEXT(texture : UInt32, target : UInt32, lod : Int32, img : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(801, "glGetCompressedTextureImageEXT"), Pointer(Void).null).call(texture, target, lod, img)
 end
-fun glGetCompressedTextureSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetCompressedTextureSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(802, "glGetCompressedTextureSubImage"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, buf_size, pixels)
 end
-fun glGetConvolutionFilter(target : UInt32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glGetConvolutionFilter(target : UInt32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(803, "glGetConvolutionFilter"), Pointer(Void).null).call(target, format, type_, image)
 end
-fun glGetConvolutionFilterEXT(target : UInt32, format : UInt32, type_ : UInt32, image : Pointer(Void)) : Void
+fun glGetConvolutionFilterEXT(target : UInt32, format : UInt32, type_ : UInt32, image : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(804, "glGetConvolutionFilterEXT"), Pointer(Void).null).call(target, format, type_, image)
 end
-fun glGetConvolutionParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetConvolutionParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(805, "glGetConvolutionParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetConvolutionParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetConvolutionParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(806, "glGetConvolutionParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetConvolutionParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetConvolutionParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(807, "glGetConvolutionParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetConvolutionParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetConvolutionParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(808, "glGetConvolutionParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetConvolutionParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetConvolutionParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(809, "glGetConvolutionParameterxvOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetCoverageModulationTableNV(buf_size : Int32, v : Pointer(Float32)) : Void
+fun glGetCoverageModulationTableNV(buf_size : Int32, v : Pointer(Float32))
   Proc(Int32, Pointer(Float32), Nil).new(GL::Loader.command(810, "glGetCoverageModulationTableNV"), Pointer(Void).null).call(buf_size, v)
 end
 fun glGetDebugMessageLog(count : UInt32, buf_size : Int32, sources : Pointer(UInt32), types : Pointer(UInt32), ids : Pointer(UInt32), severities : Pointer(UInt32), lengths : Pointer(Int32), message_log : Pointer(UInt8)) : UInt32
@@ -2448,58 +2448,58 @@ end
 fun glGetDebugMessageLogKHR(count : UInt32, buf_size : Int32, sources : Pointer(UInt32), types : Pointer(UInt32), ids : Pointer(UInt32), severities : Pointer(UInt32), lengths : Pointer(Int32), message_log : Pointer(UInt8)) : UInt32
   Proc(UInt32, Int32, Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Pointer(Int32), Pointer(UInt8), UInt32).new(GL::Loader.command(814, "glGetDebugMessageLogKHR"), Pointer(Void).null).call(count, buf_size, sources, types, ids, severities, lengths, message_log)
 end
-fun glGetDetailTexFuncSGIS(target : UInt32, points : Pointer(Float32)) : Void
+fun glGetDetailTexFuncSGIS(target : UInt32, points : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(815, "glGetDetailTexFuncSGIS"), Pointer(Void).null).call(target, points)
 end
-fun glGetDoubleIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Float64)) : Void
+fun glGetDoubleIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(816, "glGetDoubleIndexedvEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetDoublei_v(target : UInt32, index : UInt32, data : Pointer(Float64)) : Void
+fun glGetDoublei_v(target : UInt32, index : UInt32, data : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(817, "glGetDoublei_v"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetDoublei_vEXT(pname : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glGetDoublei_vEXT(pname : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(818, "glGetDoublei_vEXT"), Pointer(Void).null).call(pname, index, params)
 end
-fun glGetDriverControlStringQCOM(driver_control : UInt32, buf_size : Int32, length : Pointer(Int32), driver_control_string : Pointer(UInt8)) : Void
+fun glGetDriverControlStringQCOM(driver_control : UInt32, buf_size : Int32, length : Pointer(Int32), driver_control_string : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(819, "glGetDriverControlStringQCOM"), Pointer(Void).null).call(driver_control, buf_size, length, driver_control_string)
 end
-fun glGetDriverControlsQCOM(num : Pointer(Int32), size : Int32, driver_controls : Pointer(UInt32)) : Void
+fun glGetDriverControlsQCOM(num : Pointer(Int32), size : Int32, driver_controls : Pointer(UInt32))
   Proc(Pointer(Int32), Int32, Pointer(UInt32), Nil).new(GL::Loader.command(820, "glGetDriverControlsQCOM"), Pointer(Void).null).call(num, size, driver_controls)
 end
-fun glGetFenceivNV(fence : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFenceivNV(fence : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(821, "glGetFenceivNV"), Pointer(Void).null).call(fence, pname, params)
 end
-fun glGetFinalCombinerInputParameterfvNV(variable : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetFinalCombinerInputParameterfvNV(variable : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(822, "glGetFinalCombinerInputParameterfvNV"), Pointer(Void).null).call(variable, pname, params)
 end
-fun glGetFinalCombinerInputParameterivNV(variable : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFinalCombinerInputParameterivNV(variable : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(823, "glGetFinalCombinerInputParameterivNV"), Pointer(Void).null).call(variable, pname, params)
 end
-fun glGetFirstPerfQueryIdINTEL(query_id : Pointer(UInt32)) : Void
+fun glGetFirstPerfQueryIdINTEL(query_id : Pointer(UInt32))
   Proc(Pointer(UInt32), Nil).new(GL::Loader.command(824, "glGetFirstPerfQueryIdINTEL"), Pointer(Void).null).call(query_id)
 end
-fun glGetFixedv(pname : UInt32, data : Pointer(Int32)) : Void
+fun glGetFixedv(pname : UInt32, data : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(825, "glGetFixedv"), Pointer(Void).null).call(pname, data)
 end
-fun glGetFixedvOES(pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFixedvOES(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(826, "glGetFixedvOES"), Pointer(Void).null).call(pname, params)
 end
-fun glGetFloatIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Float32)) : Void
+fun glGetFloatIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(827, "glGetFloatIndexedvEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetFloati_v(target : UInt32, index : UInt32, data : Pointer(Float32)) : Void
+fun glGetFloati_v(target : UInt32, index : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(828, "glGetFloati_v"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetFloati_vEXT(pname : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glGetFloati_vEXT(pname : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(829, "glGetFloati_vEXT"), Pointer(Void).null).call(pname, index, params)
 end
-fun glGetFloati_vNV(target : UInt32, index : UInt32, data : Pointer(Float32)) : Void
+fun glGetFloati_vNV(target : UInt32, index : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(830, "glGetFloati_vNV"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetFloati_vOES(target : UInt32, index : UInt32, data : Pointer(Float32)) : Void
+fun glGetFloati_vOES(target : UInt32, index : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(831, "glGetFloati_vOES"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetFogFuncSGIS(points : Pointer(Float32)) : Void
+fun glGetFogFuncSGIS(points : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(832, "glGetFogFuncSGIS"), Pointer(Void).null).call(points)
 end
 fun glGetFragDataIndex(program : UInt32, name : Pointer(UInt8)) : Int32
@@ -2514,37 +2514,37 @@ end
 fun glGetFragDataLocationEXT(program : UInt32, name : Pointer(UInt8)) : Int32
   Proc(UInt32, Pointer(UInt8), Int32).new(GL::Loader.command(836, "glGetFragDataLocationEXT"), Pointer(Void).null).call(program, name)
 end
-fun glGetFragmentLightfvSGIX(light : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetFragmentLightfvSGIX(light : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(837, "glGetFragmentLightfvSGIX"), Pointer(Void).null).call(light, pname, params)
 end
-fun glGetFragmentLightivSGIX(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFragmentLightivSGIX(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(838, "glGetFragmentLightivSGIX"), Pointer(Void).null).call(light, pname, params)
 end
-fun glGetFragmentMaterialfvSGIX(face : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetFragmentMaterialfvSGIX(face : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(839, "glGetFragmentMaterialfvSGIX"), Pointer(Void).null).call(face, pname, params)
 end
-fun glGetFragmentMaterialivSGIX(face : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFragmentMaterialivSGIX(face : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(840, "glGetFragmentMaterialivSGIX"), Pointer(Void).null).call(face, pname, params)
 end
-fun glGetFragmentShadingRatesEXT(samples : Int32, max_count : Int32, count : Pointer(Int32), shading_rates : Pointer(UInt32)) : Void
+fun glGetFragmentShadingRatesEXT(samples : Int32, max_count : Int32, count : Pointer(Int32), shading_rates : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(Int32), Pointer(UInt32), Nil).new(GL::Loader.command(841, "glGetFragmentShadingRatesEXT"), Pointer(Void).null).call(samples, max_count, count, shading_rates)
 end
-fun glGetFramebufferAttachmentParameteriv(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferAttachmentParameteriv(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(842, "glGetFramebufferAttachmentParameteriv"), Pointer(Void).null).call(target, attachment, pname, params)
 end
-fun glGetFramebufferAttachmentParameterivEXT(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferAttachmentParameterivEXT(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(843, "glGetFramebufferAttachmentParameterivEXT"), Pointer(Void).null).call(target, attachment, pname, params)
 end
-fun glGetFramebufferAttachmentParameterivOES(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferAttachmentParameterivOES(target : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(844, "glGetFramebufferAttachmentParameterivOES"), Pointer(Void).null).call(target, attachment, pname, params)
 end
-fun glGetFramebufferParameterfvAMD(target : UInt32, pname : UInt32, numsamples : UInt32, pixelindex : UInt32, size : Int32, values : Pointer(Float32)) : Void
+fun glGetFramebufferParameterfvAMD(target : UInt32, pname : UInt32, numsamples : UInt32, pixelindex : UInt32, size : Int32, values : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(845, "glGetFramebufferParameterfvAMD"), Pointer(Void).null).call(target, pname, numsamples, pixelindex, size, values)
 end
-fun glGetFramebufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(846, "glGetFramebufferParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetFramebufferParameterivEXT(framebuffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferParameterivEXT(framebuffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(847, "glGetFramebufferParameterivEXT"), Pointer(Void).null).call(framebuffer, pname, params)
 end
 fun glGetFramebufferPixelLocalStorageSizeEXT(target : UInt32) : Int32
@@ -2565,25 +2565,25 @@ end
 fun glGetHandleARB(pname : UInt32) : LibGL::HandleARB
   Proc(UInt32, LibGL::HandleARB).new(GL::Loader.command(853, "glGetHandleARB"), Pointer(Void).null).call(pname)
 end
-fun glGetHistogram(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void)) : Void
+fun glGetHistogram(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(854, "glGetHistogram"), Pointer(Void).null).call(target, reset, format, type_, values)
 end
-fun glGetHistogramEXT(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void)) : Void
+fun glGetHistogramEXT(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(855, "glGetHistogramEXT"), Pointer(Void).null).call(target, reset, format, type_, values)
 end
-fun glGetHistogramParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetHistogramParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(856, "glGetHistogramParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetHistogramParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetHistogramParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(857, "glGetHistogramParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetHistogramParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetHistogramParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(858, "glGetHistogramParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetHistogramParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetHistogramParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(859, "glGetHistogramParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetHistogramParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetHistogramParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(860, "glGetHistogramParameterxvOES"), Pointer(Void).null).call(target, pname, params)
 end
 fun glGetImageHandleARB(texture : UInt32, level : Int32, layered : UInt8, layer : Int32, format : UInt32) : UInt64
@@ -2592,442 +2592,442 @@ end
 fun glGetImageHandleNV(texture : UInt32, level : Int32, layered : UInt8, layer : Int32, format : UInt32) : UInt64
   Proc(UInt32, Int32, UInt8, Int32, UInt32, UInt64).new(GL::Loader.command(862, "glGetImageHandleNV"), Pointer(Void).null).call(texture, level, layered, layer, format)
 end
-fun glGetImageTransformParameterfvHP(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetImageTransformParameterfvHP(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(863, "glGetImageTransformParameterfvHP"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetImageTransformParameterivHP(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetImageTransformParameterivHP(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(864, "glGetImageTransformParameterivHP"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetInfoLogARB(obj : LibGL::HandleARB, max_length : Int32, length : Pointer(Int32), info_log : Pointer(UInt8)) : Void
+fun glGetInfoLogARB(obj : LibGL::HandleARB, max_length : Int32, length : Pointer(Int32), info_log : Pointer(UInt8))
   Proc(LibGL::HandleARB, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(865, "glGetInfoLogARB"), Pointer(Void).null).call(obj, max_length, length, info_log)
 end
 fun glGetInstrumentsSGIX : Int32
   Proc(Int32).new(GL::Loader.command(866, "glGetInstrumentsSGIX"), Pointer(Void).null).call
 end
-fun glGetInteger64i_v(target : UInt32, index : UInt32, data : Pointer(Int64)) : Void
+fun glGetInteger64i_v(target : UInt32, index : UInt32, data : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(867, "glGetInteger64i_v"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetInteger64v(pname : UInt32, data : Pointer(Int64)) : Void
+fun glGetInteger64v(pname : UInt32, data : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(868, "glGetInteger64v"), Pointer(Void).null).call(pname, data)
 end
-fun glGetInteger64vAPPLE(pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetInteger64vAPPLE(pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(869, "glGetInteger64vAPPLE"), Pointer(Void).null).call(pname, params)
 end
-fun glGetInteger64vEXT(pname : UInt32, data : Pointer(Int64)) : Void
+fun glGetInteger64vEXT(pname : UInt32, data : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(870, "glGetInteger64vEXT"), Pointer(Void).null).call(pname, data)
 end
-fun glGetIntegerIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Int32)) : Void
+fun glGetIntegerIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(871, "glGetIntegerIndexedvEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetIntegeri_v(target : UInt32, index : UInt32, data : Pointer(Int32)) : Void
+fun glGetIntegeri_v(target : UInt32, index : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(872, "glGetIntegeri_v"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetIntegeri_vEXT(target : UInt32, index : UInt32, data : Pointer(Int32)) : Void
+fun glGetIntegeri_vEXT(target : UInt32, index : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(873, "glGetIntegeri_vEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetIntegerui64i_vNV(value : UInt32, index : UInt32, result : Pointer(UInt64)) : Void
+fun glGetIntegerui64i_vNV(value : UInt32, index : UInt32, result : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(874, "glGetIntegerui64i_vNV"), Pointer(Void).null).call(value, index, result)
 end
-fun glGetIntegerui64vNV(value : UInt32, result : Pointer(UInt64)) : Void
+fun glGetIntegerui64vNV(value : UInt32, result : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(875, "glGetIntegerui64vNV"), Pointer(Void).null).call(value, result)
 end
-fun glGetInternalformatSampleivNV(target : UInt32, internalformat : UInt32, samples : Int32, pname : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glGetInternalformatSampleivNV(target : UInt32, internalformat : UInt32, samples : Int32, pname : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(876, "glGetInternalformatSampleivNV"), Pointer(Void).null).call(target, internalformat, samples, pname, count, params)
 end
-fun glGetInternalformati64v(target : UInt32, internalformat : UInt32, pname : UInt32, count : Int32, params : Pointer(Int64)) : Void
+fun glGetInternalformati64v(target : UInt32, internalformat : UInt32, pname : UInt32, count : Int32, params : Pointer(Int64))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(877, "glGetInternalformati64v"), Pointer(Void).null).call(target, internalformat, pname, count, params)
 end
-fun glGetInternalformativ(target : UInt32, internalformat : UInt32, pname : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glGetInternalformativ(target : UInt32, internalformat : UInt32, pname : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(878, "glGetInternalformativ"), Pointer(Void).null).call(target, internalformat, pname, count, params)
 end
-fun glGetInvariantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8)) : Void
+fun glGetInvariantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(879, "glGetInvariantBooleanvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetInvariantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32)) : Void
+fun glGetInvariantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(880, "glGetInvariantFloatvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetInvariantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32)) : Void
+fun glGetInvariantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(881, "glGetInvariantIntegervEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetLightxOES(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetLightxOES(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(882, "glGetLightxOES"), Pointer(Void).null).call(light, pname, params)
 end
-fun glGetLightxv(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetLightxv(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(883, "glGetLightxv"), Pointer(Void).null).call(light, pname, params)
 end
-fun glGetLightxvOES(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetLightxvOES(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(884, "glGetLightxvOES"), Pointer(Void).null).call(light, pname, params)
 end
-fun glGetListParameterfvSGIX(list : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetListParameterfvSGIX(list : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(885, "glGetListParameterfvSGIX"), Pointer(Void).null).call(list, pname, params)
 end
-fun glGetListParameterivSGIX(list : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetListParameterivSGIX(list : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(886, "glGetListParameterivSGIX"), Pointer(Void).null).call(list, pname, params)
 end
-fun glGetLocalConstantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8)) : Void
+fun glGetLocalConstantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(887, "glGetLocalConstantBooleanvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetLocalConstantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32)) : Void
+fun glGetLocalConstantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(888, "glGetLocalConstantFloatvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetLocalConstantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32)) : Void
+fun glGetLocalConstantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(889, "glGetLocalConstantIntegervEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetMapAttribParameterfvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMapAttribParameterfvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(890, "glGetMapAttribParameterfvNV"), Pointer(Void).null).call(target, index, pname, params)
 end
-fun glGetMapAttribParameterivNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMapAttribParameterivNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(891, "glGetMapAttribParameterivNV"), Pointer(Void).null).call(target, index, pname, params)
 end
-fun glGetMapControlPointsNV(target : UInt32, index : UInt32, type_ : UInt32, ustride : Int32, vstride : Int32, packed : UInt8, points : Pointer(Void)) : Void
+fun glGetMapControlPointsNV(target : UInt32, index : UInt32, type_ : UInt32, ustride : Int32, vstride : Int32, packed : UInt8, points : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Int32, UInt8, Pointer(Void), Nil).new(GL::Loader.command(892, "glGetMapControlPointsNV"), Pointer(Void).null).call(target, index, type_, ustride, vstride, packed, points)
 end
-fun glGetMapParameterfvNV(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMapParameterfvNV(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(893, "glGetMapParameterfvNV"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMapParameterivNV(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMapParameterivNV(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(894, "glGetMapParameterivNV"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMapxvOES(target : UInt32, query : UInt32, v : Pointer(Int32)) : Void
+fun glGetMapxvOES(target : UInt32, query : UInt32, v : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(895, "glGetMapxvOES"), Pointer(Void).null).call(target, query, v)
 end
-fun glGetMaterialxOES(face : UInt32, pname : UInt32, param : Int32) : Void
+fun glGetMaterialxOES(face : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(896, "glGetMaterialxOES"), Pointer(Void).null).call(face, pname, param)
 end
-fun glGetMaterialxv(face : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMaterialxv(face : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(897, "glGetMaterialxv"), Pointer(Void).null).call(face, pname, params)
 end
-fun glGetMaterialxvOES(face : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMaterialxvOES(face : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(898, "glGetMaterialxvOES"), Pointer(Void).null).call(face, pname, params)
 end
-fun glGetMemoryObjectDetachedResourcesuivNV(memory : UInt32, pname : UInt32, first : Int32, count : Int32, params : Pointer(UInt32)) : Void
+fun glGetMemoryObjectDetachedResourcesuivNV(memory : UInt32, pname : UInt32, first : Int32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(899, "glGetMemoryObjectDetachedResourcesuivNV"), Pointer(Void).null).call(memory, pname, first, count, params)
 end
-fun glGetMemoryObjectParameterivEXT(memory_object : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMemoryObjectParameterivEXT(memory_object : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(900, "glGetMemoryObjectParameterivEXT"), Pointer(Void).null).call(memory_object, pname, params)
 end
-fun glGetMinmax(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void)) : Void
+fun glGetMinmax(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(901, "glGetMinmax"), Pointer(Void).null).call(target, reset, format, type_, values)
 end
-fun glGetMinmaxEXT(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void)) : Void
+fun glGetMinmaxEXT(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(902, "glGetMinmaxEXT"), Pointer(Void).null).call(target, reset, format, type_, values)
 end
-fun glGetMinmaxParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMinmaxParameterfv(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(903, "glGetMinmaxParameterfv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMinmaxParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMinmaxParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(904, "glGetMinmaxParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMinmaxParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMinmaxParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(905, "glGetMinmaxParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMinmaxParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMinmaxParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(906, "glGetMinmaxParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetMultiTexEnvfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMultiTexEnvfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(907, "glGetMultiTexEnvfvEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultiTexEnvivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMultiTexEnvivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(908, "glGetMultiTexEnvivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultiTexGendvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetMultiTexGendvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(909, "glGetMultiTexGendvEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glGetMultiTexGenfvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMultiTexGenfvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(910, "glGetMultiTexGenfvEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glGetMultiTexGenivEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMultiTexGenivEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(911, "glGetMultiTexGenivEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glGetMultiTexImageEXT(texunit : UInt32, target : UInt32, level : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glGetMultiTexImageEXT(texunit : UInt32, target : UInt32, level : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(912, "glGetMultiTexImageEXT"), Pointer(Void).null).call(texunit, target, level, format, type_, pixels)
 end
-fun glGetMultiTexLevelParameterfvEXT(texunit : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMultiTexLevelParameterfvEXT(texunit : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(913, "glGetMultiTexLevelParameterfvEXT"), Pointer(Void).null).call(texunit, target, level, pname, params)
 end
-fun glGetMultiTexLevelParameterivEXT(texunit : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMultiTexLevelParameterivEXT(texunit : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(914, "glGetMultiTexLevelParameterivEXT"), Pointer(Void).null).call(texunit, target, level, pname, params)
 end
-fun glGetMultiTexParameterIivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMultiTexParameterIivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(915, "glGetMultiTexParameterIivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultiTexParameterIuivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetMultiTexParameterIuivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(916, "glGetMultiTexParameterIuivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultiTexParameterfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetMultiTexParameterfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(917, "glGetMultiTexParameterfvEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultiTexParameterivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetMultiTexParameterivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(918, "glGetMultiTexParameterivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glGetMultisamplefv(pname : UInt32, index : UInt32, val : Pointer(Float32)) : Void
+fun glGetMultisamplefv(pname : UInt32, index : UInt32, val : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(919, "glGetMultisamplefv"), Pointer(Void).null).call(pname, index, val)
 end
-fun glGetMultisamplefvNV(pname : UInt32, index : UInt32, val : Pointer(Float32)) : Void
+fun glGetMultisamplefvNV(pname : UInt32, index : UInt32, val : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(920, "glGetMultisamplefvNV"), Pointer(Void).null).call(pname, index, val)
 end
-fun glGetNamedBufferParameteri64v(buffer : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetNamedBufferParameteri64v(buffer : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(921, "glGetNamedBufferParameteri64v"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferParameteriv(buffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedBufferParameteriv(buffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(922, "glGetNamedBufferParameteriv"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferParameterivEXT(buffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedBufferParameterivEXT(buffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(923, "glGetNamedBufferParameterivEXT"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferParameterui64vNV(buffer : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetNamedBufferParameterui64vNV(buffer : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(924, "glGetNamedBufferParameterui64vNV"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferPointerv(buffer : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetNamedBufferPointerv(buffer : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(925, "glGetNamedBufferPointerv"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferPointervEXT(buffer : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetNamedBufferPointervEXT(buffer : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(926, "glGetNamedBufferPointervEXT"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetNamedBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glGetNamedBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(927, "glGetNamedBufferSubData"), Pointer(Void).null).call(buffer, offset, size, data)
 end
-fun glGetNamedBufferSubDataEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glGetNamedBufferSubDataEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(928, "glGetNamedBufferSubDataEXT"), Pointer(Void).null).call(buffer, offset, size, data)
 end
-fun glGetNamedFramebufferParameterfvAMD(framebuffer : UInt32, pname : UInt32, numsamples : UInt32, pixelindex : UInt32, size : Int32, values : Pointer(Float32)) : Void
+fun glGetNamedFramebufferParameterfvAMD(framebuffer : UInt32, pname : UInt32, numsamples : UInt32, pixelindex : UInt32, size : Int32, values : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(929, "glGetNamedFramebufferParameterfvAMD"), Pointer(Void).null).call(framebuffer, pname, numsamples, pixelindex, size, values)
 end
-fun glGetNamedFramebufferAttachmentParameteriv(framebuffer : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedFramebufferAttachmentParameteriv(framebuffer : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(930, "glGetNamedFramebufferAttachmentParameteriv"), Pointer(Void).null).call(framebuffer, attachment, pname, params)
 end
-fun glGetNamedFramebufferAttachmentParameterivEXT(framebuffer : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedFramebufferAttachmentParameterivEXT(framebuffer : UInt32, attachment : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(931, "glGetNamedFramebufferAttachmentParameterivEXT"), Pointer(Void).null).call(framebuffer, attachment, pname, params)
 end
-fun glGetNamedFramebufferParameteriv(framebuffer : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetNamedFramebufferParameteriv(framebuffer : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(932, "glGetNamedFramebufferParameteriv"), Pointer(Void).null).call(framebuffer, pname, param)
 end
-fun glGetNamedFramebufferParameterivEXT(framebuffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedFramebufferParameterivEXT(framebuffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(933, "glGetNamedFramebufferParameterivEXT"), Pointer(Void).null).call(framebuffer, pname, params)
 end
-fun glGetNamedProgramLocalParameterIivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedProgramLocalParameterIivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(934, "glGetNamedProgramLocalParameterIivEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glGetNamedProgramLocalParameterIuivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glGetNamedProgramLocalParameterIuivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(935, "glGetNamedProgramLocalParameterIuivEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glGetNamedProgramLocalParameterdvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glGetNamedProgramLocalParameterdvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(936, "glGetNamedProgramLocalParameterdvEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glGetNamedProgramLocalParameterfvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glGetNamedProgramLocalParameterfvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(937, "glGetNamedProgramLocalParameterfvEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glGetNamedProgramStringEXT(program : UInt32, target : UInt32, pname : UInt32, string : Pointer(Void)) : Void
+fun glGetNamedProgramStringEXT(program : UInt32, target : UInt32, pname : UInt32, string : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(938, "glGetNamedProgramStringEXT"), Pointer(Void).null).call(program, target, pname, string)
 end
-fun glGetNamedProgramivEXT(program : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedProgramivEXT(program : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(939, "glGetNamedProgramivEXT"), Pointer(Void).null).call(program, target, pname, params)
 end
-fun glGetNamedRenderbufferParameteriv(renderbuffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedRenderbufferParameteriv(renderbuffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(940, "glGetNamedRenderbufferParameteriv"), Pointer(Void).null).call(renderbuffer, pname, params)
 end
-fun glGetNamedRenderbufferParameterivEXT(renderbuffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedRenderbufferParameterivEXT(renderbuffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(941, "glGetNamedRenderbufferParameterivEXT"), Pointer(Void).null).call(renderbuffer, pname, params)
 end
-fun glGetNamedStringARB(namelen : Int32, name : Pointer(UInt8), buf_size : Int32, stringlen : Pointer(Int32), string : Pointer(UInt8)) : Void
+fun glGetNamedStringARB(namelen : Int32, name : Pointer(UInt8), buf_size : Int32, stringlen : Pointer(Int32), string : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(942, "glGetNamedStringARB"), Pointer(Void).null).call(namelen, name, buf_size, stringlen, string)
 end
-fun glGetNamedStringivARB(namelen : Int32, name : Pointer(UInt8), pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetNamedStringivARB(namelen : Int32, name : Pointer(UInt8), pname : UInt32, params : Pointer(Int32))
   Proc(Int32, Pointer(UInt8), UInt32, Pointer(Int32), Nil).new(GL::Loader.command(943, "glGetNamedStringivARB"), Pointer(Void).null).call(namelen, name, pname, params)
 end
-fun glGetNextPerfQueryIdINTEL(query_id : UInt32, next_query_id : Pointer(UInt32)) : Void
+fun glGetNextPerfQueryIdINTEL(query_id : UInt32, next_query_id : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(944, "glGetNextPerfQueryIdINTEL"), Pointer(Void).null).call(query_id, next_query_id)
 end
-fun glGetObjectBufferfvATI(buffer : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetObjectBufferfvATI(buffer : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(945, "glGetObjectBufferfvATI"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetObjectBufferivATI(buffer : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetObjectBufferivATI(buffer : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(946, "glGetObjectBufferivATI"), Pointer(Void).null).call(buffer, pname, params)
 end
-fun glGetObjectLabel(identifier : UInt32, name : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8)) : Void
+fun glGetObjectLabel(identifier : UInt32, name : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(947, "glGetObjectLabel"), Pointer(Void).null).call(identifier, name, buf_size, length, label)
 end
-fun glGetObjectLabelEXT(type_ : UInt32, object : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8)) : Void
+fun glGetObjectLabelEXT(type_ : UInt32, object : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(948, "glGetObjectLabelEXT"), Pointer(Void).null).call(type_, object, buf_size, length, label)
 end
-fun glGetObjectLabelKHR(identifier : UInt32, name : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8)) : Void
+fun glGetObjectLabelKHR(identifier : UInt32, name : UInt32, buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(949, "glGetObjectLabelKHR"), Pointer(Void).null).call(identifier, name, buf_size, length, label)
 end
-fun glGetObjectParameterfvARB(obj : LibGL::HandleARB, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetObjectParameterfvARB(obj : LibGL::HandleARB, pname : UInt32, params : Pointer(Float32))
   Proc(LibGL::HandleARB, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(950, "glGetObjectParameterfvARB"), Pointer(Void).null).call(obj, pname, params)
 end
-fun glGetObjectParameterivAPPLE(object_type : UInt32, name : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetObjectParameterivAPPLE(object_type : UInt32, name : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(951, "glGetObjectParameterivAPPLE"), Pointer(Void).null).call(object_type, name, pname, params)
 end
-fun glGetObjectParameterivARB(obj : LibGL::HandleARB, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetObjectParameterivARB(obj : LibGL::HandleARB, pname : UInt32, params : Pointer(Int32))
   Proc(LibGL::HandleARB, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(952, "glGetObjectParameterivARB"), Pointer(Void).null).call(obj, pname, params)
 end
-fun glGetObjectPtrLabel(ptr : Pointer(Void), buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8)) : Void
+fun glGetObjectPtrLabel(ptr : Pointer(Void), buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8))
   Proc(Pointer(Void), Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(953, "glGetObjectPtrLabel"), Pointer(Void).null).call(ptr, buf_size, length, label)
 end
-fun glGetObjectPtrLabelKHR(ptr : Pointer(Void), buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8)) : Void
+fun glGetObjectPtrLabelKHR(ptr : Pointer(Void), buf_size : Int32, length : Pointer(Int32), label : Pointer(UInt8))
   Proc(Pointer(Void), Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(954, "glGetObjectPtrLabelKHR"), Pointer(Void).null).call(ptr, buf_size, length, label)
 end
-fun glGetOcclusionQueryivNV(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetOcclusionQueryivNV(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(955, "glGetOcclusionQueryivNV"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetOcclusionQueryuivNV(id : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetOcclusionQueryuivNV(id : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(956, "glGetOcclusionQueryuivNV"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetPathColorGenfvNV(color : UInt32, pname : UInt32, value : Pointer(Float32)) : Void
+fun glGetPathColorGenfvNV(color : UInt32, pname : UInt32, value : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(957, "glGetPathColorGenfvNV"), Pointer(Void).null).call(color, pname, value)
 end
-fun glGetPathColorGenivNV(color : UInt32, pname : UInt32, value : Pointer(Int32)) : Void
+fun glGetPathColorGenivNV(color : UInt32, pname : UInt32, value : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(958, "glGetPathColorGenivNV"), Pointer(Void).null).call(color, pname, value)
 end
-fun glGetPathCommandsNV(path : UInt32, commands : Pointer(UInt8)) : Void
+fun glGetPathCommandsNV(path : UInt32, commands : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(959, "glGetPathCommandsNV"), Pointer(Void).null).call(path, commands)
 end
-fun glGetPathCoordsNV(path : UInt32, coords : Pointer(Float32)) : Void
+fun glGetPathCoordsNV(path : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(960, "glGetPathCoordsNV"), Pointer(Void).null).call(path, coords)
 end
-fun glGetPathDashArrayNV(path : UInt32, dash_array : Pointer(Float32)) : Void
+fun glGetPathDashArrayNV(path : UInt32, dash_array : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(961, "glGetPathDashArrayNV"), Pointer(Void).null).call(path, dash_array)
 end
 fun glGetPathLengthNV(path : UInt32, start_segment : Int32, num_segments : Int32) : Float32
   Proc(UInt32, Int32, Int32, Float32).new(GL::Loader.command(962, "glGetPathLengthNV"), Pointer(Void).null).call(path, start_segment, num_segments)
 end
-fun glGetPathMetricRangeNV(metric_query_mask : UInt32, first_path_name : UInt32, num_paths : Int32, stride : Int32, metrics : Pointer(Float32)) : Void
+fun glGetPathMetricRangeNV(metric_query_mask : UInt32, first_path_name : UInt32, num_paths : Int32, stride : Int32, metrics : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(963, "glGetPathMetricRangeNV"), Pointer(Void).null).call(metric_query_mask, first_path_name, num_paths, stride, metrics)
 end
-fun glGetPathMetricsNV(metric_query_mask : UInt32, num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, stride : Int32, metrics : Pointer(Float32)) : Void
+fun glGetPathMetricsNV(metric_query_mask : UInt32, num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, stride : Int32, metrics : Pointer(Float32))
   Proc(UInt32, Int32, UInt32, Pointer(Void), UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(964, "glGetPathMetricsNV"), Pointer(Void).null).call(metric_query_mask, num_paths, path_name_type, paths, path_base, stride, metrics)
 end
-fun glGetPathParameterfvNV(path : UInt32, pname : UInt32, value : Pointer(Float32)) : Void
+fun glGetPathParameterfvNV(path : UInt32, pname : UInt32, value : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(965, "glGetPathParameterfvNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glGetPathParameterivNV(path : UInt32, pname : UInt32, value : Pointer(Int32)) : Void
+fun glGetPathParameterivNV(path : UInt32, pname : UInt32, value : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(966, "glGetPathParameterivNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glGetPathSpacingNV(path_list_mode : UInt32, num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, advance_scale : Float32, kerning_scale : Float32, transform_type : UInt32, returned_spacing : Pointer(Float32)) : Void
+fun glGetPathSpacingNV(path_list_mode : UInt32, num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, advance_scale : Float32, kerning_scale : Float32, transform_type : UInt32, returned_spacing : Pointer(Float32))
   Proc(UInt32, Int32, UInt32, Pointer(Void), UInt32, Float32, Float32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(967, "glGetPathSpacingNV"), Pointer(Void).null).call(path_list_mode, num_paths, path_name_type, paths, path_base, advance_scale, kerning_scale, transform_type, returned_spacing)
 end
-fun glGetPathTexGenfvNV(tex_coord_set : UInt32, pname : UInt32, value : Pointer(Float32)) : Void
+fun glGetPathTexGenfvNV(tex_coord_set : UInt32, pname : UInt32, value : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(968, "glGetPathTexGenfvNV"), Pointer(Void).null).call(tex_coord_set, pname, value)
 end
-fun glGetPathTexGenivNV(tex_coord_set : UInt32, pname : UInt32, value : Pointer(Int32)) : Void
+fun glGetPathTexGenivNV(tex_coord_set : UInt32, pname : UInt32, value : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(969, "glGetPathTexGenivNV"), Pointer(Void).null).call(tex_coord_set, pname, value)
 end
-fun glGetPerfCounterInfoINTEL(query_id : UInt32, counter_id : UInt32, counter_name_length : UInt32, counter_name : Pointer(UInt8), counter_desc_length : UInt32, counter_desc : Pointer(UInt8), counter_offset : Pointer(UInt32), counter_data_size : Pointer(UInt32), counter_type_enum : Pointer(UInt32), counter_data_type_enum : Pointer(UInt32), raw_counter_max_value : Pointer(UInt64)) : Void
+fun glGetPerfCounterInfoINTEL(query_id : UInt32, counter_id : UInt32, counter_name_length : UInt32, counter_name : Pointer(UInt8), counter_desc_length : UInt32, counter_desc : Pointer(UInt8), counter_offset : Pointer(UInt32), counter_data_size : Pointer(UInt32), counter_type_enum : Pointer(UInt32), counter_data_type_enum : Pointer(UInt32), raw_counter_max_value : Pointer(UInt64))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt8), UInt32, Pointer(UInt8), Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Pointer(UInt64), Nil).new(GL::Loader.command(970, "glGetPerfCounterInfoINTEL"), Pointer(Void).null).call(query_id, counter_id, counter_name_length, counter_name, counter_desc_length, counter_desc, counter_offset, counter_data_size, counter_type_enum, counter_data_type_enum, raw_counter_max_value)
 end
-fun glGetPerfMonitorCounterDataAMD(monitor : UInt32, pname : UInt32, data_size : Int32, data : Pointer(UInt32), bytes_written : Pointer(Int32)) : Void
+fun glGetPerfMonitorCounterDataAMD(monitor : UInt32, pname : UInt32, data_size : Int32, data : Pointer(UInt32), bytes_written : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(Int32), Nil).new(GL::Loader.command(971, "glGetPerfMonitorCounterDataAMD"), Pointer(Void).null).call(monitor, pname, data_size, data, bytes_written)
 end
-fun glGetPerfMonitorCounterInfoAMD(group : UInt32, counter : UInt32, pname : UInt32, data : Pointer(Void)) : Void
+fun glGetPerfMonitorCounterInfoAMD(group : UInt32, counter : UInt32, pname : UInt32, data : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(972, "glGetPerfMonitorCounterInfoAMD"), Pointer(Void).null).call(group, counter, pname, data)
 end
-fun glGetPerfMonitorCounterStringAMD(group : UInt32, counter : UInt32, buf_size : Int32, length : Pointer(Int32), counter_string : Pointer(UInt8)) : Void
+fun glGetPerfMonitorCounterStringAMD(group : UInt32, counter : UInt32, buf_size : Int32, length : Pointer(Int32), counter_string : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(973, "glGetPerfMonitorCounterStringAMD"), Pointer(Void).null).call(group, counter, buf_size, length, counter_string)
 end
-fun glGetPerfMonitorCountersAMD(group : UInt32, num_counters : Pointer(Int32), max_active_counters : Pointer(Int32), counter_size : Int32, counters : Pointer(UInt32)) : Void
+fun glGetPerfMonitorCountersAMD(group : UInt32, num_counters : Pointer(Int32), max_active_counters : Pointer(Int32), counter_size : Int32, counters : Pointer(UInt32))
   Proc(UInt32, Pointer(Int32), Pointer(Int32), Int32, Pointer(UInt32), Nil).new(GL::Loader.command(974, "glGetPerfMonitorCountersAMD"), Pointer(Void).null).call(group, num_counters, max_active_counters, counter_size, counters)
 end
-fun glGetPerfMonitorGroupStringAMD(group : UInt32, buf_size : Int32, length : Pointer(Int32), group_string : Pointer(UInt8)) : Void
+fun glGetPerfMonitorGroupStringAMD(group : UInt32, buf_size : Int32, length : Pointer(Int32), group_string : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(975, "glGetPerfMonitorGroupStringAMD"), Pointer(Void).null).call(group, buf_size, length, group_string)
 end
-fun glGetPerfMonitorGroupsAMD(num_groups : Pointer(Int32), groups_size : Int32, groups : Pointer(UInt32)) : Void
+fun glGetPerfMonitorGroupsAMD(num_groups : Pointer(Int32), groups_size : Int32, groups : Pointer(UInt32))
   Proc(Pointer(Int32), Int32, Pointer(UInt32), Nil).new(GL::Loader.command(976, "glGetPerfMonitorGroupsAMD"), Pointer(Void).null).call(num_groups, groups_size, groups)
 end
-fun glGetPerfQueryDataINTEL(query_handle : UInt32, flags : UInt32, data_size : Int32, data : Pointer(Void), bytes_written : Pointer(UInt32)) : Void
+fun glGetPerfQueryDataINTEL(query_handle : UInt32, flags : UInt32, data_size : Int32, data : Pointer(Void), bytes_written : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(Void), Pointer(UInt32), Nil).new(GL::Loader.command(977, "glGetPerfQueryDataINTEL"), Pointer(Void).null).call(query_handle, flags, data_size, data, bytes_written)
 end
-fun glGetPerfQueryIdByNameINTEL(query_name : Pointer(UInt8), query_id : Pointer(UInt32)) : Void
+fun glGetPerfQueryIdByNameINTEL(query_name : Pointer(UInt8), query_id : Pointer(UInt32))
   Proc(Pointer(UInt8), Pointer(UInt32), Nil).new(GL::Loader.command(978, "glGetPerfQueryIdByNameINTEL"), Pointer(Void).null).call(query_name, query_id)
 end
-fun glGetPerfQueryInfoINTEL(query_id : UInt32, query_name_length : UInt32, query_name : Pointer(UInt8), data_size : Pointer(UInt32), no_counters : Pointer(UInt32), no_instances : Pointer(UInt32), caps_mask : Pointer(UInt32)) : Void
+fun glGetPerfQueryInfoINTEL(query_id : UInt32, query_name_length : UInt32, query_name : Pointer(UInt8), data_size : Pointer(UInt32), no_counters : Pointer(UInt32), no_instances : Pointer(UInt32), caps_mask : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt8), Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Pointer(UInt32), Nil).new(GL::Loader.command(979, "glGetPerfQueryInfoINTEL"), Pointer(Void).null).call(query_id, query_name_length, query_name, data_size, no_counters, no_instances, caps_mask)
 end
-fun glGetPixelMapxv(map : UInt32, size : Int32, values : Pointer(Int32)) : Void
+fun glGetPixelMapxv(map : UInt32, size : Int32, values : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(980, "glGetPixelMapxv"), Pointer(Void).null).call(map, size, values)
 end
-fun glGetPixelTexGenParameterfvSGIS(pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetPixelTexGenParameterfvSGIS(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(981, "glGetPixelTexGenParameterfvSGIS"), Pointer(Void).null).call(pname, params)
 end
-fun glGetPixelTexGenParameterivSGIS(pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetPixelTexGenParameterivSGIS(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(982, "glGetPixelTexGenParameterivSGIS"), Pointer(Void).null).call(pname, params)
 end
-fun glGetPixelTransformParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetPixelTransformParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(983, "glGetPixelTransformParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetPixelTransformParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetPixelTransformParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(984, "glGetPixelTransformParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetPointerIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Pointer(Void))) : Void
+fun glGetPointerIndexedvEXT(target : UInt32, index : UInt32, data : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(985, "glGetPointerIndexedvEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetPointeri_vEXT(pname : UInt32, index : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetPointeri_vEXT(pname : UInt32, index : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(986, "glGetPointeri_vEXT"), Pointer(Void).null).call(pname, index, params)
 end
-fun glGetPointervEXT(pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetPointervEXT(pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(987, "glGetPointervEXT"), Pointer(Void).null).call(pname, params)
 end
-fun glGetPointervKHR(pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetPointervKHR(pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(988, "glGetPointervKHR"), Pointer(Void).null).call(pname, params)
 end
-fun glGetProgramBinary(program : UInt32, buf_size : Int32, length : Pointer(Int32), binary_format : Pointer(UInt32), binary : Pointer(Void)) : Void
+fun glGetProgramBinary(program : UInt32, buf_size : Int32, length : Pointer(Int32), binary_format : Pointer(UInt32), binary : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt32), Pointer(Void), Nil).new(GL::Loader.command(989, "glGetProgramBinary"), Pointer(Void).null).call(program, buf_size, length, binary_format, binary)
 end
-fun glGetProgramBinaryOES(program : UInt32, buf_size : Int32, length : Pointer(Int32), binary_format : Pointer(UInt32), binary : Pointer(Void)) : Void
+fun glGetProgramBinaryOES(program : UInt32, buf_size : Int32, length : Pointer(Int32), binary_format : Pointer(UInt32), binary : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt32), Pointer(Void), Nil).new(GL::Loader.command(990, "glGetProgramBinaryOES"), Pointer(Void).null).call(program, buf_size, length, binary_format, binary)
 end
-fun glGetProgramEnvParameterIivNV(target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramEnvParameterIivNV(target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(991, "glGetProgramEnvParameterIivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramEnvParameterIuivNV(target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glGetProgramEnvParameterIuivNV(target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(992, "glGetProgramEnvParameterIuivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramEnvParameterdvARB(target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glGetProgramEnvParameterdvARB(target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(993, "glGetProgramEnvParameterdvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramEnvParameterfvARB(target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glGetProgramEnvParameterfvARB(target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(994, "glGetProgramEnvParameterfvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramInfoLog(program : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8)) : Void
+fun glGetProgramInfoLog(program : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(995, "glGetProgramInfoLog"), Pointer(Void).null).call(program, buf_size, length, info_log)
 end
-fun glGetProgramInterfaceiv(program : UInt32, program_interface : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramInterfaceiv(program : UInt32, program_interface : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(996, "glGetProgramInterfaceiv"), Pointer(Void).null).call(program, program_interface, pname, params)
 end
-fun glGetProgramLocalParameterIivNV(target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramLocalParameterIivNV(target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(997, "glGetProgramLocalParameterIivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramLocalParameterIuivNV(target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glGetProgramLocalParameterIuivNV(target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(998, "glGetProgramLocalParameterIuivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramLocalParameterdvARB(target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glGetProgramLocalParameterdvARB(target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(999, "glGetProgramLocalParameterdvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramLocalParameterfvARB(target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glGetProgramLocalParameterfvARB(target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1000, "glGetProgramLocalParameterfvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glGetProgramNamedParameterdvNV(id : UInt32, len : Int32, name : Pointer(UInt8), params : Pointer(Float64)) : Void
+fun glGetProgramNamedParameterdvNV(id : UInt32, len : Int32, name : Pointer(UInt8), params : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(UInt8), Pointer(Float64), Nil).new(GL::Loader.command(1001, "glGetProgramNamedParameterdvNV"), Pointer(Void).null).call(id, len, name, params)
 end
-fun glGetProgramNamedParameterfvNV(id : UInt32, len : Int32, name : Pointer(UInt8), params : Pointer(Float32)) : Void
+fun glGetProgramNamedParameterfvNV(id : UInt32, len : Int32, name : Pointer(UInt8), params : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(1002, "glGetProgramNamedParameterfvNV"), Pointer(Void).null).call(id, len, name, params)
 end
-fun glGetProgramParameterdvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetProgramParameterdvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1003, "glGetProgramParameterdvNV"), Pointer(Void).null).call(target, index, pname, params)
 end
-fun glGetProgramParameterfvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetProgramParameterfvNV(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1004, "glGetProgramParameterfvNV"), Pointer(Void).null).call(target, index, pname, params)
 end
-fun glGetProgramPipelineInfoLog(pipeline : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8)) : Void
+fun glGetProgramPipelineInfoLog(pipeline : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1005, "glGetProgramPipelineInfoLog"), Pointer(Void).null).call(pipeline, buf_size, length, info_log)
 end
-fun glGetProgramPipelineInfoLogEXT(pipeline : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8)) : Void
+fun glGetProgramPipelineInfoLogEXT(pipeline : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1006, "glGetProgramPipelineInfoLogEXT"), Pointer(Void).null).call(pipeline, buf_size, length, info_log)
 end
-fun glGetProgramPipelineiv(pipeline : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramPipelineiv(pipeline : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1007, "glGetProgramPipelineiv"), Pointer(Void).null).call(pipeline, pname, params)
 end
-fun glGetProgramPipelineivEXT(pipeline : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramPipelineivEXT(pipeline : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1008, "glGetProgramPipelineivEXT"), Pointer(Void).null).call(pipeline, pname, params)
 end
 fun glGetProgramResourceIndex(program : UInt32, program_interface : UInt32, name : Pointer(UInt8)) : UInt32
@@ -3042,157 +3042,157 @@ end
 fun glGetProgramResourceLocationIndexEXT(program : UInt32, program_interface : UInt32, name : Pointer(UInt8)) : Int32
   Proc(UInt32, UInt32, Pointer(UInt8), Int32).new(GL::Loader.command(1012, "glGetProgramResourceLocationIndexEXT"), Pointer(Void).null).call(program, program_interface, name)
 end
-fun glGetProgramResourceName(program : UInt32, program_interface : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8)) : Void
+fun glGetProgramResourceName(program : UInt32, program_interface : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1013, "glGetProgramResourceName"), Pointer(Void).null).call(program, program_interface, index, buf_size, length, name)
 end
-fun glGetProgramResourcefvNV(program : UInt32, program_interface : UInt32, index : UInt32, prop_count : Int32, props : Pointer(UInt32), count : Int32, length : Pointer(Int32), params : Pointer(Float32)) : Void
+fun glGetProgramResourcefvNV(program : UInt32, program_interface : UInt32, index : UInt32, prop_count : Int32, props : Pointer(UInt32), count : Int32, length : Pointer(Int32), params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), Int32, Pointer(Int32), Pointer(Float32), Nil).new(GL::Loader.command(1014, "glGetProgramResourcefvNV"), Pointer(Void).null).call(program, program_interface, index, prop_count, props, count, length, params)
 end
-fun glGetProgramResourceiv(program : UInt32, program_interface : UInt32, index : UInt32, prop_count : Int32, props : Pointer(UInt32), count : Int32, length : Pointer(Int32), params : Pointer(Int32)) : Void
+fun glGetProgramResourceiv(program : UInt32, program_interface : UInt32, index : UInt32, prop_count : Int32, props : Pointer(UInt32), count : Int32, length : Pointer(Int32), params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), Int32, Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(1015, "glGetProgramResourceiv"), Pointer(Void).null).call(program, program_interface, index, prop_count, props, count, length, params)
 end
-fun glGetProgramStageiv(program : UInt32, shadertype : UInt32, pname : UInt32, values : Pointer(Int32)) : Void
+fun glGetProgramStageiv(program : UInt32, shadertype : UInt32, pname : UInt32, values : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1016, "glGetProgramStageiv"), Pointer(Void).null).call(program, shadertype, pname, values)
 end
-fun glGetProgramStringARB(target : UInt32, pname : UInt32, string : Pointer(Void)) : Void
+fun glGetProgramStringARB(target : UInt32, pname : UInt32, string : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1017, "glGetProgramStringARB"), Pointer(Void).null).call(target, pname, string)
 end
-fun glGetProgramStringNV(id : UInt32, pname : UInt32, program : Pointer(UInt8)) : Void
+fun glGetProgramStringNV(id : UInt32, pname : UInt32, program : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(1018, "glGetProgramStringNV"), Pointer(Void).null).call(id, pname, program)
 end
-fun glGetProgramSubroutineParameteruivNV(target : UInt32, index : UInt32, param : Pointer(UInt32)) : Void
+fun glGetProgramSubroutineParameteruivNV(target : UInt32, index : UInt32, param : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1019, "glGetProgramSubroutineParameteruivNV"), Pointer(Void).null).call(target, index, param)
 end
-fun glGetProgramiv(program : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramiv(program : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1020, "glGetProgramiv"), Pointer(Void).null).call(program, pname, params)
 end
-fun glGetProgramivARB(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramivARB(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1021, "glGetProgramivARB"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetProgramivNV(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetProgramivNV(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1022, "glGetProgramivNV"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryBufferObjecti64v(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr) : Void
+fun glGetQueryBufferObjecti64v(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(1023, "glGetQueryBufferObjecti64v"), Pointer(Void).null).call(id, buffer, pname, offset)
 end
-fun glGetQueryBufferObjectiv(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr) : Void
+fun glGetQueryBufferObjectiv(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(1024, "glGetQueryBufferObjectiv"), Pointer(Void).null).call(id, buffer, pname, offset)
 end
-fun glGetQueryBufferObjectui64v(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr) : Void
+fun glGetQueryBufferObjectui64v(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(1025, "glGetQueryBufferObjectui64v"), Pointer(Void).null).call(id, buffer, pname, offset)
 end
-fun glGetQueryBufferObjectuiv(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr) : Void
+fun glGetQueryBufferObjectuiv(id : UInt32, buffer : UInt32, pname : UInt32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(GL::Loader.command(1026, "glGetQueryBufferObjectuiv"), Pointer(Void).null).call(id, buffer, pname, offset)
 end
-fun glGetQueryIndexediv(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryIndexediv(target : UInt32, index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1027, "glGetQueryIndexediv"), Pointer(Void).null).call(target, index, pname, params)
 end
-fun glGetQueryObjecti64v(id : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetQueryObjecti64v(id : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1028, "glGetQueryObjecti64v"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjecti64vEXT(id : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetQueryObjecti64vEXT(id : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1029, "glGetQueryObjecti64vEXT"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectiv(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryObjectiv(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1030, "glGetQueryObjectiv"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectivARB(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryObjectivARB(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1031, "glGetQueryObjectivARB"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectivEXT(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryObjectivEXT(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1032, "glGetQueryObjectivEXT"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectui64v(id : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetQueryObjectui64v(id : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1033, "glGetQueryObjectui64v"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectui64vEXT(id : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetQueryObjectui64vEXT(id : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1034, "glGetQueryObjectui64vEXT"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectuiv(id : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetQueryObjectuiv(id : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1035, "glGetQueryObjectuiv"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectuivARB(id : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetQueryObjectuivARB(id : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1036, "glGetQueryObjectuivARB"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryObjectuivEXT(id : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetQueryObjectuivEXT(id : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1037, "glGetQueryObjectuivEXT"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetQueryiv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryiv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1038, "glGetQueryiv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetQueryivARB(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryivARB(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1039, "glGetQueryivARB"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetQueryivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetQueryivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1040, "glGetQueryivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetRenderbufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetRenderbufferParameteriv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1041, "glGetRenderbufferParameteriv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetRenderbufferParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetRenderbufferParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1042, "glGetRenderbufferParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetRenderbufferParameterivOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetRenderbufferParameterivOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1043, "glGetRenderbufferParameterivOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetSamplerParameterIiv(sampler : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetSamplerParameterIiv(sampler : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1044, "glGetSamplerParameterIiv"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterIivEXT(sampler : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetSamplerParameterIivEXT(sampler : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1045, "glGetSamplerParameterIivEXT"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterIivOES(sampler : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetSamplerParameterIivOES(sampler : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1046, "glGetSamplerParameterIivOES"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterIuiv(sampler : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetSamplerParameterIuiv(sampler : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1047, "glGetSamplerParameterIuiv"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterIuivEXT(sampler : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetSamplerParameterIuivEXT(sampler : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1048, "glGetSamplerParameterIuivEXT"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterIuivOES(sampler : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetSamplerParameterIuivOES(sampler : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1049, "glGetSamplerParameterIuivOES"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameterfv(sampler : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetSamplerParameterfv(sampler : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1050, "glGetSamplerParameterfv"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSamplerParameteriv(sampler : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetSamplerParameteriv(sampler : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1051, "glGetSamplerParameteriv"), Pointer(Void).null).call(sampler, pname, params)
 end
-fun glGetSemaphoreParameterivNV(semaphore : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetSemaphoreParameterivNV(semaphore : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1052, "glGetSemaphoreParameterivNV"), Pointer(Void).null).call(semaphore, pname, params)
 end
-fun glGetSemaphoreParameterui64vEXT(semaphore : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetSemaphoreParameterui64vEXT(semaphore : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1053, "glGetSemaphoreParameterui64vEXT"), Pointer(Void).null).call(semaphore, pname, params)
 end
-fun glGetSeparableFilter(target : UInt32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void), span : Pointer(Void)) : Void
+fun glGetSeparableFilter(target : UInt32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void), span : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(1054, "glGetSeparableFilter"), Pointer(Void).null).call(target, format, type_, row, column, span)
 end
-fun glGetSeparableFilterEXT(target : UInt32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void), span : Pointer(Void)) : Void
+fun glGetSeparableFilterEXT(target : UInt32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void), span : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(1055, "glGetSeparableFilterEXT"), Pointer(Void).null).call(target, format, type_, row, column, span)
 end
-fun glGetShaderInfoLog(shader : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8)) : Void
+fun glGetShaderInfoLog(shader : UInt32, buf_size : Int32, length : Pointer(Int32), info_log : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1056, "glGetShaderInfoLog"), Pointer(Void).null).call(shader, buf_size, length, info_log)
 end
-fun glGetShaderPrecisionFormat(shadertype : UInt32, precisiontype : UInt32, range : Pointer(Int32), precision : Pointer(Int32)) : Void
+fun glGetShaderPrecisionFormat(shadertype : UInt32, precisiontype : UInt32, range : Pointer(Int32), precision : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(1057, "glGetShaderPrecisionFormat"), Pointer(Void).null).call(shadertype, precisiontype, range, precision)
 end
-fun glGetShaderSource(shader : UInt32, buf_size : Int32, length : Pointer(Int32), source : Pointer(UInt8)) : Void
+fun glGetShaderSource(shader : UInt32, buf_size : Int32, length : Pointer(Int32), source : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1058, "glGetShaderSource"), Pointer(Void).null).call(shader, buf_size, length, source)
 end
-fun glGetShaderSourceARB(obj : LibGL::HandleARB, max_length : Int32, length : Pointer(Int32), source : Pointer(UInt8)) : Void
+fun glGetShaderSourceARB(obj : LibGL::HandleARB, max_length : Int32, length : Pointer(Int32), source : Pointer(UInt8))
   Proc(LibGL::HandleARB, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1059, "glGetShaderSourceARB"), Pointer(Void).null).call(obj, max_length, length, source)
 end
-fun glGetShaderiv(shader : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetShaderiv(shader : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1060, "glGetShaderiv"), Pointer(Void).null).call(shader, pname, params)
 end
-fun glGetShadingRateImagePaletteNV(viewport : UInt32, entry : UInt32, rate : Pointer(UInt32)) : Void
+fun glGetShadingRateImagePaletteNV(viewport : UInt32, entry : UInt32, rate : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1061, "glGetShadingRateImagePaletteNV"), Pointer(Void).null).call(viewport, entry, rate)
 end
-fun glGetShadingRateSampleLocationivNV(rate : UInt32, samples : UInt32, index : UInt32, location : Pointer(Int32)) : Void
+fun glGetShadingRateSampleLocationivNV(rate : UInt32, samples : UInt32, index : UInt32, location : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1062, "glGetShadingRateSampleLocationivNV"), Pointer(Void).null).call(rate, samples, index, location)
 end
-fun glGetSharpenTexFuncSGIS(target : UInt32, points : Pointer(Float32)) : Void
+fun glGetSharpenTexFuncSGIS(target : UInt32, points : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1063, "glGetSharpenTexFuncSGIS"), Pointer(Void).null).call(target, points)
 end
 fun glGetStageIndexNV(shadertype : UInt32) : UInt16
@@ -3207,64 +3207,64 @@ end
 fun glGetSubroutineUniformLocation(program : UInt32, shadertype : UInt32, name : Pointer(UInt8)) : Int32
   Proc(UInt32, UInt32, Pointer(UInt8), Int32).new(GL::Loader.command(1067, "glGetSubroutineUniformLocation"), Pointer(Void).null).call(program, shadertype, name)
 end
-fun glGetSynciv(sync : Pointer(Void), pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32)) : Void
+fun glGetSynciv(sync : Pointer(Void), pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32))
   Proc(Pointer(Void), UInt32, Int32, Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(1068, "glGetSynciv"), Pointer(Void).null).call(sync, pname, count, length, values)
 end
-fun glGetSyncivAPPLE(sync : Pointer(Void), pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32)) : Void
+fun glGetSyncivAPPLE(sync : Pointer(Void), pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32))
   Proc(Pointer(Void), UInt32, Int32, Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(1069, "glGetSyncivAPPLE"), Pointer(Void).null).call(sync, pname, count, length, values)
 end
-fun glGetTexBumpParameterfvATI(pname : UInt32, param : Pointer(Float32)) : Void
+fun glGetTexBumpParameterfvATI(pname : UInt32, param : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1070, "glGetTexBumpParameterfvATI"), Pointer(Void).null).call(pname, param)
 end
-fun glGetTexBumpParameterivATI(pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetTexBumpParameterivATI(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1071, "glGetTexBumpParameterivATI"), Pointer(Void).null).call(pname, param)
 end
-fun glGetTexEnvxv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexEnvxv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1072, "glGetTexEnvxv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexEnvxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexEnvxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1073, "glGetTexEnvxvOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexFilterFuncSGIS(target : UInt32, filter : UInt32, weights : Pointer(Float32)) : Void
+fun glGetTexFilterFuncSGIS(target : UInt32, filter : UInt32, weights : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1074, "glGetTexFilterFuncSGIS"), Pointer(Void).null).call(target, filter, weights)
 end
-fun glGetTexGenfvOES(coord : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetTexGenfvOES(coord : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1075, "glGetTexGenfvOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glGetTexGenivOES(coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexGenivOES(coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1076, "glGetTexGenivOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glGetTexGenxvOES(coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexGenxvOES(coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1077, "glGetTexGenxvOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glGetTexLevelParameterxvOES(target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexLevelParameterxvOES(target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1078, "glGetTexLevelParameterxvOES"), Pointer(Void).null).call(target, level, pname, params)
 end
-fun glGetTexParameterIiv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexParameterIiv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1079, "glGetTexParameterIiv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterIivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexParameterIivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1080, "glGetTexParameterIivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterIivOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexParameterIivOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1081, "glGetTexParameterIivOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterIuiv(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetTexParameterIuiv(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1082, "glGetTexParameterIuiv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterIuivEXT(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetTexParameterIuivEXT(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1083, "glGetTexParameterIuivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterIuivOES(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetTexParameterIuivOES(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1084, "glGetTexParameterIuivOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterPointervAPPLE(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void))) : Void
+fun glGetTexParameterPointervAPPLE(target : UInt32, pname : UInt32, params : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1085, "glGetTexParameterPointervAPPLE"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterxv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexParameterxv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1086, "glGetTexParameterxv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glGetTexParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTexParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1087, "glGetTexParameterxvOES"), Pointer(Void).null).call(target, pname, params)
 end
 fun glGetTextureHandleARB(texture : UInt32) : UInt64
@@ -3276,46 +3276,46 @@ end
 fun glGetTextureHandleNV(texture : UInt32) : UInt64
   Proc(UInt32, UInt64).new(GL::Loader.command(1090, "glGetTextureHandleNV"), Pointer(Void).null).call(texture)
 end
-fun glGetTextureImage(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetTextureImage(texture : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1091, "glGetTextureImage"), Pointer(Void).null).call(texture, level, format, type_, buf_size, pixels)
 end
-fun glGetTextureImageEXT(texture : UInt32, target : UInt32, level : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glGetTextureImageEXT(texture : UInt32, target : UInt32, level : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1092, "glGetTextureImageEXT"), Pointer(Void).null).call(texture, target, level, format, type_, pixels)
 end
-fun glGetTextureLevelParameterfv(texture : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetTextureLevelParameterfv(texture : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Int32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1093, "glGetTextureLevelParameterfv"), Pointer(Void).null).call(texture, level, pname, params)
 end
-fun glGetTextureLevelParameterfvEXT(texture : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetTextureLevelParameterfvEXT(texture : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1094, "glGetTextureLevelParameterfvEXT"), Pointer(Void).null).call(texture, target, level, pname, params)
 end
-fun glGetTextureLevelParameteriv(texture : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureLevelParameteriv(texture : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1095, "glGetTextureLevelParameteriv"), Pointer(Void).null).call(texture, level, pname, params)
 end
-fun glGetTextureLevelParameterivEXT(texture : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureLevelParameterivEXT(texture : UInt32, target : UInt32, level : Int32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1096, "glGetTextureLevelParameterivEXT"), Pointer(Void).null).call(texture, target, level, pname, params)
 end
-fun glGetTextureParameterIiv(texture : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureParameterIiv(texture : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1097, "glGetTextureParameterIiv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glGetTextureParameterIivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureParameterIivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1098, "glGetTextureParameterIivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glGetTextureParameterIuiv(texture : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetTextureParameterIuiv(texture : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1099, "glGetTextureParameterIuiv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glGetTextureParameterIuivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetTextureParameterIuivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1100, "glGetTextureParameterIuivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glGetTextureParameterfv(texture : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetTextureParameterfv(texture : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1101, "glGetTextureParameterfv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glGetTextureParameterfvEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetTextureParameterfvEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1102, "glGetTextureParameterfvEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glGetTextureParameteriv(texture : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureParameteriv(texture : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1103, "glGetTextureParameteriv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glGetTextureParameterivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTextureParameterivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1104, "glGetTextureParameterivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
 fun glGetTextureSamplerHandleARB(texture : UInt32, sampler : UInt32) : UInt64
@@ -3327,31 +3327,31 @@ end
 fun glGetTextureSamplerHandleNV(texture : UInt32, sampler : UInt32) : UInt64
   Proc(UInt32, UInt32, UInt64).new(GL::Loader.command(1107, "glGetTextureSamplerHandleNV"), Pointer(Void).null).call(texture, sampler)
 end
-fun glGetTextureSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetTextureSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1108, "glGetTextureSubImage"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, buf_size, pixels)
 end
-fun glGetTrackMatrixivNV(target : UInt32, address : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetTrackMatrixivNV(target : UInt32, address : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1109, "glGetTrackMatrixivNV"), Pointer(Void).null).call(target, address, pname, params)
 end
-fun glGetTransformFeedbackVarying(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetTransformFeedbackVarying(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(1110, "glGetTransformFeedbackVarying"), Pointer(Void).null).call(program, index, buf_size, length, size, type_, name)
 end
-fun glGetTransformFeedbackVaryingEXT(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8)) : Void
+fun glGetTransformFeedbackVaryingEXT(program : UInt32, index : UInt32, buf_size : Int32, length : Pointer(Int32), size : Pointer(Int32), type_ : Pointer(UInt32), name : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Pointer(Int32), Pointer(UInt32), Pointer(UInt8), Nil).new(GL::Loader.command(1111, "glGetTransformFeedbackVaryingEXT"), Pointer(Void).null).call(program, index, buf_size, length, size, type_, name)
 end
-fun glGetTransformFeedbackVaryingNV(program : UInt32, index : UInt32, location : Pointer(Int32)) : Void
+fun glGetTransformFeedbackVaryingNV(program : UInt32, index : UInt32, location : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1112, "glGetTransformFeedbackVaryingNV"), Pointer(Void).null).call(program, index, location)
 end
-fun glGetTransformFeedbacki64_v(xfb : UInt32, pname : UInt32, index : UInt32, param : Pointer(Int64)) : Void
+fun glGetTransformFeedbacki64_v(xfb : UInt32, pname : UInt32, index : UInt32, param : Pointer(Int64))
   Proc(UInt32, UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1113, "glGetTransformFeedbacki64_v"), Pointer(Void).null).call(xfb, pname, index, param)
 end
-fun glGetTransformFeedbacki_v(xfb : UInt32, pname : UInt32, index : UInt32, param : Pointer(Int32)) : Void
+fun glGetTransformFeedbacki_v(xfb : UInt32, pname : UInt32, index : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1114, "glGetTransformFeedbacki_v"), Pointer(Void).null).call(xfb, pname, index, param)
 end
-fun glGetTransformFeedbackiv(xfb : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetTransformFeedbackiv(xfb : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1115, "glGetTransformFeedbackiv"), Pointer(Void).null).call(xfb, pname, param)
 end
-fun glGetTranslatedShaderSourceANGLE(shader : UInt32, buf_size : Int32, length : Pointer(Int32), source : Pointer(UInt8)) : Void
+fun glGetTranslatedShaderSourceANGLE(shader : UInt32, buf_size : Int32, length : Pointer(Int32), source : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(Int32), Pointer(UInt8), Nil).new(GL::Loader.command(1116, "glGetTranslatedShaderSourceANGLE"), Pointer(Void).null).call(shader, buf_size, length, source)
 end
 fun glGetUniformBlockIndex(program : UInt32, uniform_block_name : Pointer(UInt8)) : UInt32
@@ -3360,7 +3360,7 @@ end
 fun glGetUniformBufferSizeEXT(program : UInt32, location : Int32) : Int32
   Proc(UInt32, Int32, Int32).new(GL::Loader.command(1118, "glGetUniformBufferSizeEXT"), Pointer(Void).null).call(program, location)
 end
-fun glGetUniformIndices(program : UInt32, uniform_count : Int32, uniform_names : Pointer(Pointer(UInt8)), uniform_indices : Pointer(UInt32)) : Void
+fun glGetUniformIndices(program : UInt32, uniform_count : Int32, uniform_names : Pointer(Pointer(UInt8)), uniform_indices : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), Pointer(UInt32), Nil).new(GL::Loader.command(1119, "glGetUniformIndices"), Pointer(Void).null).call(program, uniform_count, uniform_names, uniform_indices)
 end
 fun glGetUniformLocation(program : UInt32, name : Pointer(UInt8)) : Int32
@@ -3372,436 +3372,436 @@ end
 fun glGetUniformOffsetEXT(program : UInt32, location : Int32) : LibGL::IntPtr
   Proc(UInt32, Int32, LibGL::IntPtr).new(GL::Loader.command(1122, "glGetUniformOffsetEXT"), Pointer(Void).null).call(program, location)
 end
-fun glGetUniformSubroutineuiv(shadertype : UInt32, location : Int32, params : Pointer(UInt32)) : Void
+fun glGetUniformSubroutineuiv(shadertype : UInt32, location : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1123, "glGetUniformSubroutineuiv"), Pointer(Void).null).call(shadertype, location, params)
 end
-fun glGetUniformdv(program : UInt32, location : Int32, params : Pointer(Float64)) : Void
+fun glGetUniformdv(program : UInt32, location : Int32, params : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1124, "glGetUniformdv"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformfv(program : UInt32, location : Int32, params : Pointer(Float32)) : Void
+fun glGetUniformfv(program : UInt32, location : Int32, params : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1125, "glGetUniformfv"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformfvARB(program_obj : LibGL::HandleARB, location : Int32, params : Pointer(Float32)) : Void
+fun glGetUniformfvARB(program_obj : LibGL::HandleARB, location : Int32, params : Pointer(Float32))
   Proc(LibGL::HandleARB, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1126, "glGetUniformfvARB"), Pointer(Void).null).call(program_obj, location, params)
 end
-fun glGetUniformi64vARB(program : UInt32, location : Int32, params : Pointer(Int64)) : Void
+fun glGetUniformi64vARB(program : UInt32, location : Int32, params : Pointer(Int64))
   Proc(UInt32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1127, "glGetUniformi64vARB"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformi64vNV(program : UInt32, location : Int32, params : Pointer(Int64)) : Void
+fun glGetUniformi64vNV(program : UInt32, location : Int32, params : Pointer(Int64))
   Proc(UInt32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1128, "glGetUniformi64vNV"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformiv(program : UInt32, location : Int32, params : Pointer(Int32)) : Void
+fun glGetUniformiv(program : UInt32, location : Int32, params : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1129, "glGetUniformiv"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformivARB(program_obj : LibGL::HandleARB, location : Int32, params : Pointer(Int32)) : Void
+fun glGetUniformivARB(program_obj : LibGL::HandleARB, location : Int32, params : Pointer(Int32))
   Proc(LibGL::HandleARB, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1130, "glGetUniformivARB"), Pointer(Void).null).call(program_obj, location, params)
 end
-fun glGetUniformui64vARB(program : UInt32, location : Int32, params : Pointer(UInt64)) : Void
+fun glGetUniformui64vARB(program : UInt32, location : Int32, params : Pointer(UInt64))
   Proc(UInt32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1131, "glGetUniformui64vARB"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformui64vNV(program : UInt32, location : Int32, params : Pointer(UInt64)) : Void
+fun glGetUniformui64vNV(program : UInt32, location : Int32, params : Pointer(UInt64))
   Proc(UInt32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1132, "glGetUniformui64vNV"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformuiv(program : UInt32, location : Int32, params : Pointer(UInt32)) : Void
+fun glGetUniformuiv(program : UInt32, location : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1133, "glGetUniformuiv"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUniformuivEXT(program : UInt32, location : Int32, params : Pointer(UInt32)) : Void
+fun glGetUniformuivEXT(program : UInt32, location : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1134, "glGetUniformuivEXT"), Pointer(Void).null).call(program, location, params)
 end
-fun glGetUnsignedBytevEXT(pname : UInt32, data : Pointer(UInt8)) : Void
+fun glGetUnsignedBytevEXT(pname : UInt32, data : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(1135, "glGetUnsignedBytevEXT"), Pointer(Void).null).call(pname, data)
 end
-fun glGetUnsignedBytei_vEXT(target : UInt32, index : UInt32, data : Pointer(UInt8)) : Void
+fun glGetUnsignedBytei_vEXT(target : UInt32, index : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(1136, "glGetUnsignedBytei_vEXT"), Pointer(Void).null).call(target, index, data)
 end
-fun glGetVariantArrayObjectfvATI(id : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVariantArrayObjectfvATI(id : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1137, "glGetVariantArrayObjectfvATI"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetVariantArrayObjectivATI(id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVariantArrayObjectivATI(id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1138, "glGetVariantArrayObjectivATI"), Pointer(Void).null).call(id, pname, params)
 end
-fun glGetVariantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8)) : Void
+fun glGetVariantBooleanvEXT(id : UInt32, value : UInt32, data : Pointer(UInt8))
   Proc(UInt32, UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(1139, "glGetVariantBooleanvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetVariantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32)) : Void
+fun glGetVariantFloatvEXT(id : UInt32, value : UInt32, data : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1140, "glGetVariantFloatvEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetVariantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32)) : Void
+fun glGetVariantIntegervEXT(id : UInt32, value : UInt32, data : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1141, "glGetVariantIntegervEXT"), Pointer(Void).null).call(id, value, data)
 end
-fun glGetVariantPointervEXT(id : UInt32, value : UInt32, data : Pointer(Pointer(Void))) : Void
+fun glGetVariantPointervEXT(id : UInt32, value : UInt32, data : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1142, "glGetVariantPointervEXT"), Pointer(Void).null).call(id, value, data)
 end
 fun glGetVaryingLocationNV(program : UInt32, name : Pointer(UInt8)) : Int32
   Proc(UInt32, Pointer(UInt8), Int32).new(GL::Loader.command(1143, "glGetVaryingLocationNV"), Pointer(Void).null).call(program, name)
 end
-fun glGetVertexArrayIndexed64iv(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int64)) : Void
+fun glGetVertexArrayIndexed64iv(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int64))
   Proc(UInt32, UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1144, "glGetVertexArrayIndexed64iv"), Pointer(Void).null).call(vaobj, index, pname, param)
 end
-fun glGetVertexArrayIndexediv(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetVertexArrayIndexediv(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1145, "glGetVertexArrayIndexediv"), Pointer(Void).null).call(vaobj, index, pname, param)
 end
-fun glGetVertexArrayIntegeri_vEXT(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetVertexArrayIntegeri_vEXT(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1146, "glGetVertexArrayIntegeri_vEXT"), Pointer(Void).null).call(vaobj, index, pname, param)
 end
-fun glGetVertexArrayIntegervEXT(vaobj : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetVertexArrayIntegervEXT(vaobj : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1147, "glGetVertexArrayIntegervEXT"), Pointer(Void).null).call(vaobj, pname, param)
 end
-fun glGetVertexArrayPointeri_vEXT(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Pointer(Void))) : Void
+fun glGetVertexArrayPointeri_vEXT(vaobj : UInt32, index : UInt32, pname : UInt32, param : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1148, "glGetVertexArrayPointeri_vEXT"), Pointer(Void).null).call(vaobj, index, pname, param)
 end
-fun glGetVertexArrayPointervEXT(vaobj : UInt32, pname : UInt32, param : Pointer(Pointer(Void))) : Void
+fun glGetVertexArrayPointervEXT(vaobj : UInt32, pname : UInt32, param : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1149, "glGetVertexArrayPointervEXT"), Pointer(Void).null).call(vaobj, pname, param)
 end
-fun glGetVertexArrayiv(vaobj : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glGetVertexArrayiv(vaobj : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1150, "glGetVertexArrayiv"), Pointer(Void).null).call(vaobj, pname, param)
 end
-fun glGetVertexAttribArrayObjectfvATI(index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVertexAttribArrayObjectfvATI(index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1151, "glGetVertexAttribArrayObjectfvATI"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribArrayObjectivATI(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribArrayObjectivATI(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1152, "glGetVertexAttribArrayObjectivATI"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribIiv(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribIiv(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1153, "glGetVertexAttribIiv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribIivEXT(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribIivEXT(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1154, "glGetVertexAttribIivEXT"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribIuiv(index : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetVertexAttribIuiv(index : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1155, "glGetVertexAttribIuiv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribIuivEXT(index : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetVertexAttribIuivEXT(index : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1156, "glGetVertexAttribIuivEXT"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribLdv(index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVertexAttribLdv(index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1157, "glGetVertexAttribLdv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribLdvEXT(index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVertexAttribLdvEXT(index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1158, "glGetVertexAttribLdvEXT"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribLi64vNV(index : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetVertexAttribLi64vNV(index : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1159, "glGetVertexAttribLi64vNV"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribLui64vARB(index : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetVertexAttribLui64vARB(index : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1160, "glGetVertexAttribLui64vARB"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribLui64vNV(index : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetVertexAttribLui64vNV(index : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1161, "glGetVertexAttribLui64vNV"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribPointerv(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glGetVertexAttribPointerv(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1162, "glGetVertexAttribPointerv"), Pointer(Void).null).call(index, pname, pointer)
 end
-fun glGetVertexAttribPointervARB(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glGetVertexAttribPointervARB(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1163, "glGetVertexAttribPointervARB"), Pointer(Void).null).call(index, pname, pointer)
 end
-fun glGetVertexAttribPointervNV(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glGetVertexAttribPointervNV(index : UInt32, pname : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1164, "glGetVertexAttribPointervNV"), Pointer(Void).null).call(index, pname, pointer)
 end
-fun glGetVertexAttribdv(index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVertexAttribdv(index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1165, "glGetVertexAttribdv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribdvARB(index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVertexAttribdvARB(index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1166, "glGetVertexAttribdvARB"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribdvNV(index : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVertexAttribdvNV(index : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1167, "glGetVertexAttribdvNV"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribfv(index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVertexAttribfv(index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1168, "glGetVertexAttribfv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribfvARB(index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVertexAttribfvARB(index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1169, "glGetVertexAttribfvARB"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribfvNV(index : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVertexAttribfvNV(index : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1170, "glGetVertexAttribfvNV"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribiv(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribiv(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1171, "glGetVertexAttribiv"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribivARB(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribivARB(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1172, "glGetVertexAttribivARB"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVertexAttribivNV(index : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVertexAttribivNV(index : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1173, "glGetVertexAttribivNV"), Pointer(Void).null).call(index, pname, params)
 end
-fun glGetVideoCaptureStreamdvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glGetVideoCaptureStreamdvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1174, "glGetVideoCaptureStreamdvNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glGetVideoCaptureStreamfvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glGetVideoCaptureStreamfvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1175, "glGetVideoCaptureStreamfvNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glGetVideoCaptureStreamivNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVideoCaptureStreamivNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1176, "glGetVideoCaptureStreamivNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glGetVideoCaptureivNV(video_capture_slot : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVideoCaptureivNV(video_capture_slot : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1177, "glGetVideoCaptureivNV"), Pointer(Void).null).call(video_capture_slot, pname, params)
 end
-fun glGetVideoi64vNV(video_slot : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glGetVideoi64vNV(video_slot : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1178, "glGetVideoi64vNV"), Pointer(Void).null).call(video_slot, pname, params)
 end
-fun glGetVideoivNV(video_slot : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetVideoivNV(video_slot : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1179, "glGetVideoivNV"), Pointer(Void).null).call(video_slot, pname, params)
 end
-fun glGetVideoui64vNV(video_slot : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glGetVideoui64vNV(video_slot : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1180, "glGetVideoui64vNV"), Pointer(Void).null).call(video_slot, pname, params)
 end
-fun glGetVideouivNV(video_slot : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glGetVideouivNV(video_slot : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1181, "glGetVideouivNV"), Pointer(Void).null).call(video_slot, pname, params)
 end
-fun glGetnColorTable(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, table : Pointer(Void)) : Void
+fun glGetnColorTable(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, table : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1182, "glGetnColorTable"), Pointer(Void).null).call(target, format, type_, buf_size, table)
 end
-fun glGetnColorTableARB(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, table : Pointer(Void)) : Void
+fun glGetnColorTableARB(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, table : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1183, "glGetnColorTableARB"), Pointer(Void).null).call(target, format, type_, buf_size, table)
 end
-fun glGetnCompressedTexImage(target : UInt32, lod : Int32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetnCompressedTexImage(target : UInt32, lod : Int32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1184, "glGetnCompressedTexImage"), Pointer(Void).null).call(target, lod, buf_size, pixels)
 end
-fun glGetnCompressedTexImageARB(target : UInt32, lod : Int32, buf_size : Int32, img : Pointer(Void)) : Void
+fun glGetnCompressedTexImageARB(target : UInt32, lod : Int32, buf_size : Int32, img : Pointer(Void))
   Proc(UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1185, "glGetnCompressedTexImageARB"), Pointer(Void).null).call(target, lod, buf_size, img)
 end
-fun glGetnConvolutionFilter(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, image : Pointer(Void)) : Void
+fun glGetnConvolutionFilter(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, image : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1186, "glGetnConvolutionFilter"), Pointer(Void).null).call(target, format, type_, buf_size, image)
 end
-fun glGetnConvolutionFilterARB(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, image : Pointer(Void)) : Void
+fun glGetnConvolutionFilterARB(target : UInt32, format : UInt32, type_ : UInt32, buf_size : Int32, image : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1187, "glGetnConvolutionFilterARB"), Pointer(Void).null).call(target, format, type_, buf_size, image)
 end
-fun glGetnHistogram(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void)) : Void
+fun glGetnHistogram(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1188, "glGetnHistogram"), Pointer(Void).null).call(target, reset, format, type_, buf_size, values)
 end
-fun glGetnHistogramARB(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void)) : Void
+fun glGetnHistogramARB(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1189, "glGetnHistogramARB"), Pointer(Void).null).call(target, reset, format, type_, buf_size, values)
 end
-fun glGetnMapdv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float64)) : Void
+fun glGetnMapdv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float64))
   Proc(UInt32, UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1190, "glGetnMapdv"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMapdvARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float64)) : Void
+fun glGetnMapdvARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float64))
   Proc(UInt32, UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1191, "glGetnMapdvARB"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMapfv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float32)) : Void
+fun glGetnMapfv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1192, "glGetnMapfv"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMapfvARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float32)) : Void
+fun glGetnMapfvARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1193, "glGetnMapfvARB"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMapiv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Int32)) : Void
+fun glGetnMapiv(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1194, "glGetnMapiv"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMapivARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Int32)) : Void
+fun glGetnMapivARB(target : UInt32, query : UInt32, buf_size : Int32, v : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1195, "glGetnMapivARB"), Pointer(Void).null).call(target, query, buf_size, v)
 end
-fun glGetnMinmax(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void)) : Void
+fun glGetnMinmax(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1196, "glGetnMinmax"), Pointer(Void).null).call(target, reset, format, type_, buf_size, values)
 end
-fun glGetnMinmaxARB(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void)) : Void
+fun glGetnMinmaxARB(target : UInt32, reset : UInt8, format : UInt32, type_ : UInt32, buf_size : Int32, values : Pointer(Void))
   Proc(UInt32, UInt8, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1197, "glGetnMinmaxARB"), Pointer(Void).null).call(target, reset, format, type_, buf_size, values)
 end
-fun glGetnPixelMapfv(map : UInt32, buf_size : Int32, values : Pointer(Float32)) : Void
+fun glGetnPixelMapfv(map : UInt32, buf_size : Int32, values : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1198, "glGetnPixelMapfv"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPixelMapfvARB(map : UInt32, buf_size : Int32, values : Pointer(Float32)) : Void
+fun glGetnPixelMapfvARB(map : UInt32, buf_size : Int32, values : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1199, "glGetnPixelMapfvARB"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPixelMapuiv(map : UInt32, buf_size : Int32, values : Pointer(UInt32)) : Void
+fun glGetnPixelMapuiv(map : UInt32, buf_size : Int32, values : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1200, "glGetnPixelMapuiv"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPixelMapuivARB(map : UInt32, buf_size : Int32, values : Pointer(UInt32)) : Void
+fun glGetnPixelMapuivARB(map : UInt32, buf_size : Int32, values : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1201, "glGetnPixelMapuivARB"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPixelMapusv(map : UInt32, buf_size : Int32, values : Pointer(UInt16)) : Void
+fun glGetnPixelMapusv(map : UInt32, buf_size : Int32, values : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(1202, "glGetnPixelMapusv"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPixelMapusvARB(map : UInt32, buf_size : Int32, values : Pointer(UInt16)) : Void
+fun glGetnPixelMapusvARB(map : UInt32, buf_size : Int32, values : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(1203, "glGetnPixelMapusvARB"), Pointer(Void).null).call(map, buf_size, values)
 end
-fun glGetnPolygonStipple(buf_size : Int32, pattern : Pointer(UInt8)) : Void
+fun glGetnPolygonStipple(buf_size : Int32, pattern : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1204, "glGetnPolygonStipple"), Pointer(Void).null).call(buf_size, pattern)
 end
-fun glGetnPolygonStippleARB(buf_size : Int32, pattern : Pointer(UInt8)) : Void
+fun glGetnPolygonStippleARB(buf_size : Int32, pattern : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1205, "glGetnPolygonStippleARB"), Pointer(Void).null).call(buf_size, pattern)
 end
-fun glGetnSeparableFilter(target : UInt32, format : UInt32, type_ : UInt32, row_buf_size : Int32, row : Pointer(Void), column_buf_size : Int32, column : Pointer(Void), span : Pointer(Void)) : Void
+fun glGetnSeparableFilter(target : UInt32, format : UInt32, type_ : UInt32, row_buf_size : Int32, row : Pointer(Void), column_buf_size : Int32, column : Pointer(Void), span : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Int32, Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(1206, "glGetnSeparableFilter"), Pointer(Void).null).call(target, format, type_, row_buf_size, row, column_buf_size, column, span)
 end
-fun glGetnSeparableFilterARB(target : UInt32, format : UInt32, type_ : UInt32, row_buf_size : Int32, row : Pointer(Void), column_buf_size : Int32, column : Pointer(Void), span : Pointer(Void)) : Void
+fun glGetnSeparableFilterARB(target : UInt32, format : UInt32, type_ : UInt32, row_buf_size : Int32, row : Pointer(Void), column_buf_size : Int32, column : Pointer(Void), span : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Int32, Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(1207, "glGetnSeparableFilterARB"), Pointer(Void).null).call(target, format, type_, row_buf_size, row, column_buf_size, column, span)
 end
-fun glGetnTexImage(target : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void)) : Void
+fun glGetnTexImage(target : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, pixels : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1208, "glGetnTexImage"), Pointer(Void).null).call(target, level, format, type_, buf_size, pixels)
 end
-fun glGetnTexImageARB(target : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, img : Pointer(Void)) : Void
+fun glGetnTexImageARB(target : UInt32, level : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, img : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1209, "glGetnTexImageARB"), Pointer(Void).null).call(target, level, format, type_, buf_size, img)
 end
-fun glGetnUniformdv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float64)) : Void
+fun glGetnUniformdv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1210, "glGetnUniformdv"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformdvARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float64)) : Void
+fun glGetnUniformdvARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1211, "glGetnUniformdvARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformfv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32)) : Void
+fun glGetnUniformfv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1212, "glGetnUniformfv"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformfvARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32)) : Void
+fun glGetnUniformfvARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1213, "glGetnUniformfvARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformfvEXT(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32)) : Void
+fun glGetnUniformfvEXT(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1214, "glGetnUniformfvEXT"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformfvKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32)) : Void
+fun glGetnUniformfvKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1215, "glGetnUniformfvKHR"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformi64vARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int64)) : Void
+fun glGetnUniformi64vARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1216, "glGetnUniformi64vARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformiv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32)) : Void
+fun glGetnUniformiv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1217, "glGetnUniformiv"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformivARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32)) : Void
+fun glGetnUniformivARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1218, "glGetnUniformivARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformivEXT(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32)) : Void
+fun glGetnUniformivEXT(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1219, "glGetnUniformivEXT"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformivKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32)) : Void
+fun glGetnUniformivKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1220, "glGetnUniformivKHR"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformui64vARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt64)) : Void
+fun glGetnUniformui64vARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1221, "glGetnUniformui64vARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformuiv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32)) : Void
+fun glGetnUniformuiv(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1222, "glGetnUniformuiv"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformuivARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32)) : Void
+fun glGetnUniformuivARB(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1223, "glGetnUniformuivARB"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGetnUniformuivKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32)) : Void
+fun glGetnUniformuivKHR(program : UInt32, location : Int32, buf_size : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1224, "glGetnUniformuivKHR"), Pointer(Void).null).call(program, location, buf_size, params)
 end
-fun glGlobalAlphaFactorbSUN(factor : Int8) : Void
+fun glGlobalAlphaFactorbSUN(factor : Int8)
   Proc(Int8, Nil).new(GL::Loader.command(1225, "glGlobalAlphaFactorbSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactordSUN(factor : Float64) : Void
+fun glGlobalAlphaFactordSUN(factor : Float64)
   Proc(Float64, Nil).new(GL::Loader.command(1226, "glGlobalAlphaFactordSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactorfSUN(factor : Float32) : Void
+fun glGlobalAlphaFactorfSUN(factor : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(1227, "glGlobalAlphaFactorfSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactoriSUN(factor : Int32) : Void
+fun glGlobalAlphaFactoriSUN(factor : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1228, "glGlobalAlphaFactoriSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactorsSUN(factor : Int16) : Void
+fun glGlobalAlphaFactorsSUN(factor : Int16)
   Proc(Int16, Nil).new(GL::Loader.command(1229, "glGlobalAlphaFactorsSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactorubSUN(factor : UInt8) : Void
+fun glGlobalAlphaFactorubSUN(factor : UInt8)
   Proc(UInt8, Nil).new(GL::Loader.command(1230, "glGlobalAlphaFactorubSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactoruiSUN(factor : UInt32) : Void
+fun glGlobalAlphaFactoruiSUN(factor : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1231, "glGlobalAlphaFactoruiSUN"), Pointer(Void).null).call(factor)
 end
-fun glGlobalAlphaFactorusSUN(factor : UInt16) : Void
+fun glGlobalAlphaFactorusSUN(factor : UInt16)
   Proc(UInt16, Nil).new(GL::Loader.command(1232, "glGlobalAlphaFactorusSUN"), Pointer(Void).null).call(factor)
 end
-fun glHintPGI(target : UInt32, mode : Int32) : Void
+fun glHintPGI(target : UInt32, mode : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1233, "glHintPGI"), Pointer(Void).null).call(target, mode)
 end
-fun glHistogram(target : UInt32, width : Int32, internalformat : UInt32, sink : UInt8) : Void
+fun glHistogram(target : UInt32, width : Int32, internalformat : UInt32, sink : UInt8)
   Proc(UInt32, Int32, UInt32, UInt8, Nil).new(GL::Loader.command(1234, "glHistogram"), Pointer(Void).null).call(target, width, internalformat, sink)
 end
-fun glHistogramEXT(target : UInt32, width : Int32, internalformat : UInt32, sink : UInt8) : Void
+fun glHistogramEXT(target : UInt32, width : Int32, internalformat : UInt32, sink : UInt8)
   Proc(UInt32, Int32, UInt32, UInt8, Nil).new(GL::Loader.command(1235, "glHistogramEXT"), Pointer(Void).null).call(target, width, internalformat, sink)
 end
-fun glIglooInterfaceSGIX(pname : UInt32, params : Pointer(Void)) : Void
+fun glIglooInterfaceSGIX(pname : UInt32, params : Pointer(Void))
   Proc(UInt32, Pointer(Void), Nil).new(GL::Loader.command(1236, "glIglooInterfaceSGIX"), Pointer(Void).null).call(pname, params)
 end
-fun glImageTransformParameterfHP(target : UInt32, pname : UInt32, param : Float32) : Void
+fun glImageTransformParameterfHP(target : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1237, "glImageTransformParameterfHP"), Pointer(Void).null).call(target, pname, param)
 end
-fun glImageTransformParameterfvHP(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glImageTransformParameterfvHP(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1238, "glImageTransformParameterfvHP"), Pointer(Void).null).call(target, pname, params)
 end
-fun glImageTransformParameteriHP(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glImageTransformParameteriHP(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1239, "glImageTransformParameteriHP"), Pointer(Void).null).call(target, pname, param)
 end
-fun glImageTransformParameterivHP(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glImageTransformParameterivHP(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1240, "glImageTransformParameterivHP"), Pointer(Void).null).call(target, pname, params)
 end
-fun glImportMemoryFdEXT(memory : UInt32, size : UInt64, handle_type : UInt32, fd : Int32) : Void
+fun glImportMemoryFdEXT(memory : UInt32, size : UInt64, handle_type : UInt32, fd : Int32)
   Proc(UInt32, UInt64, UInt32, Int32, Nil).new(GL::Loader.command(1241, "glImportMemoryFdEXT"), Pointer(Void).null).call(memory, size, handle_type, fd)
 end
-fun glImportMemoryWin32HandleEXT(memory : UInt32, size : UInt64, handle_type : UInt32, handle : Pointer(Void)) : Void
+fun glImportMemoryWin32HandleEXT(memory : UInt32, size : UInt64, handle_type : UInt32, handle : Pointer(Void))
   Proc(UInt32, UInt64, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1242, "glImportMemoryWin32HandleEXT"), Pointer(Void).null).call(memory, size, handle_type, handle)
 end
-fun glImportMemoryWin32NameEXT(memory : UInt32, size : UInt64, handle_type : UInt32, name : Pointer(Void)) : Void
+fun glImportMemoryWin32NameEXT(memory : UInt32, size : UInt64, handle_type : UInt32, name : Pointer(Void))
   Proc(UInt32, UInt64, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1243, "glImportMemoryWin32NameEXT"), Pointer(Void).null).call(memory, size, handle_type, name)
 end
-fun glImportSemaphoreFdEXT(semaphore : UInt32, handle_type : UInt32, fd : Int32) : Void
+fun glImportSemaphoreFdEXT(semaphore : UInt32, handle_type : UInt32, fd : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1244, "glImportSemaphoreFdEXT"), Pointer(Void).null).call(semaphore, handle_type, fd)
 end
-fun glImportSemaphoreWin32HandleEXT(semaphore : UInt32, handle_type : UInt32, handle : Pointer(Void)) : Void
+fun glImportSemaphoreWin32HandleEXT(semaphore : UInt32, handle_type : UInt32, handle : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1245, "glImportSemaphoreWin32HandleEXT"), Pointer(Void).null).call(semaphore, handle_type, handle)
 end
-fun glImportSemaphoreWin32NameEXT(semaphore : UInt32, handle_type : UInt32, name : Pointer(Void)) : Void
+fun glImportSemaphoreWin32NameEXT(semaphore : UInt32, handle_type : UInt32, name : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1246, "glImportSemaphoreWin32NameEXT"), Pointer(Void).null).call(semaphore, handle_type, name)
 end
 fun glImportSyncEXT(external_sync_type : UInt32, external_sync : LibGL::IntPtr, flags : UInt32) : Pointer(Void)
   Proc(UInt32, LibGL::IntPtr, UInt32, Pointer(Void)).new(GL::Loader.command(1247, "glImportSyncEXT"), Pointer(Void).null).call(external_sync_type, external_sync, flags)
 end
-fun glIndexFormatNV(type_ : UInt32, stride : Int32) : Void
+fun glIndexFormatNV(type_ : UInt32, stride : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1248, "glIndexFormatNV"), Pointer(Void).null).call(type_, stride)
 end
-fun glIndexFuncEXT(func : UInt32, ref : Float32) : Void
+fun glIndexFuncEXT(func : UInt32, ref : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1249, "glIndexFuncEXT"), Pointer(Void).null).call(func, ref)
 end
-fun glIndexMaterialEXT(face : UInt32, mode : UInt32) : Void
+fun glIndexMaterialEXT(face : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1250, "glIndexMaterialEXT"), Pointer(Void).null).call(face, mode)
 end
-fun glIndexPointerEXT(type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void)) : Void
+fun glIndexPointerEXT(type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1251, "glIndexPointerEXT"), Pointer(Void).null).call(type_, stride, count, pointer)
 end
-fun glIndexPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glIndexPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(1252, "glIndexPointerListIBM"), Pointer(Void).null).call(type_, stride, pointer, ptrstride)
 end
-fun glIndexxOES(component : Int32) : Void
+fun glIndexxOES(component : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1253, "glIndexxOES"), Pointer(Void).null).call(component)
 end
-fun glIndexxvOES(component : Pointer(Int32)) : Void
+fun glIndexxvOES(component : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1254, "glIndexxvOES"), Pointer(Void).null).call(component)
 end
-fun glInsertComponentEXT(res : UInt32, src : UInt32, num : UInt32) : Void
+fun glInsertComponentEXT(res : UInt32, src : UInt32, num : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1255, "glInsertComponentEXT"), Pointer(Void).null).call(res, src, num)
 end
-fun glInsertEventMarkerEXT(length : Int32, marker : Pointer(UInt8)) : Void
+fun glInsertEventMarkerEXT(length : Int32, marker : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1256, "glInsertEventMarkerEXT"), Pointer(Void).null).call(length, marker)
 end
-fun glInstrumentsBufferSGIX(size : Int32, buffer : Pointer(Int32)) : Void
+fun glInstrumentsBufferSGIX(size : Int32, buffer : Pointer(Int32))
   Proc(Int32, Pointer(Int32), Nil).new(GL::Loader.command(1257, "glInstrumentsBufferSGIX"), Pointer(Void).null).call(size, buffer)
 end
-fun glInterpolatePathsNV(result_path : UInt32, path_a : UInt32, path_b : UInt32, weight : Float32) : Void
+fun glInterpolatePathsNV(result_path : UInt32, path_a : UInt32, path_b : UInt32, weight : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1258, "glInterpolatePathsNV"), Pointer(Void).null).call(result_path, path_a, path_b, weight)
 end
-fun glInvalidateBufferData(buffer : UInt32) : Void
+fun glInvalidateBufferData(buffer : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1259, "glInvalidateBufferData"), Pointer(Void).null).call(buffer)
 end
-fun glInvalidateBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr) : Void
+fun glInvalidateBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(1260, "glInvalidateBufferSubData"), Pointer(Void).null).call(buffer, offset, length)
 end
-fun glInvalidateFramebuffer(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32)) : Void
+fun glInvalidateFramebuffer(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1261, "glInvalidateFramebuffer"), Pointer(Void).null).call(target, num_attachments, attachments)
 end
-fun glInvalidateNamedFramebufferData(framebuffer : UInt32, num_attachments : Int32, attachments : Pointer(UInt32)) : Void
+fun glInvalidateNamedFramebufferData(framebuffer : UInt32, num_attachments : Int32, attachments : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1262, "glInvalidateNamedFramebufferData"), Pointer(Void).null).call(framebuffer, num_attachments, attachments)
 end
-fun glInvalidateNamedFramebufferSubData(framebuffer : UInt32, num_attachments : Int32, attachments : Pointer(UInt32), x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glInvalidateNamedFramebufferSubData(framebuffer : UInt32, num_attachments : Int32, attachments : Pointer(UInt32), x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Pointer(UInt32), Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1263, "glInvalidateNamedFramebufferSubData"), Pointer(Void).null).call(framebuffer, num_attachments, attachments, x, y, width, height)
 end
-fun glInvalidateSubFramebuffer(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32), x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glInvalidateSubFramebuffer(target : UInt32, num_attachments : Int32, attachments : Pointer(UInt32), x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Pointer(UInt32), Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1264, "glInvalidateSubFramebuffer"), Pointer(Void).null).call(target, num_attachments, attachments, x, y, width, height)
 end
-fun glInvalidateTexImage(texture : UInt32, level : Int32) : Void
+fun glInvalidateTexImage(texture : UInt32, level : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1265, "glInvalidateTexImage"), Pointer(Void).null).call(texture, level)
 end
-fun glInvalidateTexSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32) : Void
+fun glInvalidateTexSubImage(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1266, "glInvalidateTexSubImage"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth)
 end
 fun glIsAsyncMarkerSGIX(marker : UInt32) : UInt8
@@ -3963,145 +3963,145 @@ end
 fun glIsVertexAttribEnabledAPPLE(index : UInt32, pname : UInt32) : UInt8
   Proc(UInt32, UInt32, UInt8).new(GL::Loader.command(1319, "glIsVertexAttribEnabledAPPLE"), Pointer(Void).null).call(index, pname)
 end
-fun glLGPUCopyImageSubDataNVX(source_gpu : UInt32, destination_gpu_mask : UInt32, src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, srx_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, width : Int32, height : Int32, depth : Int32) : Void
+fun glLGPUCopyImageSubDataNVX(source_gpu : UInt32, destination_gpu_mask : UInt32, src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, srx_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1320, "glLGPUCopyImageSubDataNVX"), Pointer(Void).null).call(source_gpu, destination_gpu_mask, src_name, src_target, src_level, src_x, srx_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, width, height, depth)
 end
-fun glLGPUInterlockNVX : Void
+fun glLGPUInterlockNVX
   Proc(Nil).new(GL::Loader.command(1321, "glLGPUInterlockNVX"), Pointer(Void).null).call
 end
-fun glLGPUNamedBufferSubDataNVX(gpu_mask : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glLGPUNamedBufferSubDataNVX(gpu_mask : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(1322, "glLGPUNamedBufferSubDataNVX"), Pointer(Void).null).call(gpu_mask, buffer, offset, size, data)
 end
-fun glLabelObjectEXT(type_ : UInt32, object : UInt32, length : Int32, label : Pointer(UInt8)) : Void
+fun glLabelObjectEXT(type_ : UInt32, object : UInt32, length : Int32, label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1323, "glLabelObjectEXT"), Pointer(Void).null).call(type_, object, length, label)
 end
-fun glLightEnviSGIX(pname : UInt32, param : Int32) : Void
+fun glLightEnviSGIX(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1324, "glLightEnviSGIX"), Pointer(Void).null).call(pname, param)
 end
-fun glLightModelx(pname : UInt32, param : Int32) : Void
+fun glLightModelx(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1325, "glLightModelx"), Pointer(Void).null).call(pname, param)
 end
-fun glLightModelxOES(pname : UInt32, param : Int32) : Void
+fun glLightModelxOES(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1326, "glLightModelxOES"), Pointer(Void).null).call(pname, param)
 end
-fun glLightModelxv(pname : UInt32, param : Pointer(Int32)) : Void
+fun glLightModelxv(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1327, "glLightModelxv"), Pointer(Void).null).call(pname, param)
 end
-fun glLightModelxvOES(pname : UInt32, param : Pointer(Int32)) : Void
+fun glLightModelxvOES(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1328, "glLightModelxvOES"), Pointer(Void).null).call(pname, param)
 end
-fun glLightx(light : UInt32, pname : UInt32, param : Int32) : Void
+fun glLightx(light : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1329, "glLightx"), Pointer(Void).null).call(light, pname, param)
 end
-fun glLightxOES(light : UInt32, pname : UInt32, param : Int32) : Void
+fun glLightxOES(light : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1330, "glLightxOES"), Pointer(Void).null).call(light, pname, param)
 end
-fun glLightxv(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glLightxv(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1331, "glLightxv"), Pointer(Void).null).call(light, pname, params)
 end
-fun glLightxvOES(light : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glLightxvOES(light : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1332, "glLightxvOES"), Pointer(Void).null).call(light, pname, params)
 end
-fun glLineWidthx(width : Int32) : Void
+fun glLineWidthx(width : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1333, "glLineWidthx"), Pointer(Void).null).call(width)
 end
-fun glLineWidthxOES(width : Int32) : Void
+fun glLineWidthxOES(width : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1334, "glLineWidthxOES"), Pointer(Void).null).call(width)
 end
-fun glLinkProgram(program : UInt32) : Void
+fun glLinkProgram(program : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1335, "glLinkProgram"), Pointer(Void).null).call(program)
 end
-fun glLinkProgramARB(program_obj : LibGL::HandleARB) : Void
+fun glLinkProgramARB(program_obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, Nil).new(GL::Loader.command(1336, "glLinkProgramARB"), Pointer(Void).null).call(program_obj)
 end
-fun glListDrawCommandsStatesClientNV(list : UInt32, segment : UInt32, indirects : Pointer(Pointer(Void)), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32) : Void
+fun glListDrawCommandsStatesClientNV(list : UInt32, segment : UInt32, indirects : Pointer(Pointer(Void)), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32)
   Proc(UInt32, UInt32, Pointer(Pointer(Void)), Pointer(Int32), Pointer(UInt32), Pointer(UInt32), UInt32, Nil).new(GL::Loader.command(1337, "glListDrawCommandsStatesClientNV"), Pointer(Void).null).call(list, segment, indirects, sizes, states, fbos, count)
 end
-fun glListParameterfSGIX(list : UInt32, pname : UInt32, param : Float32) : Void
+fun glListParameterfSGIX(list : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1338, "glListParameterfSGIX"), Pointer(Void).null).call(list, pname, param)
 end
-fun glListParameterfvSGIX(list : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glListParameterfvSGIX(list : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1339, "glListParameterfvSGIX"), Pointer(Void).null).call(list, pname, params)
 end
-fun glListParameteriSGIX(list : UInt32, pname : UInt32, param : Int32) : Void
+fun glListParameteriSGIX(list : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1340, "glListParameteriSGIX"), Pointer(Void).null).call(list, pname, param)
 end
-fun glListParameterivSGIX(list : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glListParameterivSGIX(list : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1341, "glListParameterivSGIX"), Pointer(Void).null).call(list, pname, params)
 end
-fun glLoadIdentityDeformationMapSGIX(mask : UInt32) : Void
+fun glLoadIdentityDeformationMapSGIX(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1342, "glLoadIdentityDeformationMapSGIX"), Pointer(Void).null).call(mask)
 end
-fun glLoadMatrixx(m : Pointer(Int32)) : Void
+fun glLoadMatrixx(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1343, "glLoadMatrixx"), Pointer(Void).null).call(m)
 end
-fun glLoadMatrixxOES(m : Pointer(Int32)) : Void
+fun glLoadMatrixxOES(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1344, "glLoadMatrixxOES"), Pointer(Void).null).call(m)
 end
-fun glLoadPaletteFromModelViewMatrixOES : Void
+fun glLoadPaletteFromModelViewMatrixOES
   Proc(Nil).new(GL::Loader.command(1345, "glLoadPaletteFromModelViewMatrixOES"), Pointer(Void).null).call
 end
-fun glLoadProgramNV(target : UInt32, id : UInt32, len : Int32, program : Pointer(UInt8)) : Void
+fun glLoadProgramNV(target : UInt32, id : UInt32, len : Int32, program : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1346, "glLoadProgramNV"), Pointer(Void).null).call(target, id, len, program)
 end
-fun glLoadTransposeMatrixd(m : Pointer(Float64)) : Void
+fun glLoadTransposeMatrixd(m : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(1347, "glLoadTransposeMatrixd"), Pointer(Void).null).call(m)
 end
-fun glLoadTransposeMatrixdARB(m : Pointer(Float64)) : Void
+fun glLoadTransposeMatrixdARB(m : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(1348, "glLoadTransposeMatrixdARB"), Pointer(Void).null).call(m)
 end
-fun glLoadTransposeMatrixf(m : Pointer(Float32)) : Void
+fun glLoadTransposeMatrixf(m : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(1349, "glLoadTransposeMatrixf"), Pointer(Void).null).call(m)
 end
-fun glLoadTransposeMatrixfARB(m : Pointer(Float32)) : Void
+fun glLoadTransposeMatrixfARB(m : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(1350, "glLoadTransposeMatrixfARB"), Pointer(Void).null).call(m)
 end
-fun glLoadTransposeMatrixxOES(m : Pointer(Int32)) : Void
+fun glLoadTransposeMatrixxOES(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1351, "glLoadTransposeMatrixxOES"), Pointer(Void).null).call(m)
 end
-fun glLockArraysEXT(first : Int32, count : Int32) : Void
+fun glLockArraysEXT(first : Int32, count : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(1352, "glLockArraysEXT"), Pointer(Void).null).call(first, count)
 end
-fun glMakeBufferNonResidentNV(target : UInt32) : Void
+fun glMakeBufferNonResidentNV(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1353, "glMakeBufferNonResidentNV"), Pointer(Void).null).call(target)
 end
-fun glMakeBufferResidentNV(target : UInt32, access : UInt32) : Void
+fun glMakeBufferResidentNV(target : UInt32, access : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1354, "glMakeBufferResidentNV"), Pointer(Void).null).call(target, access)
 end
-fun glMakeImageHandleNonResidentARB(handle : UInt64) : Void
+fun glMakeImageHandleNonResidentARB(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1355, "glMakeImageHandleNonResidentARB"), Pointer(Void).null).call(handle)
 end
-fun glMakeImageHandleNonResidentNV(handle : UInt64) : Void
+fun glMakeImageHandleNonResidentNV(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1356, "glMakeImageHandleNonResidentNV"), Pointer(Void).null).call(handle)
 end
-fun glMakeImageHandleResidentARB(handle : UInt64, access : UInt32) : Void
+fun glMakeImageHandleResidentARB(handle : UInt64, access : UInt32)
   Proc(UInt64, UInt32, Nil).new(GL::Loader.command(1357, "glMakeImageHandleResidentARB"), Pointer(Void).null).call(handle, access)
 end
-fun glMakeImageHandleResidentNV(handle : UInt64, access : UInt32) : Void
+fun glMakeImageHandleResidentNV(handle : UInt64, access : UInt32)
   Proc(UInt64, UInt32, Nil).new(GL::Loader.command(1358, "glMakeImageHandleResidentNV"), Pointer(Void).null).call(handle, access)
 end
-fun glMakeNamedBufferNonResidentNV(buffer : UInt32) : Void
+fun glMakeNamedBufferNonResidentNV(buffer : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1359, "glMakeNamedBufferNonResidentNV"), Pointer(Void).null).call(buffer)
 end
-fun glMakeNamedBufferResidentNV(buffer : UInt32, access : UInt32) : Void
+fun glMakeNamedBufferResidentNV(buffer : UInt32, access : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1360, "glMakeNamedBufferResidentNV"), Pointer(Void).null).call(buffer, access)
 end
-fun glMakeTextureHandleNonResidentARB(handle : UInt64) : Void
+fun glMakeTextureHandleNonResidentARB(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1361, "glMakeTextureHandleNonResidentARB"), Pointer(Void).null).call(handle)
 end
-fun glMakeTextureHandleNonResidentNV(handle : UInt64) : Void
+fun glMakeTextureHandleNonResidentNV(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1362, "glMakeTextureHandleNonResidentNV"), Pointer(Void).null).call(handle)
 end
-fun glMakeTextureHandleResidentARB(handle : UInt64) : Void
+fun glMakeTextureHandleResidentARB(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1363, "glMakeTextureHandleResidentARB"), Pointer(Void).null).call(handle)
 end
-fun glMakeTextureHandleResidentNV(handle : UInt64) : Void
+fun glMakeTextureHandleResidentNV(handle : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(1364, "glMakeTextureHandleResidentNV"), Pointer(Void).null).call(handle)
 end
-fun glMap1xOES(target : UInt32, u1 : Int32, u2 : Int32, stride : Int32, order : Int32, points : Int32) : Void
+fun glMap1xOES(target : UInt32, u1 : Int32, u2 : Int32, stride : Int32, order : Int32, points : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1365, "glMap1xOES"), Pointer(Void).null).call(target, u1, u2, stride, order, points)
 end
-fun glMap2xOES(target : UInt32, u1 : Int32, u2 : Int32, ustride : Int32, uorder : Int32, v1 : Int32, v2 : Int32, vstride : Int32, vorder : Int32, points : Int32) : Void
+fun glMap2xOES(target : UInt32, u1 : Int32, u2 : Int32, ustride : Int32, uorder : Int32, v1 : Int32, v2 : Int32, vstride : Int32, vorder : Int32, points : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1366, "glMap2xOES"), Pointer(Void).null).call(target, u1, u2, ustride, uorder, v1, v2, vstride, vorder, points)
 end
 fun glMapBuffer(target : UInt32, access : UInt32) : Pointer(Void)
@@ -4119,13 +4119,13 @@ end
 fun glMapBufferRangeEXT(target : UInt32, offset : LibGL::IntPtr, length : LibGL::IntPtr, access : UInt32) : Pointer(Void)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, Pointer(Void)).new(GL::Loader.command(1371, "glMapBufferRangeEXT"), Pointer(Void).null).call(target, offset, length, access)
 end
-fun glMapControlPointsNV(target : UInt32, index : UInt32, type_ : UInt32, ustride : Int32, vstride : Int32, uorder : Int32, vorder : Int32, packed : UInt8, points : Pointer(Void)) : Void
+fun glMapControlPointsNV(target : UInt32, index : UInt32, type_ : UInt32, ustride : Int32, vstride : Int32, uorder : Int32, vorder : Int32, packed : UInt8, points : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, UInt8, Pointer(Void), Nil).new(GL::Loader.command(1372, "glMapControlPointsNV"), Pointer(Void).null).call(target, index, type_, ustride, vstride, uorder, vorder, packed, points)
 end
-fun glMapGrid1xOES(n : Int32, u1 : Int32, u2 : Int32) : Void
+fun glMapGrid1xOES(n : Int32, u1 : Int32, u2 : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(1373, "glMapGrid1xOES"), Pointer(Void).null).call(n, u1, u2)
 end
-fun glMapGrid2xOES(n : Int32, u1 : Int32, u2 : Int32, v1 : Int32, v2 : Int32) : Void
+fun glMapGrid2xOES(n : Int32, u1 : Int32, u2 : Int32, v1 : Int32, v2 : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1374, "glMapGrid2xOES"), Pointer(Void).null).call(n, u1, u2, v1, v2)
 end
 fun glMapNamedBuffer(buffer : UInt32, access : UInt32) : Pointer(Void)
@@ -4143,913 +4143,913 @@ end
 fun glMapObjectBufferATI(buffer : UInt32) : Pointer(Void)
   Proc(UInt32, Pointer(Void)).new(GL::Loader.command(1379, "glMapObjectBufferATI"), Pointer(Void).null).call(buffer)
 end
-fun glMapParameterfvNV(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glMapParameterfvNV(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1380, "glMapParameterfvNV"), Pointer(Void).null).call(target, pname, params)
 end
-fun glMapParameterivNV(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMapParameterivNV(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1381, "glMapParameterivNV"), Pointer(Void).null).call(target, pname, params)
 end
 fun glMapTexture2DINTEL(texture : UInt32, level : Int32, access : UInt32, stride : Pointer(Int32), layout : Pointer(UInt32)) : Pointer(Void)
   Proc(UInt32, Int32, UInt32, Pointer(Int32), Pointer(UInt32), Pointer(Void)).new(GL::Loader.command(1382, "glMapTexture2DINTEL"), Pointer(Void).null).call(texture, level, access, stride, layout)
 end
-fun glMapVertexAttrib1dAPPLE(index : UInt32, size : UInt32, u1 : Float64, u2 : Float64, stride : Int32, order : Int32, points : Pointer(Float64)) : Void
+fun glMapVertexAttrib1dAPPLE(index : UInt32, size : UInt32, u1 : Float64, u2 : Float64, stride : Int32, order : Int32, points : Pointer(Float64))
   Proc(UInt32, UInt32, Float64, Float64, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1383, "glMapVertexAttrib1dAPPLE"), Pointer(Void).null).call(index, size, u1, u2, stride, order, points)
 end
-fun glMapVertexAttrib1fAPPLE(index : UInt32, size : UInt32, u1 : Float32, u2 : Float32, stride : Int32, order : Int32, points : Pointer(Float32)) : Void
+fun glMapVertexAttrib1fAPPLE(index : UInt32, size : UInt32, u1 : Float32, u2 : Float32, stride : Int32, order : Int32, points : Pointer(Float32))
   Proc(UInt32, UInt32, Float32, Float32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1384, "glMapVertexAttrib1fAPPLE"), Pointer(Void).null).call(index, size, u1, u2, stride, order, points)
 end
-fun glMapVertexAttrib2dAPPLE(index : UInt32, size : UInt32, u1 : Float64, u2 : Float64, ustride : Int32, uorder : Int32, v1 : Float64, v2 : Float64, vstride : Int32, vorder : Int32, points : Pointer(Float64)) : Void
+fun glMapVertexAttrib2dAPPLE(index : UInt32, size : UInt32, u1 : Float64, u2 : Float64, ustride : Int32, uorder : Int32, v1 : Float64, v2 : Float64, vstride : Int32, vorder : Int32, points : Pointer(Float64))
   Proc(UInt32, UInt32, Float64, Float64, Int32, Int32, Float64, Float64, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1385, "glMapVertexAttrib2dAPPLE"), Pointer(Void).null).call(index, size, u1, u2, ustride, uorder, v1, v2, vstride, vorder, points)
 end
-fun glMapVertexAttrib2fAPPLE(index : UInt32, size : UInt32, u1 : Float32, u2 : Float32, ustride : Int32, uorder : Int32, v1 : Float32, v2 : Float32, vstride : Int32, vorder : Int32, points : Pointer(Float32)) : Void
+fun glMapVertexAttrib2fAPPLE(index : UInt32, size : UInt32, u1 : Float32, u2 : Float32, ustride : Int32, uorder : Int32, v1 : Float32, v2 : Float32, vstride : Int32, vorder : Int32, points : Pointer(Float32))
   Proc(UInt32, UInt32, Float32, Float32, Int32, Int32, Float32, Float32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1386, "glMapVertexAttrib2fAPPLE"), Pointer(Void).null).call(index, size, u1, u2, ustride, uorder, v1, v2, vstride, vorder, points)
 end
-fun glMaterialx(face : UInt32, pname : UInt32, param : Int32) : Void
+fun glMaterialx(face : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1387, "glMaterialx"), Pointer(Void).null).call(face, pname, param)
 end
-fun glMaterialxOES(face : UInt32, pname : UInt32, param : Int32) : Void
+fun glMaterialxOES(face : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1388, "glMaterialxOES"), Pointer(Void).null).call(face, pname, param)
 end
-fun glMaterialxv(face : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glMaterialxv(face : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1389, "glMaterialxv"), Pointer(Void).null).call(face, pname, param)
 end
-fun glMaterialxvOES(face : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glMaterialxvOES(face : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1390, "glMaterialxvOES"), Pointer(Void).null).call(face, pname, param)
 end
-fun glMatrixFrustumEXT(mode : UInt32, left : Float64, right : Float64, bottom : Float64, top : Float64, z_near : Float64, z_far : Float64) : Void
+fun glMatrixFrustumEXT(mode : UInt32, left : Float64, right : Float64, bottom : Float64, top : Float64, z_near : Float64, z_far : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1391, "glMatrixFrustumEXT"), Pointer(Void).null).call(mode, left, right, bottom, top, z_near, z_far)
 end
-fun glMatrixIndexPointerARB(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glMatrixIndexPointerARB(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1392, "glMatrixIndexPointerARB"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glMatrixIndexPointerOES(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glMatrixIndexPointerOES(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1393, "glMatrixIndexPointerOES"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glMatrixIndexubvARB(size : Int32, indices : Pointer(UInt8)) : Void
+fun glMatrixIndexubvARB(size : Int32, indices : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1394, "glMatrixIndexubvARB"), Pointer(Void).null).call(size, indices)
 end
-fun glMatrixIndexuivARB(size : Int32, indices : Pointer(UInt32)) : Void
+fun glMatrixIndexuivARB(size : Int32, indices : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1395, "glMatrixIndexuivARB"), Pointer(Void).null).call(size, indices)
 end
-fun glMatrixIndexusvARB(size : Int32, indices : Pointer(UInt16)) : Void
+fun glMatrixIndexusvARB(size : Int32, indices : Pointer(UInt16))
   Proc(Int32, Pointer(UInt16), Nil).new(GL::Loader.command(1396, "glMatrixIndexusvARB"), Pointer(Void).null).call(size, indices)
 end
-fun glMatrixLoad3x2fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixLoad3x2fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1397, "glMatrixLoad3x2fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixLoad3x3fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixLoad3x3fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1398, "glMatrixLoad3x3fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixLoadIdentityEXT(mode : UInt32) : Void
+fun glMatrixLoadIdentityEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1399, "glMatrixLoadIdentityEXT"), Pointer(Void).null).call(mode)
 end
-fun glMatrixLoadTranspose3x3fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixLoadTranspose3x3fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1400, "glMatrixLoadTranspose3x3fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixLoadTransposedEXT(mode : UInt32, m : Pointer(Float64)) : Void
+fun glMatrixLoadTransposedEXT(mode : UInt32, m : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1401, "glMatrixLoadTransposedEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixLoadTransposefEXT(mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixLoadTransposefEXT(mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1402, "glMatrixLoadTransposefEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixLoaddEXT(mode : UInt32, m : Pointer(Float64)) : Void
+fun glMatrixLoaddEXT(mode : UInt32, m : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1403, "glMatrixLoaddEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixLoadfEXT(mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixLoadfEXT(mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1404, "glMatrixLoadfEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixMult3x2fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixMult3x2fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1405, "glMatrixMult3x2fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixMult3x3fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixMult3x3fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1406, "glMatrixMult3x3fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixMultTranspose3x3fNV(matrix_mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixMultTranspose3x3fNV(matrix_mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1407, "glMatrixMultTranspose3x3fNV"), Pointer(Void).null).call(matrix_mode, m)
 end
-fun glMatrixMultTransposedEXT(mode : UInt32, m : Pointer(Float64)) : Void
+fun glMatrixMultTransposedEXT(mode : UInt32, m : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1408, "glMatrixMultTransposedEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixMultTransposefEXT(mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixMultTransposefEXT(mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1409, "glMatrixMultTransposefEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixMultdEXT(mode : UInt32, m : Pointer(Float64)) : Void
+fun glMatrixMultdEXT(mode : UInt32, m : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1410, "glMatrixMultdEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixMultfEXT(mode : UInt32, m : Pointer(Float32)) : Void
+fun glMatrixMultfEXT(mode : UInt32, m : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1411, "glMatrixMultfEXT"), Pointer(Void).null).call(mode, m)
 end
-fun glMatrixOrthoEXT(mode : UInt32, left : Float64, right : Float64, bottom : Float64, top : Float64, z_near : Float64, z_far : Float64) : Void
+fun glMatrixOrthoEXT(mode : UInt32, left : Float64, right : Float64, bottom : Float64, top : Float64, z_near : Float64, z_far : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1412, "glMatrixOrthoEXT"), Pointer(Void).null).call(mode, left, right, bottom, top, z_near, z_far)
 end
-fun glMatrixPopEXT(mode : UInt32) : Void
+fun glMatrixPopEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1413, "glMatrixPopEXT"), Pointer(Void).null).call(mode)
 end
-fun glMatrixPushEXT(mode : UInt32) : Void
+fun glMatrixPushEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1414, "glMatrixPushEXT"), Pointer(Void).null).call(mode)
 end
-fun glMatrixRotatedEXT(mode : UInt32, angle : Float64, x : Float64, y : Float64, z : Float64) : Void
+fun glMatrixRotatedEXT(mode : UInt32, angle : Float64, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1415, "glMatrixRotatedEXT"), Pointer(Void).null).call(mode, angle, x, y, z)
 end
-fun glMatrixRotatefEXT(mode : UInt32, angle : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glMatrixRotatefEXT(mode : UInt32, angle : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1416, "glMatrixRotatefEXT"), Pointer(Void).null).call(mode, angle, x, y, z)
 end
-fun glMatrixScaledEXT(mode : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glMatrixScaledEXT(mode : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1417, "glMatrixScaledEXT"), Pointer(Void).null).call(mode, x, y, z)
 end
-fun glMatrixScalefEXT(mode : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glMatrixScalefEXT(mode : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1418, "glMatrixScalefEXT"), Pointer(Void).null).call(mode, x, y, z)
 end
-fun glMatrixTranslatedEXT(mode : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glMatrixTranslatedEXT(mode : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1419, "glMatrixTranslatedEXT"), Pointer(Void).null).call(mode, x, y, z)
 end
-fun glMatrixTranslatefEXT(mode : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glMatrixTranslatefEXT(mode : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1420, "glMatrixTranslatefEXT"), Pointer(Void).null).call(mode, x, y, z)
 end
-fun glMaxActiveShaderCoresARM(count : UInt32) : Void
+fun glMaxActiveShaderCoresARM(count : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1421, "glMaxActiveShaderCoresARM"), Pointer(Void).null).call(count)
 end
-fun glMaxShaderCompilerThreadsKHR(count : UInt32) : Void
+fun glMaxShaderCompilerThreadsKHR(count : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1422, "glMaxShaderCompilerThreadsKHR"), Pointer(Void).null).call(count)
 end
-fun glMaxShaderCompilerThreadsARB(count : UInt32) : Void
+fun glMaxShaderCompilerThreadsARB(count : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1423, "glMaxShaderCompilerThreadsARB"), Pointer(Void).null).call(count)
 end
-fun glMemoryBarrier(barriers : UInt32) : Void
+fun glMemoryBarrier(barriers : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1424, "glMemoryBarrier"), Pointer(Void).null).call(barriers)
 end
-fun glMemoryBarrierByRegion(barriers : UInt32) : Void
+fun glMemoryBarrierByRegion(barriers : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1425, "glMemoryBarrierByRegion"), Pointer(Void).null).call(barriers)
 end
-fun glMemoryBarrierEXT(barriers : UInt32) : Void
+fun glMemoryBarrierEXT(barriers : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1426, "glMemoryBarrierEXT"), Pointer(Void).null).call(barriers)
 end
-fun glMemoryObjectParameterivEXT(memory_object : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMemoryObjectParameterivEXT(memory_object : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1427, "glMemoryObjectParameterivEXT"), Pointer(Void).null).call(memory_object, pname, params)
 end
-fun glMinSampleShading(value : Float32) : Void
+fun glMinSampleShading(value : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(1428, "glMinSampleShading"), Pointer(Void).null).call(value)
 end
-fun glMinSampleShadingARB(value : Float32) : Void
+fun glMinSampleShadingARB(value : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(1429, "glMinSampleShadingARB"), Pointer(Void).null).call(value)
 end
-fun glMinSampleShadingOES(value : Float32) : Void
+fun glMinSampleShadingOES(value : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(1430, "glMinSampleShadingOES"), Pointer(Void).null).call(value)
 end
-fun glMinmax(target : UInt32, internalformat : UInt32, sink : UInt8) : Void
+fun glMinmax(target : UInt32, internalformat : UInt32, sink : UInt8)
   Proc(UInt32, UInt32, UInt8, Nil).new(GL::Loader.command(1431, "glMinmax"), Pointer(Void).null).call(target, internalformat, sink)
 end
-fun glMinmaxEXT(target : UInt32, internalformat : UInt32, sink : UInt8) : Void
+fun glMinmaxEXT(target : UInt32, internalformat : UInt32, sink : UInt8)
   Proc(UInt32, UInt32, UInt8, Nil).new(GL::Loader.command(1432, "glMinmaxEXT"), Pointer(Void).null).call(target, internalformat, sink)
 end
-fun glMultMatrixx(m : Pointer(Int32)) : Void
+fun glMultMatrixx(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1433, "glMultMatrixx"), Pointer(Void).null).call(m)
 end
-fun glMultMatrixxOES(m : Pointer(Int32)) : Void
+fun glMultMatrixxOES(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1434, "glMultMatrixxOES"), Pointer(Void).null).call(m)
 end
-fun glMultTransposeMatrixd(m : Pointer(Float64)) : Void
+fun glMultTransposeMatrixd(m : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(1435, "glMultTransposeMatrixd"), Pointer(Void).null).call(m)
 end
-fun glMultTransposeMatrixdARB(m : Pointer(Float64)) : Void
+fun glMultTransposeMatrixdARB(m : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(1436, "glMultTransposeMatrixdARB"), Pointer(Void).null).call(m)
 end
-fun glMultTransposeMatrixf(m : Pointer(Float32)) : Void
+fun glMultTransposeMatrixf(m : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(1437, "glMultTransposeMatrixf"), Pointer(Void).null).call(m)
 end
-fun glMultTransposeMatrixfARB(m : Pointer(Float32)) : Void
+fun glMultTransposeMatrixfARB(m : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(1438, "glMultTransposeMatrixfARB"), Pointer(Void).null).call(m)
 end
-fun glMultTransposeMatrixxOES(m : Pointer(Int32)) : Void
+fun glMultTransposeMatrixxOES(m : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1439, "glMultTransposeMatrixxOES"), Pointer(Void).null).call(m)
 end
-fun glMultiDrawArrays(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), drawcount : Int32) : Void
+fun glMultiDrawArrays(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), drawcount : Int32)
   Proc(UInt32, Pointer(Int32), Pointer(Int32), Int32, Nil).new(GL::Loader.command(1440, "glMultiDrawArrays"), Pointer(Void).null).call(mode, first, count, drawcount)
 end
-fun glMultiDrawArraysEXT(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32) : Void
+fun glMultiDrawArraysEXT(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32)
   Proc(UInt32, Pointer(Int32), Pointer(Int32), Int32, Nil).new(GL::Loader.command(1441, "glMultiDrawArraysEXT"), Pointer(Void).null).call(mode, first, count, primcount)
 end
-fun glMultiDrawArraysIndirect(mode : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawArraysIndirect(mode : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32)
   Proc(UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1442, "glMultiDrawArraysIndirect"), Pointer(Void).null).call(mode, indirect, drawcount, stride)
 end
-fun glMultiDrawArraysIndirectAMD(mode : UInt32, indirect : Pointer(Void), primcount : Int32, stride : Int32) : Void
+fun glMultiDrawArraysIndirectAMD(mode : UInt32, indirect : Pointer(Void), primcount : Int32, stride : Int32)
   Proc(UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1443, "glMultiDrawArraysIndirectAMD"), Pointer(Void).null).call(mode, indirect, primcount, stride)
 end
-fun glMultiDrawArraysIndirectBindlessCountNV(mode : UInt32, indirect : Pointer(Void), draw_count : Int32, max_draw_count : Int32, stride : Int32, vertex_buffer_count : Int32) : Void
+fun glMultiDrawArraysIndirectBindlessCountNV(mode : UInt32, indirect : Pointer(Void), draw_count : Int32, max_draw_count : Int32, stride : Int32, vertex_buffer_count : Int32)
   Proc(UInt32, Pointer(Void), Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1444, "glMultiDrawArraysIndirectBindlessCountNV"), Pointer(Void).null).call(mode, indirect, draw_count, max_draw_count, stride, vertex_buffer_count)
 end
-fun glMultiDrawArraysIndirectBindlessNV(mode : UInt32, indirect : Pointer(Void), draw_count : Int32, stride : Int32, vertex_buffer_count : Int32) : Void
+fun glMultiDrawArraysIndirectBindlessNV(mode : UInt32, indirect : Pointer(Void), draw_count : Int32, stride : Int32, vertex_buffer_count : Int32)
   Proc(UInt32, Pointer(Void), Int32, Int32, Int32, Nil).new(GL::Loader.command(1445, "glMultiDrawArraysIndirectBindlessNV"), Pointer(Void).null).call(mode, indirect, draw_count, stride, vertex_buffer_count)
 end
-fun glMultiDrawArraysIndirectCount(mode : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawArraysIndirectCount(mode : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1446, "glMultiDrawArraysIndirectCount"), Pointer(Void).null).call(mode, indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawArraysIndirectCountARB(mode : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawArraysIndirectCountARB(mode : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1447, "glMultiDrawArraysIndirectCountARB"), Pointer(Void).null).call(mode, indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawArraysIndirectEXT(mode : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawArraysIndirectEXT(mode : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32)
   Proc(UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1448, "glMultiDrawArraysIndirectEXT"), Pointer(Void).null).call(mode, indirect, drawcount, stride)
 end
-fun glMultiDrawElementArrayAPPLE(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32) : Void
+fun glMultiDrawElementArrayAPPLE(mode : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32)
   Proc(UInt32, Pointer(Int32), Pointer(Int32), Int32, Nil).new(GL::Loader.command(1449, "glMultiDrawElementArrayAPPLE"), Pointer(Void).null).call(mode, first, count, primcount)
 end
-fun glMultiDrawElements(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32) : Void
+fun glMultiDrawElements(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32)
   Proc(UInt32, Pointer(Int32), UInt32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(1450, "glMultiDrawElements"), Pointer(Void).null).call(mode, count, type_, indices, drawcount)
 end
-fun glMultiDrawElementsBaseVertex(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32, basevertex : Pointer(Int32)) : Void
+fun glMultiDrawElementsBaseVertex(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32, basevertex : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), UInt32, Pointer(Pointer(Void)), Int32, Pointer(Int32), Nil).new(GL::Loader.command(1451, "glMultiDrawElementsBaseVertex"), Pointer(Void).null).call(mode, count, type_, indices, drawcount, basevertex)
 end
-fun glMultiDrawElementsBaseVertexEXT(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32, basevertex : Pointer(Int32)) : Void
+fun glMultiDrawElementsBaseVertexEXT(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), drawcount : Int32, basevertex : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), UInt32, Pointer(Pointer(Void)), Int32, Pointer(Int32), Nil).new(GL::Loader.command(1452, "glMultiDrawElementsBaseVertexEXT"), Pointer(Void).null).call(mode, count, type_, indices, drawcount, basevertex)
 end
-fun glMultiDrawElementsEXT(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), primcount : Int32) : Void
+fun glMultiDrawElementsEXT(mode : UInt32, count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), primcount : Int32)
   Proc(UInt32, Pointer(Int32), UInt32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(1453, "glMultiDrawElementsEXT"), Pointer(Void).null).call(mode, count, type_, indices, primcount)
 end
-fun glMultiDrawElementsIndirect(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawElementsIndirect(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1454, "glMultiDrawElementsIndirect"), Pointer(Void).null).call(mode, type_, indirect, drawcount, stride)
 end
-fun glMultiDrawElementsIndirectAMD(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), primcount : Int32, stride : Int32) : Void
+fun glMultiDrawElementsIndirectAMD(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), primcount : Int32, stride : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1455, "glMultiDrawElementsIndirectAMD"), Pointer(Void).null).call(mode, type_, indirect, primcount, stride)
 end
-fun glMultiDrawElementsIndirectBindlessCountNV(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), draw_count : Int32, max_draw_count : Int32, stride : Int32, vertex_buffer_count : Int32) : Void
+fun glMultiDrawElementsIndirectBindlessCountNV(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), draw_count : Int32, max_draw_count : Int32, stride : Int32, vertex_buffer_count : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1456, "glMultiDrawElementsIndirectBindlessCountNV"), Pointer(Void).null).call(mode, type_, indirect, draw_count, max_draw_count, stride, vertex_buffer_count)
 end
-fun glMultiDrawElementsIndirectBindlessNV(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), draw_count : Int32, stride : Int32, vertex_buffer_count : Int32) : Void
+fun glMultiDrawElementsIndirectBindlessNV(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), draw_count : Int32, stride : Int32, vertex_buffer_count : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Int32, Int32, Nil).new(GL::Loader.command(1457, "glMultiDrawElementsIndirectBindlessNV"), Pointer(Void).null).call(mode, type_, indirect, draw_count, stride, vertex_buffer_count)
 end
-fun glMultiDrawElementsIndirectCount(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawElementsIndirectCount(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(UInt32, UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1458, "glMultiDrawElementsIndirectCount"), Pointer(Void).null).call(mode, type_, indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawElementsIndirectCountARB(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawElementsIndirectCountARB(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(UInt32, UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1459, "glMultiDrawElementsIndirectCountARB"), Pointer(Void).null).call(mode, type_, indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawElementsIndirectEXT(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawElementsIndirectEXT(mode : UInt32, type_ : UInt32, indirect : Pointer(Void), drawcount : Int32, stride : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Int32, Nil).new(GL::Loader.command(1460, "glMultiDrawElementsIndirectEXT"), Pointer(Void).null).call(mode, type_, indirect, drawcount, stride)
 end
-fun glMultiDrawMeshTasksIndirectEXT(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawMeshTasksIndirectEXT(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32)
   Proc(LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1461, "glMultiDrawMeshTasksIndirectEXT"), Pointer(Void).null).call(indirect, drawcount, stride)
 end
-fun glMultiDrawMeshTasksIndirectNV(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32) : Void
+fun glMultiDrawMeshTasksIndirectNV(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32)
   Proc(LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1462, "glMultiDrawMeshTasksIndirectNV"), Pointer(Void).null).call(indirect, drawcount, stride)
 end
-fun glMultiDrawMeshTasksIndirectCountEXT(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawMeshTasksIndirectCountEXT(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(LibGL::IntPtr, LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1463, "glMultiDrawMeshTasksIndirectCountEXT"), Pointer(Void).null).call(indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawMeshTasksIndirectCountNV(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Void
+fun glMultiDrawMeshTasksIndirectCountNV(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32)
   Proc(LibGL::IntPtr, LibGL::IntPtr, Int32, Int32, Nil).new(GL::Loader.command(1464, "glMultiDrawMeshTasksIndirectCountNV"), Pointer(Void).null).call(indirect, drawcount, maxdrawcount, stride)
 end
-fun glMultiDrawRangeElementArrayAPPLE(mode : UInt32, start : UInt32, end_ : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32) : Void
+fun glMultiDrawRangeElementArrayAPPLE(mode : UInt32, start : UInt32, end_ : UInt32, first : Pointer(Int32), count : Pointer(Int32), primcount : Int32)
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Pointer(Int32), Int32, Nil).new(GL::Loader.command(1465, "glMultiDrawRangeElementArrayAPPLE"), Pointer(Void).null).call(mode, start, end_, first, count, primcount)
 end
-fun glMultiModeDrawArraysIBM(mode : Pointer(UInt32), first : Pointer(Int32), count : Pointer(Int32), primcount : Int32, modestride : Int32) : Void
+fun glMultiModeDrawArraysIBM(mode : Pointer(UInt32), first : Pointer(Int32), count : Pointer(Int32), primcount : Int32, modestride : Int32)
   Proc(Pointer(UInt32), Pointer(Int32), Pointer(Int32), Int32, Int32, Nil).new(GL::Loader.command(1466, "glMultiModeDrawArraysIBM"), Pointer(Void).null).call(mode, first, count, primcount, modestride)
 end
-fun glMultiModeDrawElementsIBM(mode : Pointer(UInt32), count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), primcount : Int32, modestride : Int32) : Void
+fun glMultiModeDrawElementsIBM(mode : Pointer(UInt32), count : Pointer(Int32), type_ : UInt32, indices : Pointer(Pointer(Void)), primcount : Int32, modestride : Int32)
   Proc(Pointer(UInt32), Pointer(Int32), UInt32, Pointer(Pointer(Void)), Int32, Int32, Nil).new(GL::Loader.command(1467, "glMultiModeDrawElementsIBM"), Pointer(Void).null).call(mode, count, type_, indices, primcount, modestride)
 end
-fun glMultiTexBufferEXT(texunit : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glMultiTexBufferEXT(texunit : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1468, "glMultiTexBufferEXT"), Pointer(Void).null).call(texunit, target, internalformat, buffer)
 end
-fun glMultiTexCoord1bOES(texture : UInt32, s : Int8) : Void
+fun glMultiTexCoord1bOES(texture : UInt32, s : Int8)
   Proc(UInt32, Int8, Nil).new(GL::Loader.command(1469, "glMultiTexCoord1bOES"), Pointer(Void).null).call(texture, s)
 end
-fun glMultiTexCoord1bvOES(texture : UInt32, coords : Pointer(Int8)) : Void
+fun glMultiTexCoord1bvOES(texture : UInt32, coords : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(1470, "glMultiTexCoord1bvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord1d(target : UInt32, s : Float64) : Void
+fun glMultiTexCoord1d(target : UInt32, s : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(1471, "glMultiTexCoord1d"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1dARB(target : UInt32, s : Float64) : Void
+fun glMultiTexCoord1dARB(target : UInt32, s : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(1472, "glMultiTexCoord1dARB"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1dv(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord1dv(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1473, "glMultiTexCoord1dv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1dvARB(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord1dvARB(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1474, "glMultiTexCoord1dvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1f(target : UInt32, s : Float32) : Void
+fun glMultiTexCoord1f(target : UInt32, s : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1475, "glMultiTexCoord1f"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1fARB(target : UInt32, s : Float32) : Void
+fun glMultiTexCoord1fARB(target : UInt32, s : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1476, "glMultiTexCoord1fARB"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1fv(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord1fv(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1477, "glMultiTexCoord1fv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1fvARB(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord1fvARB(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1478, "glMultiTexCoord1fvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1hNV(target : UInt32, s : UInt16) : Void
+fun glMultiTexCoord1hNV(target : UInt32, s : UInt16)
   Proc(UInt32, UInt16, Nil).new(GL::Loader.command(1479, "glMultiTexCoord1hNV"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1hvNV(target : UInt32, v : Pointer(UInt16)) : Void
+fun glMultiTexCoord1hvNV(target : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(1480, "glMultiTexCoord1hvNV"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1i(target : UInt32, s : Int32) : Void
+fun glMultiTexCoord1i(target : UInt32, s : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1481, "glMultiTexCoord1i"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1iARB(target : UInt32, s : Int32) : Void
+fun glMultiTexCoord1iARB(target : UInt32, s : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1482, "glMultiTexCoord1iARB"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1iv(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord1iv(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1483, "glMultiTexCoord1iv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1ivARB(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord1ivARB(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1484, "glMultiTexCoord1ivARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1s(target : UInt32, s : Int16) : Void
+fun glMultiTexCoord1s(target : UInt32, s : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(1485, "glMultiTexCoord1s"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1sARB(target : UInt32, s : Int16) : Void
+fun glMultiTexCoord1sARB(target : UInt32, s : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(1486, "glMultiTexCoord1sARB"), Pointer(Void).null).call(target, s)
 end
-fun glMultiTexCoord1sv(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord1sv(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1487, "glMultiTexCoord1sv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1svARB(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord1svARB(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1488, "glMultiTexCoord1svARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord1xOES(texture : UInt32, s : Int32) : Void
+fun glMultiTexCoord1xOES(texture : UInt32, s : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1489, "glMultiTexCoord1xOES"), Pointer(Void).null).call(texture, s)
 end
-fun glMultiTexCoord1xvOES(texture : UInt32, coords : Pointer(Int32)) : Void
+fun glMultiTexCoord1xvOES(texture : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1490, "glMultiTexCoord1xvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord2bOES(texture : UInt32, s : Int8, t : Int8) : Void
+fun glMultiTexCoord2bOES(texture : UInt32, s : Int8, t : Int8)
   Proc(UInt32, Int8, Int8, Nil).new(GL::Loader.command(1491, "glMultiTexCoord2bOES"), Pointer(Void).null).call(texture, s, t)
 end
-fun glMultiTexCoord2bvOES(texture : UInt32, coords : Pointer(Int8)) : Void
+fun glMultiTexCoord2bvOES(texture : UInt32, coords : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(1492, "glMultiTexCoord2bvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord2d(target : UInt32, s : Float64, t : Float64) : Void
+fun glMultiTexCoord2d(target : UInt32, s : Float64, t : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(1493, "glMultiTexCoord2d"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2dARB(target : UInt32, s : Float64, t : Float64) : Void
+fun glMultiTexCoord2dARB(target : UInt32, s : Float64, t : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(1494, "glMultiTexCoord2dARB"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2dv(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord2dv(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1495, "glMultiTexCoord2dv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2dvARB(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord2dvARB(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1496, "glMultiTexCoord2dvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2f(target : UInt32, s : Float32, t : Float32) : Void
+fun glMultiTexCoord2f(target : UInt32, s : Float32, t : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(1497, "glMultiTexCoord2f"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2fARB(target : UInt32, s : Float32, t : Float32) : Void
+fun glMultiTexCoord2fARB(target : UInt32, s : Float32, t : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(1498, "glMultiTexCoord2fARB"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2fv(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord2fv(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1499, "glMultiTexCoord2fv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2fvARB(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord2fvARB(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1500, "glMultiTexCoord2fvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2hNV(target : UInt32, s : UInt16, t : UInt16) : Void
+fun glMultiTexCoord2hNV(target : UInt32, s : UInt16, t : UInt16)
   Proc(UInt32, UInt16, UInt16, Nil).new(GL::Loader.command(1501, "glMultiTexCoord2hNV"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2hvNV(target : UInt32, v : Pointer(UInt16)) : Void
+fun glMultiTexCoord2hvNV(target : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(1502, "glMultiTexCoord2hvNV"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2i(target : UInt32, s : Int32, t : Int32) : Void
+fun glMultiTexCoord2i(target : UInt32, s : Int32, t : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(1503, "glMultiTexCoord2i"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2iARB(target : UInt32, s : Int32, t : Int32) : Void
+fun glMultiTexCoord2iARB(target : UInt32, s : Int32, t : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(1504, "glMultiTexCoord2iARB"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2iv(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord2iv(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1505, "glMultiTexCoord2iv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2ivARB(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord2ivARB(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1506, "glMultiTexCoord2ivARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2s(target : UInt32, s : Int16, t : Int16) : Void
+fun glMultiTexCoord2s(target : UInt32, s : Int16, t : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(1507, "glMultiTexCoord2s"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2sARB(target : UInt32, s : Int16, t : Int16) : Void
+fun glMultiTexCoord2sARB(target : UInt32, s : Int16, t : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(1508, "glMultiTexCoord2sARB"), Pointer(Void).null).call(target, s, t)
 end
-fun glMultiTexCoord2sv(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord2sv(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1509, "glMultiTexCoord2sv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2svARB(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord2svARB(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1510, "glMultiTexCoord2svARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord2xOES(texture : UInt32, s : Int32, t : Int32) : Void
+fun glMultiTexCoord2xOES(texture : UInt32, s : Int32, t : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(1511, "glMultiTexCoord2xOES"), Pointer(Void).null).call(texture, s, t)
 end
-fun glMultiTexCoord2xvOES(texture : UInt32, coords : Pointer(Int32)) : Void
+fun glMultiTexCoord2xvOES(texture : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1512, "glMultiTexCoord2xvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord3bOES(texture : UInt32, s : Int8, t : Int8, r : Int8) : Void
+fun glMultiTexCoord3bOES(texture : UInt32, s : Int8, t : Int8, r : Int8)
   Proc(UInt32, Int8, Int8, Int8, Nil).new(GL::Loader.command(1513, "glMultiTexCoord3bOES"), Pointer(Void).null).call(texture, s, t, r)
 end
-fun glMultiTexCoord3bvOES(texture : UInt32, coords : Pointer(Int8)) : Void
+fun glMultiTexCoord3bvOES(texture : UInt32, coords : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(1514, "glMultiTexCoord3bvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord3d(target : UInt32, s : Float64, t : Float64, r : Float64) : Void
+fun glMultiTexCoord3d(target : UInt32, s : Float64, t : Float64, r : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1515, "glMultiTexCoord3d"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3dARB(target : UInt32, s : Float64, t : Float64, r : Float64) : Void
+fun glMultiTexCoord3dARB(target : UInt32, s : Float64, t : Float64, r : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1516, "glMultiTexCoord3dARB"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3dv(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord3dv(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1517, "glMultiTexCoord3dv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3dvARB(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord3dvARB(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1518, "glMultiTexCoord3dvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3f(target : UInt32, s : Float32, t : Float32, r : Float32) : Void
+fun glMultiTexCoord3f(target : UInt32, s : Float32, t : Float32, r : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1519, "glMultiTexCoord3f"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3fARB(target : UInt32, s : Float32, t : Float32, r : Float32) : Void
+fun glMultiTexCoord3fARB(target : UInt32, s : Float32, t : Float32, r : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1520, "glMultiTexCoord3fARB"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3fv(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord3fv(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1521, "glMultiTexCoord3fv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3fvARB(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord3fvARB(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1522, "glMultiTexCoord3fvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3hNV(target : UInt32, s : UInt16, t : UInt16, r : UInt16) : Void
+fun glMultiTexCoord3hNV(target : UInt32, s : UInt16, t : UInt16, r : UInt16)
   Proc(UInt32, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(1523, "glMultiTexCoord3hNV"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3hvNV(target : UInt32, v : Pointer(UInt16)) : Void
+fun glMultiTexCoord3hvNV(target : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(1524, "glMultiTexCoord3hvNV"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3i(target : UInt32, s : Int32, t : Int32, r : Int32) : Void
+fun glMultiTexCoord3i(target : UInt32, s : Int32, t : Int32, r : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1525, "glMultiTexCoord3i"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3iARB(target : UInt32, s : Int32, t : Int32, r : Int32) : Void
+fun glMultiTexCoord3iARB(target : UInt32, s : Int32, t : Int32, r : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1526, "glMultiTexCoord3iARB"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3iv(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord3iv(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1527, "glMultiTexCoord3iv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3ivARB(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord3ivARB(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1528, "glMultiTexCoord3ivARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3s(target : UInt32, s : Int16, t : Int16, r : Int16) : Void
+fun glMultiTexCoord3s(target : UInt32, s : Int16, t : Int16, r : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(1529, "glMultiTexCoord3s"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3sARB(target : UInt32, s : Int16, t : Int16, r : Int16) : Void
+fun glMultiTexCoord3sARB(target : UInt32, s : Int16, t : Int16, r : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(1530, "glMultiTexCoord3sARB"), Pointer(Void).null).call(target, s, t, r)
 end
-fun glMultiTexCoord3sv(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord3sv(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1531, "glMultiTexCoord3sv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3svARB(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord3svARB(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1532, "glMultiTexCoord3svARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord3xOES(texture : UInt32, s : Int32, t : Int32, r : Int32) : Void
+fun glMultiTexCoord3xOES(texture : UInt32, s : Int32, t : Int32, r : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1533, "glMultiTexCoord3xOES"), Pointer(Void).null).call(texture, s, t, r)
 end
-fun glMultiTexCoord3xvOES(texture : UInt32, coords : Pointer(Int32)) : Void
+fun glMultiTexCoord3xvOES(texture : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1534, "glMultiTexCoord3xvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord4bOES(texture : UInt32, s : Int8, t : Int8, r : Int8, q : Int8) : Void
+fun glMultiTexCoord4bOES(texture : UInt32, s : Int8, t : Int8, r : Int8, q : Int8)
   Proc(UInt32, Int8, Int8, Int8, Int8, Nil).new(GL::Loader.command(1535, "glMultiTexCoord4bOES"), Pointer(Void).null).call(texture, s, t, r, q)
 end
-fun glMultiTexCoord4bvOES(texture : UInt32, coords : Pointer(Int8)) : Void
+fun glMultiTexCoord4bvOES(texture : UInt32, coords : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(1536, "glMultiTexCoord4bvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoord4d(target : UInt32, s : Float64, t : Float64, r : Float64, q : Float64) : Void
+fun glMultiTexCoord4d(target : UInt32, s : Float64, t : Float64, r : Float64, q : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1537, "glMultiTexCoord4d"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4dARB(target : UInt32, s : Float64, t : Float64, r : Float64, q : Float64) : Void
+fun glMultiTexCoord4dARB(target : UInt32, s : Float64, t : Float64, r : Float64, q : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1538, "glMultiTexCoord4dARB"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4dv(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord4dv(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1539, "glMultiTexCoord4dv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4dvARB(target : UInt32, v : Pointer(Float64)) : Void
+fun glMultiTexCoord4dvARB(target : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1540, "glMultiTexCoord4dvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4f(target : UInt32, s : Float32, t : Float32, r : Float32, q : Float32) : Void
+fun glMultiTexCoord4f(target : UInt32, s : Float32, t : Float32, r : Float32, q : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1541, "glMultiTexCoord4f"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4fARB(target : UInt32, s : Float32, t : Float32, r : Float32, q : Float32) : Void
+fun glMultiTexCoord4fARB(target : UInt32, s : Float32, t : Float32, r : Float32, q : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1542, "glMultiTexCoord4fARB"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4fv(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord4fv(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1543, "glMultiTexCoord4fv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4fvARB(target : UInt32, v : Pointer(Float32)) : Void
+fun glMultiTexCoord4fvARB(target : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1544, "glMultiTexCoord4fvARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4hNV(target : UInt32, s : UInt16, t : UInt16, r : UInt16, q : UInt16) : Void
+fun glMultiTexCoord4hNV(target : UInt32, s : UInt16, t : UInt16, r : UInt16, q : UInt16)
   Proc(UInt32, UInt16, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(1545, "glMultiTexCoord4hNV"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4hvNV(target : UInt32, v : Pointer(UInt16)) : Void
+fun glMultiTexCoord4hvNV(target : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(1546, "glMultiTexCoord4hvNV"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4i(target : UInt32, s : Int32, t : Int32, r : Int32, q : Int32) : Void
+fun glMultiTexCoord4i(target : UInt32, s : Int32, t : Int32, r : Int32, q : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1547, "glMultiTexCoord4i"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4iARB(target : UInt32, s : Int32, t : Int32, r : Int32, q : Int32) : Void
+fun glMultiTexCoord4iARB(target : UInt32, s : Int32, t : Int32, r : Int32, q : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1548, "glMultiTexCoord4iARB"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4iv(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord4iv(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1549, "glMultiTexCoord4iv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4ivARB(target : UInt32, v : Pointer(Int32)) : Void
+fun glMultiTexCoord4ivARB(target : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1550, "glMultiTexCoord4ivARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4s(target : UInt32, s : Int16, t : Int16, r : Int16, q : Int16) : Void
+fun glMultiTexCoord4s(target : UInt32, s : Int16, t : Int16, r : Int16, q : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(1551, "glMultiTexCoord4s"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4sARB(target : UInt32, s : Int16, t : Int16, r : Int16, q : Int16) : Void
+fun glMultiTexCoord4sARB(target : UInt32, s : Int16, t : Int16, r : Int16, q : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(1552, "glMultiTexCoord4sARB"), Pointer(Void).null).call(target, s, t, r, q)
 end
-fun glMultiTexCoord4sv(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord4sv(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1553, "glMultiTexCoord4sv"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4svARB(target : UInt32, v : Pointer(Int16)) : Void
+fun glMultiTexCoord4svARB(target : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1554, "glMultiTexCoord4svARB"), Pointer(Void).null).call(target, v)
 end
-fun glMultiTexCoord4x(texture : UInt32, s : Int32, t : Int32, r : Int32, q : Int32) : Void
+fun glMultiTexCoord4x(texture : UInt32, s : Int32, t : Int32, r : Int32, q : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1555, "glMultiTexCoord4x"), Pointer(Void).null).call(texture, s, t, r, q)
 end
-fun glMultiTexCoord4xOES(texture : UInt32, s : Int32, t : Int32, r : Int32, q : Int32) : Void
+fun glMultiTexCoord4xOES(texture : UInt32, s : Int32, t : Int32, r : Int32, q : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1556, "glMultiTexCoord4xOES"), Pointer(Void).null).call(texture, s, t, r, q)
 end
-fun glMultiTexCoord4xvOES(texture : UInt32, coords : Pointer(Int32)) : Void
+fun glMultiTexCoord4xvOES(texture : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1557, "glMultiTexCoord4xvOES"), Pointer(Void).null).call(texture, coords)
 end
-fun glMultiTexCoordP1ui(texture : UInt32, type_ : UInt32, coords : UInt32) : Void
+fun glMultiTexCoordP1ui(texture : UInt32, type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1558, "glMultiTexCoordP1ui"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP1uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glMultiTexCoordP1uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1559, "glMultiTexCoordP1uiv"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP2ui(texture : UInt32, type_ : UInt32, coords : UInt32) : Void
+fun glMultiTexCoordP2ui(texture : UInt32, type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1560, "glMultiTexCoordP2ui"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP2uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glMultiTexCoordP2uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1561, "glMultiTexCoordP2uiv"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP3ui(texture : UInt32, type_ : UInt32, coords : UInt32) : Void
+fun glMultiTexCoordP3ui(texture : UInt32, type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1562, "glMultiTexCoordP3ui"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP3uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glMultiTexCoordP3uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1563, "glMultiTexCoordP3uiv"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP4ui(texture : UInt32, type_ : UInt32, coords : UInt32) : Void
+fun glMultiTexCoordP4ui(texture : UInt32, type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1564, "glMultiTexCoordP4ui"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordP4uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glMultiTexCoordP4uiv(texture : UInt32, type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1565, "glMultiTexCoordP4uiv"), Pointer(Void).null).call(texture, type_, coords)
 end
-fun glMultiTexCoordPointerEXT(texunit : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glMultiTexCoordPointerEXT(texunit : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1566, "glMultiTexCoordPointerEXT"), Pointer(Void).null).call(texunit, size, type_, stride, pointer)
 end
-fun glMultiTexEnvfEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Float32) : Void
+fun glMultiTexEnvfEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1567, "glMultiTexEnvfEXT"), Pointer(Void).null).call(texunit, target, pname, param)
 end
-fun glMultiTexEnvfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glMultiTexEnvfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1568, "glMultiTexEnvfvEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexEnviEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Int32) : Void
+fun glMultiTexEnviEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1569, "glMultiTexEnviEXT"), Pointer(Void).null).call(texunit, target, pname, param)
 end
-fun glMultiTexEnvivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMultiTexEnvivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1570, "glMultiTexEnvivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexGendEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Float64) : Void
+fun glMultiTexGendEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Float64)
   Proc(UInt32, UInt32, UInt32, Float64, Nil).new(GL::Loader.command(1571, "glMultiTexGendEXT"), Pointer(Void).null).call(texunit, coord, pname, param)
 end
-fun glMultiTexGendvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glMultiTexGendvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1572, "glMultiTexGendvEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glMultiTexGenfEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Float32) : Void
+fun glMultiTexGenfEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1573, "glMultiTexGenfEXT"), Pointer(Void).null).call(texunit, coord, pname, param)
 end
-fun glMultiTexGenfvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glMultiTexGenfvEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1574, "glMultiTexGenfvEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glMultiTexGeniEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Int32) : Void
+fun glMultiTexGeniEXT(texunit : UInt32, coord : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1575, "glMultiTexGeniEXT"), Pointer(Void).null).call(texunit, coord, pname, param)
 end
-fun glMultiTexGenivEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMultiTexGenivEXT(texunit : UInt32, coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1576, "glMultiTexGenivEXT"), Pointer(Void).null).call(texunit, coord, pname, params)
 end
-fun glMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1577, "glMultiTexImage1DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, border, format, type_, pixels)
 end
-fun glMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1578, "glMultiTexImage2DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, height, border, format, type_, pixels)
 end
-fun glMultiTexImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1579, "glMultiTexImage3DEXT"), Pointer(Void).null).call(texunit, target, level, internalformat, width, height, depth, border, format, type_, pixels)
 end
-fun glMultiTexParameterIivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMultiTexParameterIivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1580, "glMultiTexParameterIivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexParameterIuivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glMultiTexParameterIuivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1581, "glMultiTexParameterIuivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexParameterfEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Float32) : Void
+fun glMultiTexParameterfEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1582, "glMultiTexParameterfEXT"), Pointer(Void).null).call(texunit, target, pname, param)
 end
-fun glMultiTexParameterfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glMultiTexParameterfvEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1583, "glMultiTexParameterfvEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexParameteriEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Int32) : Void
+fun glMultiTexParameteriEXT(texunit : UInt32, target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1584, "glMultiTexParameteriEXT"), Pointer(Void).null).call(texunit, target, pname, param)
 end
-fun glMultiTexParameterivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMultiTexParameterivEXT(texunit : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1585, "glMultiTexParameterivEXT"), Pointer(Void).null).call(texunit, target, pname, params)
 end
-fun glMultiTexRenderbufferEXT(texunit : UInt32, target : UInt32, renderbuffer : UInt32) : Void
+fun glMultiTexRenderbufferEXT(texunit : UInt32, target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1586, "glMultiTexRenderbufferEXT"), Pointer(Void).null).call(texunit, target, renderbuffer)
 end
-fun glMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexSubImage1DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1587, "glMultiTexSubImage1DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, width, format, type_, pixels)
 end
-fun glMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexSubImage2DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1588, "glMultiTexSubImage2DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, width, height, format, type_, pixels)
 end
-fun glMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glMultiTexSubImage3DEXT(texunit : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1589, "glMultiTexSubImage3DEXT"), Pointer(Void).null).call(texunit, target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glMulticastBarrierNV : Void
+fun glMulticastBarrierNV
   Proc(Nil).new(GL::Loader.command(1590, "glMulticastBarrierNV"), Pointer(Void).null).call
 end
-fun glMulticastBlitFramebufferNV(src_gpu : UInt32, dst_gpu : UInt32, src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32) : Void
+fun glMulticastBlitFramebufferNV(src_gpu : UInt32, dst_gpu : UInt32, src_x0 : Int32, src_y0 : Int32, src_x1 : Int32, src_y1 : Int32, dst_x0 : Int32, dst_y0 : Int32, dst_x1 : Int32, dst_y1 : Int32, mask : UInt32, filter : UInt32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(1591, "glMulticastBlitFramebufferNV"), Pointer(Void).null).call(src_gpu, dst_gpu, src_x0, src_y0, src_x1, src_y1, dst_x0, dst_y0, dst_x1, dst_y1, mask, filter)
 end
-fun glMulticastBufferSubDataNV(gpu_mask : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glMulticastBufferSubDataNV(gpu_mask : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(1592, "glMulticastBufferSubDataNV"), Pointer(Void).null).call(gpu_mask, buffer, offset, size, data)
 end
-fun glMulticastCopyBufferSubDataNV(read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glMulticastCopyBufferSubDataNV(read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(1593, "glMulticastCopyBufferSubDataNV"), Pointer(Void).null).call(read_gpu, write_gpu_mask, read_buffer, write_buffer, read_offset, write_offset, size)
 end
-fun glMulticastCopyImageSubDataNV(src_gpu : UInt32, dst_gpu_mask : UInt32, src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32) : Void
+fun glMulticastCopyImageSubDataNV(src_gpu : UInt32, dst_gpu_mask : UInt32, src_name : UInt32, src_target : UInt32, src_level : Int32, src_x : Int32, src_y : Int32, src_z : Int32, dst_name : UInt32, dst_target : UInt32, dst_level : Int32, dst_x : Int32, dst_y : Int32, dst_z : Int32, src_width : Int32, src_height : Int32, src_depth : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1594, "glMulticastCopyImageSubDataNV"), Pointer(Void).null).call(src_gpu, dst_gpu_mask, src_name, src_target, src_level, src_x, src_y, src_z, dst_name, dst_target, dst_level, dst_x, dst_y, dst_z, src_width, src_height, src_depth)
 end
-fun glMulticastFramebufferSampleLocationsfvNV(gpu : UInt32, framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glMulticastFramebufferSampleLocationsfvNV(gpu : UInt32, framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1595, "glMulticastFramebufferSampleLocationsfvNV"), Pointer(Void).null).call(gpu, framebuffer, start, count, v)
 end
-fun glMulticastGetQueryObjecti64vNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(Int64)) : Void
+fun glMulticastGetQueryObjecti64vNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(Int64))
   Proc(UInt32, UInt32, UInt32, Pointer(Int64), Nil).new(GL::Loader.command(1596, "glMulticastGetQueryObjecti64vNV"), Pointer(Void).null).call(gpu, id, pname, params)
 end
-fun glMulticastGetQueryObjectivNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glMulticastGetQueryObjectivNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1597, "glMulticastGetQueryObjectivNV"), Pointer(Void).null).call(gpu, id, pname, params)
 end
-fun glMulticastGetQueryObjectui64vNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glMulticastGetQueryObjectui64vNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(1598, "glMulticastGetQueryObjectui64vNV"), Pointer(Void).null).call(gpu, id, pname, params)
 end
-fun glMulticastGetQueryObjectuivNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glMulticastGetQueryObjectuivNV(gpu : UInt32, id : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1599, "glMulticastGetQueryObjectuivNV"), Pointer(Void).null).call(gpu, id, pname, params)
 end
-fun glMulticastScissorArrayvNVX(gpu : UInt32, first : UInt32, count : Int32, v : Pointer(Int32)) : Void
+fun glMulticastScissorArrayvNVX(gpu : UInt32, first : UInt32, count : Int32, v : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1600, "glMulticastScissorArrayvNVX"), Pointer(Void).null).call(gpu, first, count, v)
 end
-fun glMulticastViewportArrayvNVX(gpu : UInt32, first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glMulticastViewportArrayvNVX(gpu : UInt32, first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1601, "glMulticastViewportArrayvNVX"), Pointer(Void).null).call(gpu, first, count, v)
 end
-fun glMulticastViewportPositionWScaleNVX(gpu : UInt32, index : UInt32, xcoeff : Float32, ycoeff : Float32) : Void
+fun glMulticastViewportPositionWScaleNVX(gpu : UInt32, index : UInt32, xcoeff : Float32, ycoeff : Float32)
   Proc(UInt32, UInt32, Float32, Float32, Nil).new(GL::Loader.command(1602, "glMulticastViewportPositionWScaleNVX"), Pointer(Void).null).call(gpu, index, xcoeff, ycoeff)
 end
-fun glMulticastWaitSyncNV(signal_gpu : UInt32, wait_gpu_mask : UInt32) : Void
+fun glMulticastWaitSyncNV(signal_gpu : UInt32, wait_gpu_mask : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1603, "glMulticastWaitSyncNV"), Pointer(Void).null).call(signal_gpu, wait_gpu_mask)
 end
-fun glNamedBufferAttachMemoryNV(buffer : UInt32, memory : UInt32, offset : UInt64) : Void
+fun glNamedBufferAttachMemoryNV(buffer : UInt32, memory : UInt32, offset : UInt64)
   Proc(UInt32, UInt32, UInt64, Nil).new(GL::Loader.command(1604, "glNamedBufferAttachMemoryNV"), Pointer(Void).null).call(buffer, memory, offset)
 end
-fun glNamedBufferData(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32) : Void
+fun glNamedBufferData(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(1605, "glNamedBufferData"), Pointer(Void).null).call(buffer, size, data, usage)
 end
-fun glNamedBufferDataEXT(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32) : Void
+fun glNamedBufferDataEXT(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), usage : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(1606, "glNamedBufferDataEXT"), Pointer(Void).null).call(buffer, size, data, usage)
 end
-fun glNamedBufferPageCommitmentARB(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Void
+fun glNamedBufferPageCommitmentARB(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(GL::Loader.command(1607, "glNamedBufferPageCommitmentARB"), Pointer(Void).null).call(buffer, offset, size, commit)
 end
-fun glNamedBufferPageCommitmentEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Void
+fun glNamedBufferPageCommitmentEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(GL::Loader.command(1608, "glNamedBufferPageCommitmentEXT"), Pointer(Void).null).call(buffer, offset, size, commit)
 end
-fun glNamedBufferPageCommitmentMemNV(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Void
+fun glNamedBufferPageCommitmentMemNV(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt64, UInt8, Nil).new(GL::Loader.command(1609, "glNamedBufferPageCommitmentMemNV"), Pointer(Void).null).call(buffer, offset, size, memory, mem_offset, commit)
 end
-fun glNamedBufferStorage(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32) : Void
+fun glNamedBufferStorage(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(1610, "glNamedBufferStorage"), Pointer(Void).null).call(buffer, size, data, flags)
 end
-fun glNamedBufferStorageExternalEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : UInt32) : Void
+fun glNamedBufferStorageExternalEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(1611, "glNamedBufferStorageExternalEXT"), Pointer(Void).null).call(buffer, offset, size, client_buffer, flags)
 end
-fun glNamedBufferStorageEXT(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32) : Void
+fun glNamedBufferStorageEXT(buffer : UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : UInt32)
   Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(GL::Loader.command(1612, "glNamedBufferStorageEXT"), Pointer(Void).null).call(buffer, size, data, flags)
 end
-fun glNamedBufferStorageMemEXT(buffer : UInt32, size : LibGL::IntPtr, memory : UInt32, offset : UInt64) : Void
+fun glNamedBufferStorageMemEXT(buffer : UInt32, size : LibGL::IntPtr, memory : UInt32, offset : UInt64)
   Proc(UInt32, LibGL::IntPtr, UInt32, UInt64, Nil).new(GL::Loader.command(1613, "glNamedBufferStorageMemEXT"), Pointer(Void).null).call(buffer, size, memory, offset)
 end
-fun glNamedBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glNamedBufferSubData(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(1614, "glNamedBufferSubData"), Pointer(Void).null).call(buffer, offset, size, data)
 end
-fun glNamedBufferSubDataEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Void
+fun glNamedBufferSubDataEXT(buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void))
   Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(GL::Loader.command(1615, "glNamedBufferSubDataEXT"), Pointer(Void).null).call(buffer, offset, size, data)
 end
-fun glNamedCopyBufferSubDataEXT(read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glNamedCopyBufferSubDataEXT(read_buffer : UInt32, write_buffer : UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(1616, "glNamedCopyBufferSubDataEXT"), Pointer(Void).null).call(read_buffer, write_buffer, read_offset, write_offset, size)
 end
-fun glNamedFramebufferDrawBuffer(framebuffer : UInt32, buf : UInt32) : Void
+fun glNamedFramebufferDrawBuffer(framebuffer : UInt32, buf : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1617, "glNamedFramebufferDrawBuffer"), Pointer(Void).null).call(framebuffer, buf)
 end
-fun glNamedFramebufferDrawBuffers(framebuffer : UInt32, n : Int32, bufs : Pointer(UInt32)) : Void
+fun glNamedFramebufferDrawBuffers(framebuffer : UInt32, n : Int32, bufs : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1618, "glNamedFramebufferDrawBuffers"), Pointer(Void).null).call(framebuffer, n, bufs)
 end
-fun glNamedFramebufferParameteri(framebuffer : UInt32, pname : UInt32, param : Int32) : Void
+fun glNamedFramebufferParameteri(framebuffer : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1619, "glNamedFramebufferParameteri"), Pointer(Void).null).call(framebuffer, pname, param)
 end
-fun glNamedFramebufferParameteriEXT(framebuffer : UInt32, pname : UInt32, param : Int32) : Void
+fun glNamedFramebufferParameteriEXT(framebuffer : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1620, "glNamedFramebufferParameteriEXT"), Pointer(Void).null).call(framebuffer, pname, param)
 end
-fun glNamedFramebufferReadBuffer(framebuffer : UInt32, src : UInt32) : Void
+fun glNamedFramebufferReadBuffer(framebuffer : UInt32, src : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1621, "glNamedFramebufferReadBuffer"), Pointer(Void).null).call(framebuffer, src)
 end
-fun glNamedFramebufferRenderbuffer(framebuffer : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32) : Void
+fun glNamedFramebufferRenderbuffer(framebuffer : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1622, "glNamedFramebufferRenderbuffer"), Pointer(Void).null).call(framebuffer, attachment, renderbuffertarget, renderbuffer)
 end
-fun glNamedFramebufferRenderbufferEXT(framebuffer : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32) : Void
+fun glNamedFramebufferRenderbufferEXT(framebuffer : UInt32, attachment : UInt32, renderbuffertarget : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1623, "glNamedFramebufferRenderbufferEXT"), Pointer(Void).null).call(framebuffer, attachment, renderbuffertarget, renderbuffer)
 end
-fun glNamedFramebufferSampleLocationsfvARB(framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glNamedFramebufferSampleLocationsfvARB(framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1624, "glNamedFramebufferSampleLocationsfvARB"), Pointer(Void).null).call(framebuffer, start, count, v)
 end
-fun glNamedFramebufferSampleLocationsfvNV(framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glNamedFramebufferSampleLocationsfvNV(framebuffer : UInt32, start : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1625, "glNamedFramebufferSampleLocationsfvNV"), Pointer(Void).null).call(framebuffer, start, count, v)
 end
-fun glNamedFramebufferTexture(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glNamedFramebufferTexture(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1626, "glNamedFramebufferTexture"), Pointer(Void).null).call(framebuffer, attachment, texture, level)
 end
-fun glNamedFramebufferSamplePositionsfvAMD(framebuffer : UInt32, numsamples : UInt32, pixelindex : UInt32, values : Pointer(Float32)) : Void
+fun glNamedFramebufferSamplePositionsfvAMD(framebuffer : UInt32, numsamples : UInt32, pixelindex : UInt32, values : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1627, "glNamedFramebufferSamplePositionsfvAMD"), Pointer(Void).null).call(framebuffer, numsamples, pixelindex, values)
 end
-fun glNamedFramebufferTexture1DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glNamedFramebufferTexture1DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1628, "glNamedFramebufferTexture1DEXT"), Pointer(Void).null).call(framebuffer, attachment, textarget, texture, level)
 end
-fun glNamedFramebufferTexture2DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32) : Void
+fun glNamedFramebufferTexture2DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1629, "glNamedFramebufferTexture2DEXT"), Pointer(Void).null).call(framebuffer, attachment, textarget, texture, level)
 end
-fun glNamedFramebufferTexture3DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32) : Void
+fun glNamedFramebufferTexture3DEXT(framebuffer : UInt32, attachment : UInt32, textarget : UInt32, texture : UInt32, level : Int32, zoffset : Int32)
   Proc(UInt32, UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1630, "glNamedFramebufferTexture3DEXT"), Pointer(Void).null).call(framebuffer, attachment, textarget, texture, level, zoffset)
 end
-fun glNamedFramebufferTextureEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32) : Void
+fun glNamedFramebufferTextureEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1631, "glNamedFramebufferTextureEXT"), Pointer(Void).null).call(framebuffer, attachment, texture, level)
 end
-fun glNamedFramebufferTextureFaceEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32) : Void
+fun glNamedFramebufferTextureFaceEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, face : UInt32)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Nil).new(GL::Loader.command(1632, "glNamedFramebufferTextureFaceEXT"), Pointer(Void).null).call(framebuffer, attachment, texture, level, face)
 end
-fun glNamedFramebufferTextureLayer(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32) : Void
+fun glNamedFramebufferTextureLayer(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1633, "glNamedFramebufferTextureLayer"), Pointer(Void).null).call(framebuffer, attachment, texture, level, layer)
 end
-fun glNamedFramebufferTextureLayerEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32) : Void
+fun glNamedFramebufferTextureLayerEXT(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, layer : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1634, "glNamedFramebufferTextureLayerEXT"), Pointer(Void).null).call(framebuffer, attachment, texture, level, layer)
 end
-fun glNamedFramebufferTextureMultiviewOVR(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, base_view_index : Int32, num_views : Int32) : Void
+fun glNamedFramebufferTextureMultiviewOVR(framebuffer : UInt32, attachment : UInt32, texture : UInt32, level : Int32, base_view_index : Int32, num_views : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1635, "glNamedFramebufferTextureMultiviewOVR"), Pointer(Void).null).call(framebuffer, attachment, texture, level, base_view_index, num_views)
 end
-fun glNamedProgramLocalParameter4dEXT(program : UInt32, target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glNamedProgramLocalParameter4dEXT(program : UInt32, target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, UInt32, UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1636, "glNamedProgramLocalParameter4dEXT"), Pointer(Void).null).call(program, target, index, x, y, z, w)
 end
-fun glNamedProgramLocalParameter4dvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glNamedProgramLocalParameter4dvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1637, "glNamedProgramLocalParameter4dvEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glNamedProgramLocalParameter4fEXT(program : UInt32, target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glNamedProgramLocalParameter4fEXT(program : UInt32, target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1638, "glNamedProgramLocalParameter4fEXT"), Pointer(Void).null).call(program, target, index, x, y, z, w)
 end
-fun glNamedProgramLocalParameter4fvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glNamedProgramLocalParameter4fvEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1639, "glNamedProgramLocalParameter4fvEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glNamedProgramLocalParameterI4iEXT(program : UInt32, target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glNamedProgramLocalParameterI4iEXT(program : UInt32, target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1640, "glNamedProgramLocalParameterI4iEXT"), Pointer(Void).null).call(program, target, index, x, y, z, w)
 end
-fun glNamedProgramLocalParameterI4ivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glNamedProgramLocalParameterI4ivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1641, "glNamedProgramLocalParameterI4ivEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glNamedProgramLocalParameterI4uiEXT(program : UInt32, target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32) : Void
+fun glNamedProgramLocalParameterI4uiEXT(program : UInt32, target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1642, "glNamedProgramLocalParameterI4uiEXT"), Pointer(Void).null).call(program, target, index, x, y, z, w)
 end
-fun glNamedProgramLocalParameterI4uivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glNamedProgramLocalParameterI4uivEXT(program : UInt32, target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1643, "glNamedProgramLocalParameterI4uivEXT"), Pointer(Void).null).call(program, target, index, params)
 end
-fun glNamedProgramLocalParameters4fvEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32)) : Void
+fun glNamedProgramLocalParameters4fvEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1644, "glNamedProgramLocalParameters4fvEXT"), Pointer(Void).null).call(program, target, index, count, params)
 end
-fun glNamedProgramLocalParametersI4ivEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glNamedProgramLocalParametersI4ivEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1645, "glNamedProgramLocalParametersI4ivEXT"), Pointer(Void).null).call(program, target, index, count, params)
 end
-fun glNamedProgramLocalParametersI4uivEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32)) : Void
+fun glNamedProgramLocalParametersI4uivEXT(program : UInt32, target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1646, "glNamedProgramLocalParametersI4uivEXT"), Pointer(Void).null).call(program, target, index, count, params)
 end
-fun glNamedProgramStringEXT(program : UInt32, target : UInt32, format : UInt32, len : Int32, string : Pointer(Void)) : Void
+fun glNamedProgramStringEXT(program : UInt32, target : UInt32, format : UInt32, len : Int32, string : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1647, "glNamedProgramStringEXT"), Pointer(Void).null).call(program, target, format, len, string)
 end
-fun glNamedRenderbufferStorage(renderbuffer : UInt32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorage(renderbuffer : UInt32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1648, "glNamedRenderbufferStorage"), Pointer(Void).null).call(renderbuffer, internalformat, width, height)
 end
-fun glNamedRenderbufferStorageEXT(renderbuffer : UInt32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorageEXT(renderbuffer : UInt32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1649, "glNamedRenderbufferStorageEXT"), Pointer(Void).null).call(renderbuffer, internalformat, width, height)
 end
-fun glNamedRenderbufferStorageMultisample(renderbuffer : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorageMultisample(renderbuffer : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1650, "glNamedRenderbufferStorageMultisample"), Pointer(Void).null).call(renderbuffer, samples, internalformat, width, height)
 end
-fun glNamedRenderbufferStorageMultisampleAdvancedAMD(renderbuffer : UInt32, samples : Int32, storage_samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorageMultisampleAdvancedAMD(renderbuffer : UInt32, samples : Int32, storage_samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1651, "glNamedRenderbufferStorageMultisampleAdvancedAMD"), Pointer(Void).null).call(renderbuffer, samples, storage_samples, internalformat, width, height)
 end
-fun glNamedRenderbufferStorageMultisampleCoverageEXT(renderbuffer : UInt32, coverage_samples : Int32, color_samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorageMultisampleCoverageEXT(renderbuffer : UInt32, coverage_samples : Int32, color_samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1652, "glNamedRenderbufferStorageMultisampleCoverageEXT"), Pointer(Void).null).call(renderbuffer, coverage_samples, color_samples, internalformat, width, height)
 end
-fun glNamedRenderbufferStorageMultisampleEXT(renderbuffer : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glNamedRenderbufferStorageMultisampleEXT(renderbuffer : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1653, "glNamedRenderbufferStorageMultisampleEXT"), Pointer(Void).null).call(renderbuffer, samples, internalformat, width, height)
 end
-fun glNamedStringARB(type_ : UInt32, namelen : Int32, name : Pointer(UInt8), stringlen : Int32, string : Pointer(UInt8)) : Void
+fun glNamedStringARB(type_ : UInt32, namelen : Int32, name : Pointer(UInt8), stringlen : Int32, string : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(UInt8), Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1654, "glNamedStringARB"), Pointer(Void).null).call(type_, namelen, name, stringlen, string)
 end
 fun glNewObjectBufferATI(size : Int32, pointer : Pointer(Void), usage : UInt32) : UInt32
   Proc(Int32, Pointer(Void), UInt32, UInt32).new(GL::Loader.command(1655, "glNewObjectBufferATI"), Pointer(Void).null).call(size, pointer, usage)
 end
-fun glNormal3fVertex3fSUN(nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glNormal3fVertex3fSUN(nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1656, "glNormal3fVertex3fSUN"), Pointer(Void).null).call(nx, ny, nz, x, y, z)
 end
-fun glNormal3fVertex3fvSUN(n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glNormal3fVertex3fvSUN(n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(1657, "glNormal3fVertex3fvSUN"), Pointer(Void).null).call(n, v)
 end
-fun glNormal3hNV(nx : UInt16, ny : UInt16, nz : UInt16) : Void
+fun glNormal3hNV(nx : UInt16, ny : UInt16, nz : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(1658, "glNormal3hNV"), Pointer(Void).null).call(nx, ny, nz)
 end
-fun glNormal3hvNV(v : Pointer(UInt16)) : Void
+fun glNormal3hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(1659, "glNormal3hvNV"), Pointer(Void).null).call(v)
 end
-fun glNormal3x(nx : Int32, ny : Int32, nz : Int32) : Void
+fun glNormal3x(nx : Int32, ny : Int32, nz : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(1660, "glNormal3x"), Pointer(Void).null).call(nx, ny, nz)
 end
-fun glNormal3xOES(nx : Int32, ny : Int32, nz : Int32) : Void
+fun glNormal3xOES(nx : Int32, ny : Int32, nz : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(1661, "glNormal3xOES"), Pointer(Void).null).call(nx, ny, nz)
 end
-fun glNormal3xvOES(coords : Pointer(Int32)) : Void
+fun glNormal3xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1662, "glNormal3xvOES"), Pointer(Void).null).call(coords)
 end
-fun glNormalFormatNV(type_ : UInt32, stride : Int32) : Void
+fun glNormalFormatNV(type_ : UInt32, stride : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1663, "glNormalFormatNV"), Pointer(Void).null).call(type_, stride)
 end
-fun glNormalP3ui(type_ : UInt32, coords : UInt32) : Void
+fun glNormalP3ui(type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1664, "glNormalP3ui"), Pointer(Void).null).call(type_, coords)
 end
-fun glNormalP3uiv(type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glNormalP3uiv(type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1665, "glNormalP3uiv"), Pointer(Void).null).call(type_, coords)
 end
-fun glNormalPointerEXT(type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void)) : Void
+fun glNormalPointerEXT(type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1666, "glNormalPointerEXT"), Pointer(Void).null).call(type_, stride, count, pointer)
 end
-fun glNormalPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glNormalPointerListIBM(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(1667, "glNormalPointerListIBM"), Pointer(Void).null).call(type_, stride, pointer, ptrstride)
 end
-fun glNormalPointervINTEL(type_ : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glNormalPointervINTEL(type_ : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(1668, "glNormalPointervINTEL"), Pointer(Void).null).call(type_, pointer)
 end
-fun glNormalStream3bATI(stream : UInt32, nx : Int8, ny : Int8, nz : Int8) : Void
+fun glNormalStream3bATI(stream : UInt32, nx : Int8, ny : Int8, nz : Int8)
   Proc(UInt32, Int8, Int8, Int8, Nil).new(GL::Loader.command(1669, "glNormalStream3bATI"), Pointer(Void).null).call(stream, nx, ny, nz)
 end
-fun glNormalStream3bvATI(stream : UInt32, coords : Pointer(Int8)) : Void
+fun glNormalStream3bvATI(stream : UInt32, coords : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(1670, "glNormalStream3bvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glNormalStream3dATI(stream : UInt32, nx : Float64, ny : Float64, nz : Float64) : Void
+fun glNormalStream3dATI(stream : UInt32, nx : Float64, ny : Float64, nz : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1671, "glNormalStream3dATI"), Pointer(Void).null).call(stream, nx, ny, nz)
 end
-fun glNormalStream3dvATI(stream : UInt32, coords : Pointer(Float64)) : Void
+fun glNormalStream3dvATI(stream : UInt32, coords : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1672, "glNormalStream3dvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glNormalStream3fATI(stream : UInt32, nx : Float32, ny : Float32, nz : Float32) : Void
+fun glNormalStream3fATI(stream : UInt32, nx : Float32, ny : Float32, nz : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1673, "glNormalStream3fATI"), Pointer(Void).null).call(stream, nx, ny, nz)
 end
-fun glNormalStream3fvATI(stream : UInt32, coords : Pointer(Float32)) : Void
+fun glNormalStream3fvATI(stream : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1674, "glNormalStream3fvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glNormalStream3iATI(stream : UInt32, nx : Int32, ny : Int32, nz : Int32) : Void
+fun glNormalStream3iATI(stream : UInt32, nx : Int32, ny : Int32, nz : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1675, "glNormalStream3iATI"), Pointer(Void).null).call(stream, nx, ny, nz)
 end
-fun glNormalStream3ivATI(stream : UInt32, coords : Pointer(Int32)) : Void
+fun glNormalStream3ivATI(stream : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1676, "glNormalStream3ivATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glNormalStream3sATI(stream : UInt32, nx : Int16, ny : Int16, nz : Int16) : Void
+fun glNormalStream3sATI(stream : UInt32, nx : Int16, ny : Int16, nz : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(1677, "glNormalStream3sATI"), Pointer(Void).null).call(stream, nx, ny, nz)
 end
-fun glNormalStream3svATI(stream : UInt32, coords : Pointer(Int16)) : Void
+fun glNormalStream3svATI(stream : UInt32, coords : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(1678, "glNormalStream3svATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glObjectLabel(identifier : UInt32, name : UInt32, length : Int32, label : Pointer(UInt8)) : Void
+fun glObjectLabel(identifier : UInt32, name : UInt32, length : Int32, label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1679, "glObjectLabel"), Pointer(Void).null).call(identifier, name, length, label)
 end
-fun glObjectLabelKHR(identifier : UInt32, name : UInt32, length : Int32, label : Pointer(UInt8)) : Void
+fun glObjectLabelKHR(identifier : UInt32, name : UInt32, length : Int32, label : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1680, "glObjectLabelKHR"), Pointer(Void).null).call(identifier, name, length, label)
 end
-fun glObjectPtrLabel(ptr : Pointer(Void), length : Int32, label : Pointer(UInt8)) : Void
+fun glObjectPtrLabel(ptr : Pointer(Void), length : Int32, label : Pointer(UInt8))
   Proc(Pointer(Void), Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1681, "glObjectPtrLabel"), Pointer(Void).null).call(ptr, length, label)
 end
-fun glObjectPtrLabelKHR(ptr : Pointer(Void), length : Int32, label : Pointer(UInt8)) : Void
+fun glObjectPtrLabelKHR(ptr : Pointer(Void), length : Int32, label : Pointer(UInt8))
   Proc(Pointer(Void), Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1682, "glObjectPtrLabelKHR"), Pointer(Void).null).call(ptr, length, label)
 end
 fun glObjectPurgeableAPPLE(object_type : UInt32, name : UInt32, option : UInt32) : UInt32
@@ -5058,58 +5058,58 @@ end
 fun glObjectUnpurgeableAPPLE(object_type : UInt32, name : UInt32, option : UInt32) : UInt32
   Proc(UInt32, UInt32, UInt32, UInt32).new(GL::Loader.command(1684, "glObjectUnpurgeableAPPLE"), Pointer(Void).null).call(object_type, name, option)
 end
-fun glOrthof(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32) : Void
+fun glOrthof(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1685, "glOrthof"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glOrthofOES(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32) : Void
+fun glOrthofOES(l : Float32, r : Float32, b : Float32, t : Float32, n : Float32, f : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1686, "glOrthofOES"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glOrthox(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32) : Void
+fun glOrthox(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1687, "glOrthox"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glOrthoxOES(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32) : Void
+fun glOrthoxOES(l : Int32, r : Int32, b : Int32, t : Int32, n : Int32, f : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1688, "glOrthoxOES"), Pointer(Void).null).call(l, r, b, t, n, f)
 end
-fun glPNTrianglesfATI(pname : UInt32, param : Float32) : Void
+fun glPNTrianglesfATI(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1689, "glPNTrianglesfATI"), Pointer(Void).null).call(pname, param)
 end
-fun glPNTrianglesiATI(pname : UInt32, param : Int32) : Void
+fun glPNTrianglesiATI(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1690, "glPNTrianglesiATI"), Pointer(Void).null).call(pname, param)
 end
-fun glPassTexCoordATI(dst : UInt32, coord : UInt32, swizzle : UInt32) : Void
+fun glPassTexCoordATI(dst : UInt32, coord : UInt32, swizzle : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1691, "glPassTexCoordATI"), Pointer(Void).null).call(dst, coord, swizzle)
 end
-fun glPassThroughxOES(token : Int32) : Void
+fun glPassThroughxOES(token : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1692, "glPassThroughxOES"), Pointer(Void).null).call(token)
 end
-fun glPatchParameterfv(pname : UInt32, values : Pointer(Float32)) : Void
+fun glPatchParameterfv(pname : UInt32, values : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1693, "glPatchParameterfv"), Pointer(Void).null).call(pname, values)
 end
-fun glPatchParameteri(pname : UInt32, value : Int32) : Void
+fun glPatchParameteri(pname : UInt32, value : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1694, "glPatchParameteri"), Pointer(Void).null).call(pname, value)
 end
-fun glPatchParameteriEXT(pname : UInt32, value : Int32) : Void
+fun glPatchParameteriEXT(pname : UInt32, value : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1695, "glPatchParameteriEXT"), Pointer(Void).null).call(pname, value)
 end
-fun glPatchParameteriOES(pname : UInt32, value : Int32) : Void
+fun glPatchParameteriOES(pname : UInt32, value : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1696, "glPatchParameteriOES"), Pointer(Void).null).call(pname, value)
 end
-fun glPathColorGenNV(color : UInt32, gen_mode : UInt32, color_format : UInt32, coeffs : Pointer(Float32)) : Void
+fun glPathColorGenNV(color : UInt32, gen_mode : UInt32, color_format : UInt32, coeffs : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1697, "glPathColorGenNV"), Pointer(Void).null).call(color, gen_mode, color_format, coeffs)
 end
-fun glPathCommandsNV(path : UInt32, num_commands : Int32, commands : Pointer(UInt8), num_coords : Int32, coord_type : UInt32, coords : Pointer(Void)) : Void
+fun glPathCommandsNV(path : UInt32, num_commands : Int32, commands : Pointer(UInt8), num_coords : Int32, coord_type : UInt32, coords : Pointer(Void))
   Proc(UInt32, Int32, Pointer(UInt8), Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1698, "glPathCommandsNV"), Pointer(Void).null).call(path, num_commands, commands, num_coords, coord_type, coords)
 end
-fun glPathCoordsNV(path : UInt32, num_coords : Int32, coord_type : UInt32, coords : Pointer(Void)) : Void
+fun glPathCoordsNV(path : UInt32, num_coords : Int32, coord_type : UInt32, coords : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1699, "glPathCoordsNV"), Pointer(Void).null).call(path, num_coords, coord_type, coords)
 end
-fun glPathCoverDepthFuncNV(func : UInt32) : Void
+fun glPathCoverDepthFuncNV(func : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1700, "glPathCoverDepthFuncNV"), Pointer(Void).null).call(func)
 end
-fun glPathDashArrayNV(path : UInt32, dash_count : Int32, dash_array : Pointer(Float32)) : Void
+fun glPathDashArrayNV(path : UInt32, dash_count : Int32, dash_array : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1701, "glPathDashArrayNV"), Pointer(Void).null).call(path, dash_count, dash_array)
 end
-fun glPathFogGenNV(gen_mode : UInt32) : Void
+fun glPathFogGenNV(gen_mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1702, "glPathFogGenNV"), Pointer(Void).null).call(gen_mode)
 end
 fun glPathGlyphIndexArrayNV(first_path_name : UInt32, font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, first_glyph_index : UInt32, num_glyphs : Int32, path_parameter_template : UInt32, em_scale : Float32) : UInt32
@@ -5118,151 +5118,151 @@ end
 fun glPathGlyphIndexRangeNV(font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, path_parameter_template : UInt32, em_scale : Float32, base_and_count : Pointer(UInt32)) : UInt32
   Proc(UInt32, Pointer(Void), UInt32, UInt32, Float32, Pointer(UInt32), UInt32).new(GL::Loader.command(1704, "glPathGlyphIndexRangeNV"), Pointer(Void).null).call(font_target, font_name, font_style, path_parameter_template, em_scale, base_and_count)
 end
-fun glPathGlyphRangeNV(first_path_name : UInt32, font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, first_glyph : UInt32, num_glyphs : Int32, handle_missing_glyphs : UInt32, path_parameter_template : UInt32, em_scale : Float32) : Void
+fun glPathGlyphRangeNV(first_path_name : UInt32, font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, first_glyph : UInt32, num_glyphs : Int32, handle_missing_glyphs : UInt32, path_parameter_template : UInt32, em_scale : Float32)
   Proc(UInt32, UInt32, Pointer(Void), UInt32, UInt32, Int32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1705, "glPathGlyphRangeNV"), Pointer(Void).null).call(first_path_name, font_target, font_name, font_style, first_glyph, num_glyphs, handle_missing_glyphs, path_parameter_template, em_scale)
 end
-fun glPathGlyphsNV(first_path_name : UInt32, font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, num_glyphs : Int32, type_ : UInt32, charcodes : Pointer(Void), handle_missing_glyphs : UInt32, path_parameter_template : UInt32, em_scale : Float32) : Void
+fun glPathGlyphsNV(first_path_name : UInt32, font_target : UInt32, font_name : Pointer(Void), font_style : UInt32, num_glyphs : Int32, type_ : UInt32, charcodes : Pointer(Void), handle_missing_glyphs : UInt32, path_parameter_template : UInt32, em_scale : Float32)
   Proc(UInt32, UInt32, Pointer(Void), UInt32, Int32, UInt32, Pointer(Void), UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1706, "glPathGlyphsNV"), Pointer(Void).null).call(first_path_name, font_target, font_name, font_style, num_glyphs, type_, charcodes, handle_missing_glyphs, path_parameter_template, em_scale)
 end
 fun glPathMemoryGlyphIndexArrayNV(first_path_name : UInt32, font_target : UInt32, font_size : LibGL::IntPtr, font_data : Pointer(Void), face_index : Int32, first_glyph_index : UInt32, num_glyphs : Int32, path_parameter_template : UInt32, em_scale : Float32) : UInt32
   Proc(UInt32, UInt32, LibGL::IntPtr, Pointer(Void), Int32, UInt32, Int32, UInt32, Float32, UInt32).new(GL::Loader.command(1707, "glPathMemoryGlyphIndexArrayNV"), Pointer(Void).null).call(first_path_name, font_target, font_size, font_data, face_index, first_glyph_index, num_glyphs, path_parameter_template, em_scale)
 end
-fun glPathParameterfNV(path : UInt32, pname : UInt32, value : Float32) : Void
+fun glPathParameterfNV(path : UInt32, pname : UInt32, value : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1708, "glPathParameterfNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glPathParameterfvNV(path : UInt32, pname : UInt32, value : Pointer(Float32)) : Void
+fun glPathParameterfvNV(path : UInt32, pname : UInt32, value : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1709, "glPathParameterfvNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glPathParameteriNV(path : UInt32, pname : UInt32, value : Int32) : Void
+fun glPathParameteriNV(path : UInt32, pname : UInt32, value : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1710, "glPathParameteriNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glPathParameterivNV(path : UInt32, pname : UInt32, value : Pointer(Int32)) : Void
+fun glPathParameterivNV(path : UInt32, pname : UInt32, value : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1711, "glPathParameterivNV"), Pointer(Void).null).call(path, pname, value)
 end
-fun glPathStencilDepthOffsetNV(factor : Float32, units : Float32) : Void
+fun glPathStencilDepthOffsetNV(factor : Float32, units : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(1712, "glPathStencilDepthOffsetNV"), Pointer(Void).null).call(factor, units)
 end
-fun glPathStencilFuncNV(func : UInt32, ref : Int32, mask : UInt32) : Void
+fun glPathStencilFuncNV(func : UInt32, ref : Int32, mask : UInt32)
   Proc(UInt32, Int32, UInt32, Nil).new(GL::Loader.command(1713, "glPathStencilFuncNV"), Pointer(Void).null).call(func, ref, mask)
 end
-fun glPathStringNV(path : UInt32, format : UInt32, length : Int32, path_string : Pointer(Void)) : Void
+fun glPathStringNV(path : UInt32, format : UInt32, length : Int32, path_string : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1714, "glPathStringNV"), Pointer(Void).null).call(path, format, length, path_string)
 end
-fun glPathSubCommandsNV(path : UInt32, command_start : Int32, commands_to_delete : Int32, num_commands : Int32, commands : Pointer(UInt8), num_coords : Int32, coord_type : UInt32, coords : Pointer(Void)) : Void
+fun glPathSubCommandsNV(path : UInt32, command_start : Int32, commands_to_delete : Int32, num_commands : Int32, commands : Pointer(UInt8), num_coords : Int32, coord_type : UInt32, coords : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Pointer(UInt8), Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1715, "glPathSubCommandsNV"), Pointer(Void).null).call(path, command_start, commands_to_delete, num_commands, commands, num_coords, coord_type, coords)
 end
-fun glPathSubCoordsNV(path : UInt32, coord_start : Int32, num_coords : Int32, coord_type : UInt32, coords : Pointer(Void)) : Void
+fun glPathSubCoordsNV(path : UInt32, coord_start : Int32, num_coords : Int32, coord_type : UInt32, coords : Pointer(Void))
   Proc(UInt32, Int32, Int32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(1716, "glPathSubCoordsNV"), Pointer(Void).null).call(path, coord_start, num_coords, coord_type, coords)
 end
-fun glPathTexGenNV(tex_coord_set : UInt32, gen_mode : UInt32, components : Int32, coeffs : Pointer(Float32)) : Void
+fun glPathTexGenNV(tex_coord_set : UInt32, gen_mode : UInt32, components : Int32, coeffs : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1717, "glPathTexGenNV"), Pointer(Void).null).call(tex_coord_set, gen_mode, components, coeffs)
 end
-fun glPauseTransformFeedback : Void
+fun glPauseTransformFeedback
   Proc(Nil).new(GL::Loader.command(1718, "glPauseTransformFeedback"), Pointer(Void).null).call
 end
-fun glPauseTransformFeedbackNV : Void
+fun glPauseTransformFeedbackNV
   Proc(Nil).new(GL::Loader.command(1719, "glPauseTransformFeedbackNV"), Pointer(Void).null).call
 end
-fun glPixelDataRangeNV(target : UInt32, length : Int32, pointer : Pointer(Void)) : Void
+fun glPixelDataRangeNV(target : UInt32, length : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1720, "glPixelDataRangeNV"), Pointer(Void).null).call(target, length, pointer)
 end
-fun glPixelMapx(map : UInt32, size : Int32, values : Pointer(Int32)) : Void
+fun glPixelMapx(map : UInt32, size : Int32, values : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1721, "glPixelMapx"), Pointer(Void).null).call(map, size, values)
 end
-fun glPixelStorex(pname : UInt32, param : Int32) : Void
+fun glPixelStorex(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1722, "glPixelStorex"), Pointer(Void).null).call(pname, param)
 end
-fun glPixelTexGenParameterfSGIS(pname : UInt32, param : Float32) : Void
+fun glPixelTexGenParameterfSGIS(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1723, "glPixelTexGenParameterfSGIS"), Pointer(Void).null).call(pname, param)
 end
-fun glPixelTexGenParameterfvSGIS(pname : UInt32, params : Pointer(Float32)) : Void
+fun glPixelTexGenParameterfvSGIS(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1724, "glPixelTexGenParameterfvSGIS"), Pointer(Void).null).call(pname, params)
 end
-fun glPixelTexGenParameteriSGIS(pname : UInt32, param : Int32) : Void
+fun glPixelTexGenParameteriSGIS(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1725, "glPixelTexGenParameteriSGIS"), Pointer(Void).null).call(pname, param)
 end
-fun glPixelTexGenParameterivSGIS(pname : UInt32, params : Pointer(Int32)) : Void
+fun glPixelTexGenParameterivSGIS(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1726, "glPixelTexGenParameterivSGIS"), Pointer(Void).null).call(pname, params)
 end
-fun glPixelTexGenSGIX(mode : UInt32) : Void
+fun glPixelTexGenSGIX(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1727, "glPixelTexGenSGIX"), Pointer(Void).null).call(mode)
 end
-fun glPixelTransferxOES(pname : UInt32, param : Int32) : Void
+fun glPixelTransferxOES(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1728, "glPixelTransferxOES"), Pointer(Void).null).call(pname, param)
 end
-fun glPixelTransformParameterfEXT(target : UInt32, pname : UInt32, param : Float32) : Void
+fun glPixelTransformParameterfEXT(target : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(1729, "glPixelTransformParameterfEXT"), Pointer(Void).null).call(target, pname, param)
 end
-fun glPixelTransformParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glPixelTransformParameterfvEXT(target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1730, "glPixelTransformParameterfvEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glPixelTransformParameteriEXT(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glPixelTransformParameteriEXT(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1731, "glPixelTransformParameteriEXT"), Pointer(Void).null).call(target, pname, param)
 end
-fun glPixelTransformParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glPixelTransformParameterivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1732, "glPixelTransformParameterivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glPixelZoomxOES(xfactor : Int32, yfactor : Int32) : Void
+fun glPixelZoomxOES(xfactor : Int32, yfactor : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(1733, "glPixelZoomxOES"), Pointer(Void).null).call(xfactor, yfactor)
 end
 fun glPointAlongPathNV(path : UInt32, start_segment : Int32, num_segments : Int32, distance : Float32, x : Pointer(Float32), y : Pointer(Float32), tangent_x : Pointer(Float32), tangent_y : Pointer(Float32)) : UInt8
   Proc(UInt32, Int32, Int32, Float32, Pointer(Float32), Pointer(Float32), Pointer(Float32), Pointer(Float32), UInt8).new(GL::Loader.command(1734, "glPointAlongPathNV"), Pointer(Void).null).call(path, start_segment, num_segments, distance, x, y, tangent_x, tangent_y)
 end
-fun glPointParameterf(pname : UInt32, param : Float32) : Void
+fun glPointParameterf(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1735, "glPointParameterf"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterfARB(pname : UInt32, param : Float32) : Void
+fun glPointParameterfARB(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1736, "glPointParameterfARB"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterfEXT(pname : UInt32, param : Float32) : Void
+fun glPointParameterfEXT(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1737, "glPointParameterfEXT"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterfSGIS(pname : UInt32, param : Float32) : Void
+fun glPointParameterfSGIS(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(1738, "glPointParameterfSGIS"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterfv(pname : UInt32, params : Pointer(Float32)) : Void
+fun glPointParameterfv(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1739, "glPointParameterfv"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterfvARB(pname : UInt32, params : Pointer(Float32)) : Void
+fun glPointParameterfvARB(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1740, "glPointParameterfvARB"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterfvEXT(pname : UInt32, params : Pointer(Float32)) : Void
+fun glPointParameterfvEXT(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1741, "glPointParameterfvEXT"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterfvSGIS(pname : UInt32, params : Pointer(Float32)) : Void
+fun glPointParameterfvSGIS(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1742, "glPointParameterfvSGIS"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameteri(pname : UInt32, param : Int32) : Void
+fun glPointParameteri(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1743, "glPointParameteri"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameteriNV(pname : UInt32, param : Int32) : Void
+fun glPointParameteriNV(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1744, "glPointParameteriNV"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameteriv(pname : UInt32, params : Pointer(Int32)) : Void
+fun glPointParameteriv(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1745, "glPointParameteriv"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterivNV(pname : UInt32, params : Pointer(Int32)) : Void
+fun glPointParameterivNV(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1746, "glPointParameterivNV"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterx(pname : UInt32, param : Int32) : Void
+fun glPointParameterx(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1747, "glPointParameterx"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterxOES(pname : UInt32, param : Int32) : Void
+fun glPointParameterxOES(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1748, "glPointParameterxOES"), Pointer(Void).null).call(pname, param)
 end
-fun glPointParameterxv(pname : UInt32, params : Pointer(Int32)) : Void
+fun glPointParameterxv(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1749, "glPointParameterxv"), Pointer(Void).null).call(pname, params)
 end
-fun glPointParameterxvOES(pname : UInt32, params : Pointer(Int32)) : Void
+fun glPointParameterxvOES(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1750, "glPointParameterxvOES"), Pointer(Void).null).call(pname, params)
 end
-fun glPointSizePointerOES(type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glPointSizePointerOES(type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1751, "glPointSizePointerOES"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glPointSizex(size : Int32) : Void
+fun glPointSizex(size : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1752, "glPointSizex"), Pointer(Void).null).call(size)
 end
-fun glPointSizexOES(size : Int32) : Void
+fun glPointSizexOES(size : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1753, "glPointSizexOES"), Pointer(Void).null).call(size)
 end
 fun glPollAsyncSGIX(markerp : Pointer(UInt32)) : Int32
@@ -5271,1294 +5271,1294 @@ end
 fun glPollInstrumentsSGIX(marker_p : Pointer(Int32)) : Int32
   Proc(Pointer(Int32), Int32).new(GL::Loader.command(1755, "glPollInstrumentsSGIX"), Pointer(Void).null).call(marker_p)
 end
-fun glPolygonModeNV(face : UInt32, mode : UInt32) : Void
+fun glPolygonModeNV(face : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1756, "glPolygonModeNV"), Pointer(Void).null).call(face, mode)
 end
-fun glPolygonOffsetClamp(factor : Float32, units : Float32, clamp : Float32) : Void
+fun glPolygonOffsetClamp(factor : Float32, units : Float32, clamp : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(1757, "glPolygonOffsetClamp"), Pointer(Void).null).call(factor, units, clamp)
 end
-fun glPolygonOffsetClampEXT(factor : Float32, units : Float32, clamp : Float32) : Void
+fun glPolygonOffsetClampEXT(factor : Float32, units : Float32, clamp : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(1758, "glPolygonOffsetClampEXT"), Pointer(Void).null).call(factor, units, clamp)
 end
-fun glPolygonOffsetEXT(factor : Float32, bias : Float32) : Void
+fun glPolygonOffsetEXT(factor : Float32, bias : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(1759, "glPolygonOffsetEXT"), Pointer(Void).null).call(factor, bias)
 end
-fun glPolygonOffsetx(factor : Int32, units : Int32) : Void
+fun glPolygonOffsetx(factor : Int32, units : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(1760, "glPolygonOffsetx"), Pointer(Void).null).call(factor, units)
 end
-fun glPolygonOffsetxOES(factor : Int32, units : Int32) : Void
+fun glPolygonOffsetxOES(factor : Int32, units : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(1761, "glPolygonOffsetxOES"), Pointer(Void).null).call(factor, units)
 end
-fun glPopDebugGroup : Void
+fun glPopDebugGroup
   Proc(Nil).new(GL::Loader.command(1762, "glPopDebugGroup"), Pointer(Void).null).call
 end
-fun glPopDebugGroupKHR : Void
+fun glPopDebugGroupKHR
   Proc(Nil).new(GL::Loader.command(1763, "glPopDebugGroupKHR"), Pointer(Void).null).call
 end
-fun glPopGroupMarkerEXT : Void
+fun glPopGroupMarkerEXT
   Proc(Nil).new(GL::Loader.command(1764, "glPopGroupMarkerEXT"), Pointer(Void).null).call
 end
-fun glPresentFrameDualFillNV(video_slot : UInt32, min_present_time : UInt64, begin_present_time_id : UInt32, present_duration_id : UInt32, type_ : UInt32, target0 : UInt32, fill0 : UInt32, target1 : UInt32, fill1 : UInt32, target2 : UInt32, fill2 : UInt32, target3 : UInt32, fill3 : UInt32) : Void
+fun glPresentFrameDualFillNV(video_slot : UInt32, min_present_time : UInt64, begin_present_time_id : UInt32, present_duration_id : UInt32, type_ : UInt32, target0 : UInt32, fill0 : UInt32, target1 : UInt32, fill1 : UInt32, target2 : UInt32, fill2 : UInt32, target3 : UInt32, fill3 : UInt32)
   Proc(UInt32, UInt64, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1765, "glPresentFrameDualFillNV"), Pointer(Void).null).call(video_slot, min_present_time, begin_present_time_id, present_duration_id, type_, target0, fill0, target1, fill1, target2, fill2, target3, fill3)
 end
-fun glPresentFrameKeyedNV(video_slot : UInt32, min_present_time : UInt64, begin_present_time_id : UInt32, present_duration_id : UInt32, type_ : UInt32, target0 : UInt32, fill0 : UInt32, key0 : UInt32, target1 : UInt32, fill1 : UInt32, key1 : UInt32) : Void
+fun glPresentFrameKeyedNV(video_slot : UInt32, min_present_time : UInt64, begin_present_time_id : UInt32, present_duration_id : UInt32, type_ : UInt32, target0 : UInt32, fill0 : UInt32, key0 : UInt32, target1 : UInt32, fill1 : UInt32, key1 : UInt32)
   Proc(UInt32, UInt64, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1766, "glPresentFrameKeyedNV"), Pointer(Void).null).call(video_slot, min_present_time, begin_present_time_id, present_duration_id, type_, target0, fill0, key0, target1, fill1, key1)
 end
-fun glPrimitiveBoundingBox(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32) : Void
+fun glPrimitiveBoundingBox(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1767, "glPrimitiveBoundingBox"), Pointer(Void).null).call(min_x, min_y, min_z, min_w, max_x, max_y, max_z, max_w)
 end
-fun glPrimitiveBoundingBoxARB(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32) : Void
+fun glPrimitiveBoundingBoxARB(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1768, "glPrimitiveBoundingBoxARB"), Pointer(Void).null).call(min_x, min_y, min_z, min_w, max_x, max_y, max_z, max_w)
 end
-fun glPrimitiveBoundingBoxEXT(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32) : Void
+fun glPrimitiveBoundingBoxEXT(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1769, "glPrimitiveBoundingBoxEXT"), Pointer(Void).null).call(min_x, min_y, min_z, min_w, max_x, max_y, max_z, max_w)
 end
-fun glPrimitiveBoundingBoxOES(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32) : Void
+fun glPrimitiveBoundingBoxOES(min_x : Float32, min_y : Float32, min_z : Float32, min_w : Float32, max_x : Float32, max_y : Float32, max_z : Float32, max_w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1770, "glPrimitiveBoundingBoxOES"), Pointer(Void).null).call(min_x, min_y, min_z, min_w, max_x, max_y, max_z, max_w)
 end
-fun glPrimitiveRestartIndex(index : UInt32) : Void
+fun glPrimitiveRestartIndex(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1771, "glPrimitiveRestartIndex"), Pointer(Void).null).call(index)
 end
-fun glPrimitiveRestartIndexNV(index : UInt32) : Void
+fun glPrimitiveRestartIndexNV(index : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1772, "glPrimitiveRestartIndexNV"), Pointer(Void).null).call(index)
 end
-fun glPrimitiveRestartNV : Void
+fun glPrimitiveRestartNV
   Proc(Nil).new(GL::Loader.command(1773, "glPrimitiveRestartNV"), Pointer(Void).null).call
 end
-fun glPrioritizeTexturesEXT(n : Int32, textures : Pointer(UInt32), priorities : Pointer(Float32)) : Void
+fun glPrioritizeTexturesEXT(n : Int32, textures : Pointer(UInt32), priorities : Pointer(Float32))
   Proc(Int32, Pointer(UInt32), Pointer(Float32), Nil).new(GL::Loader.command(1774, "glPrioritizeTexturesEXT"), Pointer(Void).null).call(n, textures, priorities)
 end
-fun glPrioritizeTexturesxOES(n : Int32, textures : Pointer(UInt32), priorities : Pointer(Int32)) : Void
+fun glPrioritizeTexturesxOES(n : Int32, textures : Pointer(UInt32), priorities : Pointer(Int32))
   Proc(Int32, Pointer(UInt32), Pointer(Int32), Nil).new(GL::Loader.command(1775, "glPrioritizeTexturesxOES"), Pointer(Void).null).call(n, textures, priorities)
 end
-fun glProgramBinary(program : UInt32, binary_format : UInt32, binary : Pointer(Void), length : Int32) : Void
+fun glProgramBinary(program : UInt32, binary_format : UInt32, binary : Pointer(Void), length : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(1776, "glProgramBinary"), Pointer(Void).null).call(program, binary_format, binary, length)
 end
-fun glProgramBinaryOES(program : UInt32, binary_format : UInt32, binary : Pointer(Void), length : Int32) : Void
+fun glProgramBinaryOES(program : UInt32, binary_format : UInt32, binary : Pointer(Void), length : Int32)
   Proc(UInt32, UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(1777, "glProgramBinaryOES"), Pointer(Void).null).call(program, binary_format, binary, length)
 end
-fun glProgramBufferParametersIivNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glProgramBufferParametersIivNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1778, "glProgramBufferParametersIivNV"), Pointer(Void).null).call(target, binding_index, word_index, count, params)
 end
-fun glProgramBufferParametersIuivNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(UInt32)) : Void
+fun glProgramBufferParametersIuivNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1779, "glProgramBufferParametersIuivNV"), Pointer(Void).null).call(target, binding_index, word_index, count, params)
 end
-fun glProgramBufferParametersfvNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(Float32)) : Void
+fun glProgramBufferParametersfvNV(target : UInt32, binding_index : UInt32, word_index : UInt32, count : Int32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1780, "glProgramBufferParametersfvNV"), Pointer(Void).null).call(target, binding_index, word_index, count, params)
 end
-fun glProgramEnvParameter4dARB(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glProgramEnvParameter4dARB(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1781, "glProgramEnvParameter4dARB"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramEnvParameter4dvARB(target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glProgramEnvParameter4dvARB(target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1782, "glProgramEnvParameter4dvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramEnvParameter4fARB(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glProgramEnvParameter4fARB(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1783, "glProgramEnvParameter4fARB"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramEnvParameter4fvARB(target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glProgramEnvParameter4fvARB(target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1784, "glProgramEnvParameter4fvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramEnvParameterI4iNV(target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glProgramEnvParameterI4iNV(target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1785, "glProgramEnvParameterI4iNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramEnvParameterI4ivNV(target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glProgramEnvParameterI4ivNV(target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1786, "glProgramEnvParameterI4ivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramEnvParameterI4uiNV(target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32) : Void
+fun glProgramEnvParameterI4uiNV(target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1787, "glProgramEnvParameterI4uiNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramEnvParameterI4uivNV(target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glProgramEnvParameterI4uivNV(target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1788, "glProgramEnvParameterI4uivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramEnvParameters4fvEXT(target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32)) : Void
+fun glProgramEnvParameters4fvEXT(target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1789, "glProgramEnvParameters4fvEXT"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramEnvParametersI4ivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glProgramEnvParametersI4ivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1790, "glProgramEnvParametersI4ivNV"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramEnvParametersI4uivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32)) : Void
+fun glProgramEnvParametersI4uivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1791, "glProgramEnvParametersI4uivNV"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramLocalParameter4dARB(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glProgramLocalParameter4dARB(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1792, "glProgramLocalParameter4dARB"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramLocalParameter4dvARB(target : UInt32, index : UInt32, params : Pointer(Float64)) : Void
+fun glProgramLocalParameter4dvARB(target : UInt32, index : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1793, "glProgramLocalParameter4dvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramLocalParameter4fARB(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glProgramLocalParameter4fARB(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1794, "glProgramLocalParameter4fARB"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramLocalParameter4fvARB(target : UInt32, index : UInt32, params : Pointer(Float32)) : Void
+fun glProgramLocalParameter4fvARB(target : UInt32, index : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1795, "glProgramLocalParameter4fvARB"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramLocalParameterI4iNV(target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glProgramLocalParameterI4iNV(target : UInt32, index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1796, "glProgramLocalParameterI4iNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramLocalParameterI4ivNV(target : UInt32, index : UInt32, params : Pointer(Int32)) : Void
+fun glProgramLocalParameterI4ivNV(target : UInt32, index : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(1797, "glProgramLocalParameterI4ivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramLocalParameterI4uiNV(target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32) : Void
+fun glProgramLocalParameterI4uiNV(target : UInt32, index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1798, "glProgramLocalParameterI4uiNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramLocalParameterI4uivNV(target : UInt32, index : UInt32, params : Pointer(UInt32)) : Void
+fun glProgramLocalParameterI4uivNV(target : UInt32, index : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(1799, "glProgramLocalParameterI4uivNV"), Pointer(Void).null).call(target, index, params)
 end
-fun glProgramLocalParameters4fvEXT(target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32)) : Void
+fun glProgramLocalParameters4fvEXT(target : UInt32, index : UInt32, count : Int32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1800, "glProgramLocalParameters4fvEXT"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramLocalParametersI4ivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32)) : Void
+fun glProgramLocalParametersI4ivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1801, "glProgramLocalParametersI4ivNV"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramLocalParametersI4uivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32)) : Void
+fun glProgramLocalParametersI4uivNV(target : UInt32, index : UInt32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1802, "glProgramLocalParametersI4uivNV"), Pointer(Void).null).call(target, index, count, params)
 end
-fun glProgramNamedParameter4dNV(id : UInt32, len : Int32, name : Pointer(UInt8), x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glProgramNamedParameter4dNV(id : UInt32, len : Int32, name : Pointer(UInt8), x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Int32, Pointer(UInt8), Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1803, "glProgramNamedParameter4dNV"), Pointer(Void).null).call(id, len, name, x, y, z, w)
 end
-fun glProgramNamedParameter4dvNV(id : UInt32, len : Int32, name : Pointer(UInt8), v : Pointer(Float64)) : Void
+fun glProgramNamedParameter4dvNV(id : UInt32, len : Int32, name : Pointer(UInt8), v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(UInt8), Pointer(Float64), Nil).new(GL::Loader.command(1804, "glProgramNamedParameter4dvNV"), Pointer(Void).null).call(id, len, name, v)
 end
-fun glProgramNamedParameter4fNV(id : UInt32, len : Int32, name : Pointer(UInt8), x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glProgramNamedParameter4fNV(id : UInt32, len : Int32, name : Pointer(UInt8), x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, Int32, Pointer(UInt8), Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1805, "glProgramNamedParameter4fNV"), Pointer(Void).null).call(id, len, name, x, y, z, w)
 end
-fun glProgramNamedParameter4fvNV(id : UInt32, len : Int32, name : Pointer(UInt8), v : Pointer(Float32)) : Void
+fun glProgramNamedParameter4fvNV(id : UInt32, len : Int32, name : Pointer(UInt8), v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(1806, "glProgramNamedParameter4fvNV"), Pointer(Void).null).call(id, len, name, v)
 end
-fun glProgramParameter4dNV(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glProgramParameter4dNV(target : UInt32, index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1807, "glProgramParameter4dNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramParameter4dvNV(target : UInt32, index : UInt32, v : Pointer(Float64)) : Void
+fun glProgramParameter4dvNV(target : UInt32, index : UInt32, v : Pointer(Float64))
   Proc(UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(1808, "glProgramParameter4dvNV"), Pointer(Void).null).call(target, index, v)
 end
-fun glProgramParameter4fNV(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glProgramParameter4fNV(target : UInt32, index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1809, "glProgramParameter4fNV"), Pointer(Void).null).call(target, index, x, y, z, w)
 end
-fun glProgramParameter4fvNV(target : UInt32, index : UInt32, v : Pointer(Float32)) : Void
+fun glProgramParameter4fvNV(target : UInt32, index : UInt32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(1810, "glProgramParameter4fvNV"), Pointer(Void).null).call(target, index, v)
 end
-fun glProgramParameteri(program : UInt32, pname : UInt32, value : Int32) : Void
+fun glProgramParameteri(program : UInt32, pname : UInt32, value : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1811, "glProgramParameteri"), Pointer(Void).null).call(program, pname, value)
 end
-fun glProgramParameteriARB(program : UInt32, pname : UInt32, value : Int32) : Void
+fun glProgramParameteriARB(program : UInt32, pname : UInt32, value : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1812, "glProgramParameteriARB"), Pointer(Void).null).call(program, pname, value)
 end
-fun glProgramParameteriEXT(program : UInt32, pname : UInt32, value : Int32) : Void
+fun glProgramParameteriEXT(program : UInt32, pname : UInt32, value : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(1813, "glProgramParameteriEXT"), Pointer(Void).null).call(program, pname, value)
 end
-fun glProgramParameters4dvNV(target : UInt32, index : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glProgramParameters4dvNV(target : UInt32, index : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1814, "glProgramParameters4dvNV"), Pointer(Void).null).call(target, index, count, v)
 end
-fun glProgramParameters4fvNV(target : UInt32, index : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glProgramParameters4fvNV(target : UInt32, index : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1815, "glProgramParameters4fvNV"), Pointer(Void).null).call(target, index, count, v)
 end
-fun glProgramPathFragmentInputGenNV(program : UInt32, location : Int32, gen_mode : UInt32, components : Int32, coeffs : Pointer(Float32)) : Void
+fun glProgramPathFragmentInputGenNV(program : UInt32, location : Int32, gen_mode : UInt32, components : Int32, coeffs : Pointer(Float32))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1816, "glProgramPathFragmentInputGenNV"), Pointer(Void).null).call(program, location, gen_mode, components, coeffs)
 end
-fun glProgramStringARB(target : UInt32, format : UInt32, len : Int32, string : Pointer(Void)) : Void
+fun glProgramStringARB(target : UInt32, format : UInt32, len : Int32, string : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1817, "glProgramStringARB"), Pointer(Void).null).call(target, format, len, string)
 end
-fun glProgramSubroutineParametersuivNV(target : UInt32, count : Int32, params : Pointer(UInt32)) : Void
+fun glProgramSubroutineParametersuivNV(target : UInt32, count : Int32, params : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1818, "glProgramSubroutineParametersuivNV"), Pointer(Void).null).call(target, count, params)
 end
-fun glProgramUniform1d(program : UInt32, location : Int32, v0 : Float64) : Void
+fun glProgramUniform1d(program : UInt32, location : Int32, v0 : Float64)
   Proc(UInt32, Int32, Float64, Nil).new(GL::Loader.command(1819, "glProgramUniform1d"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1dEXT(program : UInt32, location : Int32, x : Float64) : Void
+fun glProgramUniform1dEXT(program : UInt32, location : Int32, x : Float64)
   Proc(UInt32, Int32, Float64, Nil).new(GL::Loader.command(1820, "glProgramUniform1dEXT"), Pointer(Void).null).call(program, location, x)
 end
-fun glProgramUniform1dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform1dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1821, "glProgramUniform1dv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform1dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1822, "glProgramUniform1dvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1f(program : UInt32, location : Int32, v0 : Float32) : Void
+fun glProgramUniform1f(program : UInt32, location : Int32, v0 : Float32)
   Proc(UInt32, Int32, Float32, Nil).new(GL::Loader.command(1823, "glProgramUniform1f"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1fEXT(program : UInt32, location : Int32, v0 : Float32) : Void
+fun glProgramUniform1fEXT(program : UInt32, location : Int32, v0 : Float32)
   Proc(UInt32, Int32, Float32, Nil).new(GL::Loader.command(1824, "glProgramUniform1fEXT"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform1fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1825, "glProgramUniform1fv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform1fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1826, "glProgramUniform1fvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1i(program : UInt32, location : Int32, v0 : Int32) : Void
+fun glProgramUniform1i(program : UInt32, location : Int32, v0 : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(1827, "glProgramUniform1i"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1i64ARB(program : UInt32, location : Int32, x : Int64) : Void
+fun glProgramUniform1i64ARB(program : UInt32, location : Int32, x : Int64)
   Proc(UInt32, Int32, Int64, Nil).new(GL::Loader.command(1828, "glProgramUniform1i64ARB"), Pointer(Void).null).call(program, location, x)
 end
-fun glProgramUniform1i64NV(program : UInt32, location : Int32, x : Int64) : Void
+fun glProgramUniform1i64NV(program : UInt32, location : Int32, x : Int64)
   Proc(UInt32, Int32, Int64, Nil).new(GL::Loader.command(1829, "glProgramUniform1i64NV"), Pointer(Void).null).call(program, location, x)
 end
-fun glProgramUniform1i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform1i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1830, "glProgramUniform1i64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform1i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1831, "glProgramUniform1i64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1iEXT(program : UInt32, location : Int32, v0 : Int32) : Void
+fun glProgramUniform1iEXT(program : UInt32, location : Int32, v0 : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(1832, "glProgramUniform1iEXT"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform1iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1833, "glProgramUniform1iv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform1ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1834, "glProgramUniform1ivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1ui(program : UInt32, location : Int32, v0 : UInt32) : Void
+fun glProgramUniform1ui(program : UInt32, location : Int32, v0 : UInt32)
   Proc(UInt32, Int32, UInt32, Nil).new(GL::Loader.command(1835, "glProgramUniform1ui"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1ui64ARB(program : UInt32, location : Int32, x : UInt64) : Void
+fun glProgramUniform1ui64ARB(program : UInt32, location : Int32, x : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1836, "glProgramUniform1ui64ARB"), Pointer(Void).null).call(program, location, x)
 end
-fun glProgramUniform1ui64NV(program : UInt32, location : Int32, x : UInt64) : Void
+fun glProgramUniform1ui64NV(program : UInt32, location : Int32, x : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1837, "glProgramUniform1ui64NV"), Pointer(Void).null).call(program, location, x)
 end
-fun glProgramUniform1ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform1ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1838, "glProgramUniform1ui64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform1ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1839, "glProgramUniform1ui64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1uiEXT(program : UInt32, location : Int32, v0 : UInt32) : Void
+fun glProgramUniform1uiEXT(program : UInt32, location : Int32, v0 : UInt32)
   Proc(UInt32, Int32, UInt32, Nil).new(GL::Loader.command(1840, "glProgramUniform1uiEXT"), Pointer(Void).null).call(program, location, v0)
 end
-fun glProgramUniform1uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform1uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1841, "glProgramUniform1uiv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform1uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform1uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1842, "glProgramUniform1uivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64) : Void
+fun glProgramUniform2d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64)
   Proc(UInt32, Int32, Float64, Float64, Nil).new(GL::Loader.command(1843, "glProgramUniform2d"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2dEXT(program : UInt32, location : Int32, x : Float64, y : Float64) : Void
+fun glProgramUniform2dEXT(program : UInt32, location : Int32, x : Float64, y : Float64)
   Proc(UInt32, Int32, Float64, Float64, Nil).new(GL::Loader.command(1844, "glProgramUniform2dEXT"), Pointer(Void).null).call(program, location, x, y)
 end
-fun glProgramUniform2dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform2dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1845, "glProgramUniform2dv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform2dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1846, "glProgramUniform2dvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32) : Void
+fun glProgramUniform2f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Nil).new(GL::Loader.command(1847, "glProgramUniform2f"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32) : Void
+fun glProgramUniform2fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Nil).new(GL::Loader.command(1848, "glProgramUniform2fEXT"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform2fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1849, "glProgramUniform2fv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform2fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1850, "glProgramUniform2fvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32) : Void
+fun glProgramUniform2i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1851, "glProgramUniform2i"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64) : Void
+fun glProgramUniform2i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64)
   Proc(UInt32, Int32, Int64, Int64, Nil).new(GL::Loader.command(1852, "glProgramUniform2i64ARB"), Pointer(Void).null).call(program, location, x, y)
 end
-fun glProgramUniform2i64NV(program : UInt32, location : Int32, x : Int64, y : Int64) : Void
+fun glProgramUniform2i64NV(program : UInt32, location : Int32, x : Int64, y : Int64)
   Proc(UInt32, Int32, Int64, Int64, Nil).new(GL::Loader.command(1853, "glProgramUniform2i64NV"), Pointer(Void).null).call(program, location, x, y)
 end
-fun glProgramUniform2i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform2i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1854, "glProgramUniform2i64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform2i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1855, "glProgramUniform2i64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32) : Void
+fun glProgramUniform2iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1856, "glProgramUniform2iEXT"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform2iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1857, "glProgramUniform2iv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform2ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1858, "glProgramUniform2ivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32) : Void
+fun glProgramUniform2ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(1859, "glProgramUniform2ui"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64) : Void
+fun glProgramUniform2ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, Nil).new(GL::Loader.command(1860, "glProgramUniform2ui64ARB"), Pointer(Void).null).call(program, location, x, y)
 end
-fun glProgramUniform2ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64) : Void
+fun glProgramUniform2ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, Nil).new(GL::Loader.command(1861, "glProgramUniform2ui64NV"), Pointer(Void).null).call(program, location, x, y)
 end
-fun glProgramUniform2ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform2ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1862, "glProgramUniform2ui64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform2ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1863, "glProgramUniform2ui64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32) : Void
+fun glProgramUniform2uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(1864, "glProgramUniform2uiEXT"), Pointer(Void).null).call(program, location, v0, v1)
 end
-fun glProgramUniform2uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform2uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1865, "glProgramUniform2uiv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform2uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform2uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1866, "glProgramUniform2uivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64, v2 : Float64) : Void
+fun glProgramUniform3d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64, v2 : Float64)
   Proc(UInt32, Int32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1867, "glProgramUniform3d"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3dEXT(program : UInt32, location : Int32, x : Float64, y : Float64, z : Float64) : Void
+fun glProgramUniform3dEXT(program : UInt32, location : Int32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Int32, Float64, Float64, Float64, Nil).new(GL::Loader.command(1868, "glProgramUniform3dEXT"), Pointer(Void).null).call(program, location, x, y, z)
 end
-fun glProgramUniform3dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform3dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1869, "glProgramUniform3dv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform3dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1870, "glProgramUniform3dvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32) : Void
+fun glProgramUniform3f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1871, "glProgramUniform3f"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32) : Void
+fun glProgramUniform3fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1872, "glProgramUniform3fEXT"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform3fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1873, "glProgramUniform3fv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform3fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1874, "glProgramUniform3fvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32) : Void
+fun glProgramUniform3i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1875, "glProgramUniform3i"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64) : Void
+fun glProgramUniform3i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64)
   Proc(UInt32, Int32, Int64, Int64, Int64, Nil).new(GL::Loader.command(1876, "glProgramUniform3i64ARB"), Pointer(Void).null).call(program, location, x, y, z)
 end
-fun glProgramUniform3i64NV(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64) : Void
+fun glProgramUniform3i64NV(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64)
   Proc(UInt32, Int32, Int64, Int64, Int64, Nil).new(GL::Loader.command(1877, "glProgramUniform3i64NV"), Pointer(Void).null).call(program, location, x, y, z)
 end
-fun glProgramUniform3i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform3i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1878, "glProgramUniform3i64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform3i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1879, "glProgramUniform3i64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32) : Void
+fun glProgramUniform3iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1880, "glProgramUniform3iEXT"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform3iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1881, "glProgramUniform3iv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform3ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1882, "glProgramUniform3ivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32) : Void
+fun glProgramUniform3ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1883, "glProgramUniform3ui"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64) : Void
+fun glProgramUniform3ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(1884, "glProgramUniform3ui64ARB"), Pointer(Void).null).call(program, location, x, y, z)
 end
-fun glProgramUniform3ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64) : Void
+fun glProgramUniform3ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(1885, "glProgramUniform3ui64NV"), Pointer(Void).null).call(program, location, x, y, z)
 end
-fun glProgramUniform3ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform3ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1886, "glProgramUniform3ui64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform3ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1887, "glProgramUniform3ui64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32) : Void
+fun glProgramUniform3uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1888, "glProgramUniform3uiEXT"), Pointer(Void).null).call(program, location, v0, v1, v2)
 end
-fun glProgramUniform3uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform3uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1889, "glProgramUniform3uiv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform3uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform3uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1890, "glProgramUniform3uivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64, v2 : Float64, v3 : Float64) : Void
+fun glProgramUniform4d(program : UInt32, location : Int32, v0 : Float64, v1 : Float64, v2 : Float64, v3 : Float64)
   Proc(UInt32, Int32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1891, "glProgramUniform4d"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4dEXT(program : UInt32, location : Int32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glProgramUniform4dEXT(program : UInt32, location : Int32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Int32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(1892, "glProgramUniform4dEXT"), Pointer(Void).null).call(program, location, x, y, z, w)
 end
-fun glProgramUniform4dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform4dv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1893, "glProgramUniform4dv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glProgramUniform4dvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(1894, "glProgramUniform4dvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32) : Void
+fun glProgramUniform4f(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1895, "glProgramUniform4f"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32) : Void
+fun glProgramUniform4fEXT(program : UInt32, location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32)
   Proc(UInt32, Int32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(1896, "glProgramUniform4fEXT"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform4fv(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1897, "glProgramUniform4fv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glProgramUniform4fvEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(1898, "glProgramUniform4fvEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32) : Void
+fun glProgramUniform4i(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1899, "glProgramUniform4i"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64, w : Int64) : Void
+fun glProgramUniform4i64ARB(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64, w : Int64)
   Proc(UInt32, Int32, Int64, Int64, Int64, Int64, Nil).new(GL::Loader.command(1900, "glProgramUniform4i64ARB"), Pointer(Void).null).call(program, location, x, y, z, w)
 end
-fun glProgramUniform4i64NV(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64, w : Int64) : Void
+fun glProgramUniform4i64NV(program : UInt32, location : Int32, x : Int64, y : Int64, z : Int64, w : Int64)
   Proc(UInt32, Int32, Int64, Int64, Int64, Int64, Nil).new(GL::Loader.command(1901, "glProgramUniform4i64NV"), Pointer(Void).null).call(program, location, x, y, z, w)
 end
-fun glProgramUniform4i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform4i64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1902, "glProgramUniform4i64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glProgramUniform4i64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(Int64))
   Proc(UInt32, Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(1903, "glProgramUniform4i64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32) : Void
+fun glProgramUniform4iEXT(program : UInt32, location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1904, "glProgramUniform4iEXT"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform4iv(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1905, "glProgramUniform4iv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glProgramUniform4ivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(Int32))
   Proc(UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(1906, "glProgramUniform4ivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32) : Void
+fun glProgramUniform4ui(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1907, "glProgramUniform4ui"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64) : Void
+fun glProgramUniform4ui64ARB(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(1908, "glProgramUniform4ui64ARB"), Pointer(Void).null).call(program, location, x, y, z, w)
 end
-fun glProgramUniform4ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64) : Void
+fun glProgramUniform4ui64NV(program : UInt32, location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64)
   Proc(UInt32, Int32, UInt64, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(1909, "glProgramUniform4ui64NV"), Pointer(Void).null).call(program, location, x, y, z, w)
 end
-fun glProgramUniform4ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform4ui64vARB(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1910, "glProgramUniform4ui64vARB"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniform4ui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1911, "glProgramUniform4ui64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32) : Void
+fun glProgramUniform4uiEXT(program : UInt32, location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1912, "glProgramUniform4uiEXT"), Pointer(Void).null).call(program, location, v0, v1, v2, v3)
 end
-fun glProgramUniform4uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform4uiv(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1913, "glProgramUniform4uiv"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniform4uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glProgramUniform4uivEXT(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(UInt32, Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(1914, "glProgramUniform4uivEXT"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramUniformHandleui64ARB(program : UInt32, location : Int32, value : UInt64) : Void
+fun glProgramUniformHandleui64ARB(program : UInt32, location : Int32, value : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1915, "glProgramUniformHandleui64ARB"), Pointer(Void).null).call(program, location, value)
 end
-fun glProgramUniformHandleui64IMG(program : UInt32, location : Int32, value : UInt64) : Void
+fun glProgramUniformHandleui64IMG(program : UInt32, location : Int32, value : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1916, "glProgramUniformHandleui64IMG"), Pointer(Void).null).call(program, location, value)
 end
-fun glProgramUniformHandleui64NV(program : UInt32, location : Int32, value : UInt64) : Void
+fun glProgramUniformHandleui64NV(program : UInt32, location : Int32, value : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1917, "glProgramUniformHandleui64NV"), Pointer(Void).null).call(program, location, value)
 end
-fun glProgramUniformHandleui64vARB(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64)) : Void
+fun glProgramUniformHandleui64vARB(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1918, "glProgramUniformHandleui64vARB"), Pointer(Void).null).call(program, location, count, values)
 end
-fun glProgramUniformHandleui64vIMG(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64)) : Void
+fun glProgramUniformHandleui64vIMG(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1919, "glProgramUniformHandleui64vIMG"), Pointer(Void).null).call(program, location, count, values)
 end
-fun glProgramUniformHandleui64vNV(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64)) : Void
+fun glProgramUniformHandleui64vNV(program : UInt32, location : Int32, count : Int32, values : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1920, "glProgramUniformHandleui64vNV"), Pointer(Void).null).call(program, location, count, values)
 end
-fun glProgramUniformMatrix2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1921, "glProgramUniformMatrix2dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1922, "glProgramUniformMatrix2dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1923, "glProgramUniformMatrix2fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1924, "glProgramUniformMatrix2fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2x3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1925, "glProgramUniformMatrix2x3dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2x3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1926, "glProgramUniformMatrix2x3dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2x3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1927, "glProgramUniformMatrix2x3fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2x3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1928, "glProgramUniformMatrix2x3fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2x4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1929, "glProgramUniformMatrix2x4dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix2x4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1930, "glProgramUniformMatrix2x4dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2x4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1931, "glProgramUniformMatrix2x4fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix2x4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix2x4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1932, "glProgramUniformMatrix2x4fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1933, "glProgramUniformMatrix3dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1934, "glProgramUniformMatrix3dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1935, "glProgramUniformMatrix3fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1936, "glProgramUniformMatrix3fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3x2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1937, "glProgramUniformMatrix3x2dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3x2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1938, "glProgramUniformMatrix3x2dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3x2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1939, "glProgramUniformMatrix3x2fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3x2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1940, "glProgramUniformMatrix3x2fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3x4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1941, "glProgramUniformMatrix3x4dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix3x4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1942, "glProgramUniformMatrix3x4dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3x4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1943, "glProgramUniformMatrix3x4fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix3x4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix3x4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1944, "glProgramUniformMatrix3x4fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1945, "glProgramUniformMatrix4dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1946, "glProgramUniformMatrix4dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1947, "glProgramUniformMatrix4fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1948, "glProgramUniformMatrix4fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4x2dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1949, "glProgramUniformMatrix4x2dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4x2dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1950, "glProgramUniformMatrix4x2dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4x2fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1951, "glProgramUniformMatrix4x2fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4x2fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1952, "glProgramUniformMatrix4x2fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4x3dv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1953, "glProgramUniformMatrix4x3dv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glProgramUniformMatrix4x3dvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(1954, "glProgramUniformMatrix4x3dvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4x3fv(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1955, "glProgramUniformMatrix4x3fv"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformMatrix4x3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glProgramUniformMatrix4x3fvEXT(program : UInt32, location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(UInt32, Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(1956, "glProgramUniformMatrix4x3fvEXT"), Pointer(Void).null).call(program, location, count, transpose, value)
 end
-fun glProgramUniformui64NV(program : UInt32, location : Int32, value : UInt64) : Void
+fun glProgramUniformui64NV(program : UInt32, location : Int32, value : UInt64)
   Proc(UInt32, Int32, UInt64, Nil).new(GL::Loader.command(1957, "glProgramUniformui64NV"), Pointer(Void).null).call(program, location, value)
 end
-fun glProgramUniformui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glProgramUniformui64vNV(program : UInt32, location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(UInt32, Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(1958, "glProgramUniformui64vNV"), Pointer(Void).null).call(program, location, count, value)
 end
-fun glProgramVertexLimitNV(target : UInt32, limit : Int32) : Void
+fun glProgramVertexLimitNV(target : UInt32, limit : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1959, "glProgramVertexLimitNV"), Pointer(Void).null).call(target, limit)
 end
-fun glProvokingVertex(mode : UInt32) : Void
+fun glProvokingVertex(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1960, "glProvokingVertex"), Pointer(Void).null).call(mode)
 end
-fun glProvokingVertexEXT(mode : UInt32) : Void
+fun glProvokingVertexEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1961, "glProvokingVertexEXT"), Pointer(Void).null).call(mode)
 end
-fun glPushClientAttribDefaultEXT(mask : UInt32) : Void
+fun glPushClientAttribDefaultEXT(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1962, "glPushClientAttribDefaultEXT"), Pointer(Void).null).call(mask)
 end
-fun glPushDebugGroup(source : UInt32, id : UInt32, length : Int32, message : Pointer(UInt8)) : Void
+fun glPushDebugGroup(source : UInt32, id : UInt32, length : Int32, message : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1963, "glPushDebugGroup"), Pointer(Void).null).call(source, id, length, message)
 end
-fun glPushDebugGroupKHR(source : UInt32, id : UInt32, length : Int32, message : Pointer(UInt8)) : Void
+fun glPushDebugGroupKHR(source : UInt32, id : UInt32, length : Int32, message : Pointer(UInt8))
   Proc(UInt32, UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1964, "glPushDebugGroupKHR"), Pointer(Void).null).call(source, id, length, message)
 end
-fun glPushGroupMarkerEXT(length : Int32, marker : Pointer(UInt8)) : Void
+fun glPushGroupMarkerEXT(length : Int32, marker : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1965, "glPushGroupMarkerEXT"), Pointer(Void).null).call(length, marker)
 end
-fun glQueryCounter(id : UInt32, target : UInt32) : Void
+fun glQueryCounter(id : UInt32, target : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1966, "glQueryCounter"), Pointer(Void).null).call(id, target)
 end
-fun glQueryCounterEXT(id : UInt32, target : UInt32) : Void
+fun glQueryCounterEXT(id : UInt32, target : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(1967, "glQueryCounterEXT"), Pointer(Void).null).call(id, target)
 end
 fun glQueryMatrixxOES(mantissa : Pointer(Int32), exponent : Pointer(Int32)) : UInt32
   Proc(Pointer(Int32), Pointer(Int32), UInt32).new(GL::Loader.command(1968, "glQueryMatrixxOES"), Pointer(Void).null).call(mantissa, exponent)
 end
-fun glQueryObjectParameteruiAMD(target : UInt32, id : UInt32, pname : UInt32, param : UInt32) : Void
+fun glQueryObjectParameteruiAMD(target : UInt32, id : UInt32, pname : UInt32, param : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(1969, "glQueryObjectParameteruiAMD"), Pointer(Void).null).call(target, id, pname, param)
 end
 fun glQueryResourceNV(query_type : UInt32, tag_id : Int32, count : UInt32, buffer : Pointer(Int32)) : Int32
   Proc(UInt32, Int32, UInt32, Pointer(Int32), Int32).new(GL::Loader.command(1970, "glQueryResourceNV"), Pointer(Void).null).call(query_type, tag_id, count, buffer)
 end
-fun glQueryResourceTagNV(tag_id : Int32, tag_string : Pointer(UInt8)) : Void
+fun glQueryResourceTagNV(tag_id : Int32, tag_string : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(1971, "glQueryResourceTagNV"), Pointer(Void).null).call(tag_id, tag_string)
 end
-fun glRasterPos2xOES(x : Int32, y : Int32) : Void
+fun glRasterPos2xOES(x : Int32, y : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(1972, "glRasterPos2xOES"), Pointer(Void).null).call(x, y)
 end
-fun glRasterPos2xvOES(coords : Pointer(Int32)) : Void
+fun glRasterPos2xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1973, "glRasterPos2xvOES"), Pointer(Void).null).call(coords)
 end
-fun glRasterPos3xOES(x : Int32, y : Int32, z : Int32) : Void
+fun glRasterPos3xOES(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(1974, "glRasterPos3xOES"), Pointer(Void).null).call(x, y, z)
 end
-fun glRasterPos3xvOES(coords : Pointer(Int32)) : Void
+fun glRasterPos3xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1975, "glRasterPos3xvOES"), Pointer(Void).null).call(coords)
 end
-fun glRasterPos4xOES(x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glRasterPos4xOES(x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1976, "glRasterPos4xOES"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glRasterPos4xvOES(coords : Pointer(Int32)) : Void
+fun glRasterPos4xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(1977, "glRasterPos4xvOES"), Pointer(Void).null).call(coords)
 end
-fun glRasterSamplesEXT(samples : UInt32, fixedsamplelocations : UInt8) : Void
+fun glRasterSamplesEXT(samples : UInt32, fixedsamplelocations : UInt8)
   Proc(UInt32, UInt8, Nil).new(GL::Loader.command(1978, "glRasterSamplesEXT"), Pointer(Void).null).call(samples, fixedsamplelocations)
 end
-fun glReadBufferIndexedEXT(src : UInt32, index : Int32) : Void
+fun glReadBufferIndexedEXT(src : UInt32, index : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(1979, "glReadBufferIndexedEXT"), Pointer(Void).null).call(src, index)
 end
-fun glReadBufferNV(mode : UInt32) : Void
+fun glReadBufferNV(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1980, "glReadBufferNV"), Pointer(Void).null).call(mode)
 end
-fun glReadInstrumentsSGIX(marker : Int32) : Void
+fun glReadInstrumentsSGIX(marker : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(1981, "glReadInstrumentsSGIX"), Pointer(Void).null).call(marker)
 end
-fun glReadnPixels(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void)) : Void
+fun glReadnPixels(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void))
   Proc(Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1982, "glReadnPixels"), Pointer(Void).null).call(x, y, width, height, format, type_, buf_size, data)
 end
-fun glReadnPixelsARB(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void)) : Void
+fun glReadnPixelsARB(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void))
   Proc(Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1983, "glReadnPixelsARB"), Pointer(Void).null).call(x, y, width, height, format, type_, buf_size, data)
 end
-fun glReadnPixelsEXT(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void)) : Void
+fun glReadnPixelsEXT(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void))
   Proc(Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1984, "glReadnPixelsEXT"), Pointer(Void).null).call(x, y, width, height, format, type_, buf_size, data)
 end
-fun glReadnPixelsKHR(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void)) : Void
+fun glReadnPixelsKHR(x : Int32, y : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, buf_size : Int32, data : Pointer(Void))
   Proc(Int32, Int32, Int32, Int32, UInt32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(1985, "glReadnPixelsKHR"), Pointer(Void).null).call(x, y, width, height, format, type_, buf_size, data)
 end
 fun glReleaseKeyedMutexWin32EXT(memory : UInt32, key : UInt64) : UInt8
   Proc(UInt32, UInt64, UInt8).new(GL::Loader.command(1986, "glReleaseKeyedMutexWin32EXT"), Pointer(Void).null).call(memory, key)
 end
-fun glRectxOES(x1 : Int32, y1 : Int32, x2 : Int32, y2 : Int32) : Void
+fun glRectxOES(x1 : Int32, y1 : Int32, x2 : Int32, y2 : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(1987, "glRectxOES"), Pointer(Void).null).call(x1, y1, x2, y2)
 end
-fun glRectxvOES(v1 : Pointer(Int32), v2 : Pointer(Int32)) : Void
+fun glRectxvOES(v1 : Pointer(Int32), v2 : Pointer(Int32))
   Proc(Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(1988, "glRectxvOES"), Pointer(Void).null).call(v1, v2)
 end
-fun glReferencePlaneSGIX(equation : Pointer(Float64)) : Void
+fun glReferencePlaneSGIX(equation : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(1989, "glReferencePlaneSGIX"), Pointer(Void).null).call(equation)
 end
 fun glReleaseClientPointerRangeMESA(flags : UInt32, size : Pointer(LibGL::IntPtr)) : Pointer(Void)
   Proc(UInt32, Pointer(LibGL::IntPtr), Pointer(Void)).new(GL::Loader.command(1990, "glReleaseClientPointerRangeMESA"), Pointer(Void).null).call(flags, size)
 end
-fun glReleaseShaderCompiler : Void
+fun glReleaseShaderCompiler
   Proc(Nil).new(GL::Loader.command(1991, "glReleaseShaderCompiler"), Pointer(Void).null).call
 end
-fun glRenderGpuMaskNV(mask : UInt32) : Void
+fun glRenderGpuMaskNV(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(1992, "glRenderGpuMaskNV"), Pointer(Void).null).call(mask)
 end
-fun glRenderbufferStorage(target : UInt32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorage(target : UInt32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1993, "glRenderbufferStorage"), Pointer(Void).null).call(target, internalformat, width, height)
 end
-fun glRenderbufferStorageEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1994, "glRenderbufferStorageEXT"), Pointer(Void).null).call(target, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1995, "glRenderbufferStorageMultisample"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleANGLE(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleANGLE(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1996, "glRenderbufferStorageMultisampleANGLE"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleAPPLE(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleAPPLE(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1997, "glRenderbufferStorageMultisampleAPPLE"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleAdvancedAMD(target : UInt32, samples : Int32, storage_samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleAdvancedAMD(target : UInt32, samples : Int32, storage_samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1998, "glRenderbufferStorageMultisampleAdvancedAMD"), Pointer(Void).null).call(target, samples, storage_samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(1999, "glRenderbufferStorageMultisampleCoverageNV"), Pointer(Void).null).call(target, coverage_samples, color_samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleEXT(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleEXT(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2000, "glRenderbufferStorageMultisampleEXT"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleIMG(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleIMG(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2001, "glRenderbufferStorageMultisampleIMG"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageMultisampleNV(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageMultisampleNV(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2002, "glRenderbufferStorageMultisampleNV"), Pointer(Void).null).call(target, samples, internalformat, width, height)
 end
-fun glRenderbufferStorageOES(target : UInt32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glRenderbufferStorageOES(target : UInt32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2003, "glRenderbufferStorageOES"), Pointer(Void).null).call(target, internalformat, width, height)
 end
-fun glReplacementCodePointerSUN(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void))) : Void
+fun glReplacementCodePointerSUN(type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)))
   Proc(UInt32, Int32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(2004, "glReplacementCodePointerSUN"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glReplacementCodeubSUN(code : UInt8) : Void
+fun glReplacementCodeubSUN(code : UInt8)
   Proc(UInt8, Nil).new(GL::Loader.command(2005, "glReplacementCodeubSUN"), Pointer(Void).null).call(code)
 end
-fun glReplacementCodeubvSUN(code : Pointer(UInt8)) : Void
+fun glReplacementCodeubvSUN(code : Pointer(UInt8))
   Proc(Pointer(UInt8), Nil).new(GL::Loader.command(2006, "glReplacementCodeubvSUN"), Pointer(Void).null).call(code)
 end
-fun glReplacementCodeuiColor3fVertex3fSUN(rc : UInt32, r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiColor3fVertex3fSUN(rc : UInt32, r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2007, "glReplacementCodeuiColor3fVertex3fSUN"), Pointer(Void).null).call(rc, r, g, b, x, y, z)
 end
-fun glReplacementCodeuiColor3fVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiColor3fVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2008, "glReplacementCodeuiColor3fVertex3fvSUN"), Pointer(Void).null).call(rc, c, v)
 end
-fun glReplacementCodeuiColor4fNormal3fVertex3fSUN(rc : UInt32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiColor4fNormal3fVertex3fSUN(rc : UInt32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2009, "glReplacementCodeuiColor4fNormal3fVertex3fSUN"), Pointer(Void).null).call(rc, r, g, b, a, nx, ny, nz, x, y, z)
 end
-fun glReplacementCodeuiColor4fNormal3fVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiColor4fNormal3fVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2010, "glReplacementCodeuiColor4fNormal3fVertex3fvSUN"), Pointer(Void).null).call(rc, c, n, v)
 end
-fun glReplacementCodeuiColor4ubVertex3fSUN(rc : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiColor4ubVertex3fSUN(rc : UInt32, r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Float32, Float32, Float32, Nil).new(GL::Loader.command(2011, "glReplacementCodeuiColor4ubVertex3fSUN"), Pointer(Void).null).call(rc, r, g, b, a, x, y, z)
 end
-fun glReplacementCodeuiColor4ubVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(UInt8), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiColor4ubVertex3fvSUN(rc : Pointer(UInt32), c : Pointer(UInt8), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(2012, "glReplacementCodeuiColor4ubVertex3fvSUN"), Pointer(Void).null).call(rc, c, v)
 end
-fun glReplacementCodeuiNormal3fVertex3fSUN(rc : UInt32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiNormal3fVertex3fSUN(rc : UInt32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2013, "glReplacementCodeuiNormal3fVertex3fSUN"), Pointer(Void).null).call(rc, nx, ny, nz, x, y, z)
 end
-fun glReplacementCodeuiNormal3fVertex3fvSUN(rc : Pointer(UInt32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiNormal3fVertex3fvSUN(rc : Pointer(UInt32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2014, "glReplacementCodeuiNormal3fVertex3fvSUN"), Pointer(Void).null).call(rc, n, v)
 end
-fun glReplacementCodeuiSUN(code : UInt32) : Void
+fun glReplacementCodeuiSUN(code : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2015, "glReplacementCodeuiSUN"), Pointer(Void).null).call(code)
 end
-fun glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2016, "glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fSUN"), Pointer(Void).null).call(rc, s, t, r, g, b, a, nx, ny, nz, x, y, z)
 end
-fun glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2017, "glReplacementCodeuiTexCoord2fColor4fNormal3fVertex3fvSUN"), Pointer(Void).null).call(rc, tc, c, n, v)
 end
-fun glReplacementCodeuiTexCoord2fNormal3fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiTexCoord2fNormal3fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2018, "glReplacementCodeuiTexCoord2fNormal3fVertex3fSUN"), Pointer(Void).null).call(rc, s, t, nx, ny, nz, x, y, z)
 end
-fun glReplacementCodeuiTexCoord2fNormal3fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiTexCoord2fNormal3fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2019, "glReplacementCodeuiTexCoord2fNormal3fVertex3fvSUN"), Pointer(Void).null).call(rc, tc, n, v)
 end
-fun glReplacementCodeuiTexCoord2fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiTexCoord2fVertex3fSUN(rc : UInt32, s : Float32, t : Float32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2020, "glReplacementCodeuiTexCoord2fVertex3fSUN"), Pointer(Void).null).call(rc, s, t, x, y, z)
 end
-fun glReplacementCodeuiTexCoord2fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiTexCoord2fVertex3fvSUN(rc : Pointer(UInt32), tc : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2021, "glReplacementCodeuiTexCoord2fVertex3fvSUN"), Pointer(Void).null).call(rc, tc, v)
 end
-fun glReplacementCodeuiVertex3fSUN(rc : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glReplacementCodeuiVertex3fSUN(rc : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2022, "glReplacementCodeuiVertex3fSUN"), Pointer(Void).null).call(rc, x, y, z)
 end
-fun glReplacementCodeuiVertex3fvSUN(rc : Pointer(UInt32), v : Pointer(Float32)) : Void
+fun glReplacementCodeuiVertex3fvSUN(rc : Pointer(UInt32), v : Pointer(Float32))
   Proc(Pointer(UInt32), Pointer(Float32), Nil).new(GL::Loader.command(2023, "glReplacementCodeuiVertex3fvSUN"), Pointer(Void).null).call(rc, v)
 end
-fun glReplacementCodeuivSUN(code : Pointer(UInt32)) : Void
+fun glReplacementCodeuivSUN(code : Pointer(UInt32))
   Proc(Pointer(UInt32), Nil).new(GL::Loader.command(2024, "glReplacementCodeuivSUN"), Pointer(Void).null).call(code)
 end
-fun glReplacementCodeusSUN(code : UInt16) : Void
+fun glReplacementCodeusSUN(code : UInt16)
   Proc(UInt16, Nil).new(GL::Loader.command(2025, "glReplacementCodeusSUN"), Pointer(Void).null).call(code)
 end
-fun glReplacementCodeusvSUN(code : Pointer(UInt16)) : Void
+fun glReplacementCodeusvSUN(code : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2026, "glReplacementCodeusvSUN"), Pointer(Void).null).call(code)
 end
-fun glRequestResidentProgramsNV(n : Int32, programs : Pointer(UInt32)) : Void
+fun glRequestResidentProgramsNV(n : Int32, programs : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2027, "glRequestResidentProgramsNV"), Pointer(Void).null).call(n, programs)
 end
-fun glResetHistogram(target : UInt32) : Void
+fun glResetHistogram(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2028, "glResetHistogram"), Pointer(Void).null).call(target)
 end
-fun glResetHistogramEXT(target : UInt32) : Void
+fun glResetHistogramEXT(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2029, "glResetHistogramEXT"), Pointer(Void).null).call(target)
 end
-fun glResetMemoryObjectParameterNV(memory : UInt32, pname : UInt32) : Void
+fun glResetMemoryObjectParameterNV(memory : UInt32, pname : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2030, "glResetMemoryObjectParameterNV"), Pointer(Void).null).call(memory, pname)
 end
-fun glResetMinmax(target : UInt32) : Void
+fun glResetMinmax(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2031, "glResetMinmax"), Pointer(Void).null).call(target)
 end
-fun glResetMinmaxEXT(target : UInt32) : Void
+fun glResetMinmaxEXT(target : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2032, "glResetMinmaxEXT"), Pointer(Void).null).call(target)
 end
-fun glResizeBuffersMESA : Void
+fun glResizeBuffersMESA
   Proc(Nil).new(GL::Loader.command(2033, "glResizeBuffersMESA"), Pointer(Void).null).call
 end
-fun glResolveDepthValuesNV : Void
+fun glResolveDepthValuesNV
   Proc(Nil).new(GL::Loader.command(2034, "glResolveDepthValuesNV"), Pointer(Void).null).call
 end
-fun glResolveMultisampleFramebufferAPPLE : Void
+fun glResolveMultisampleFramebufferAPPLE
   Proc(Nil).new(GL::Loader.command(2035, "glResolveMultisampleFramebufferAPPLE"), Pointer(Void).null).call
 end
-fun glResumeTransformFeedback : Void
+fun glResumeTransformFeedback
   Proc(Nil).new(GL::Loader.command(2036, "glResumeTransformFeedback"), Pointer(Void).null).call
 end
-fun glResumeTransformFeedbackNV : Void
+fun glResumeTransformFeedbackNV
   Proc(Nil).new(GL::Loader.command(2037, "glResumeTransformFeedbackNV"), Pointer(Void).null).call
 end
-fun glRotatex(angle : Int32, x : Int32, y : Int32, z : Int32) : Void
+fun glRotatex(angle : Int32, x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2038, "glRotatex"), Pointer(Void).null).call(angle, x, y, z)
 end
-fun glRotatexOES(angle : Int32, x : Int32, y : Int32, z : Int32) : Void
+fun glRotatexOES(angle : Int32, x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2039, "glRotatexOES"), Pointer(Void).null).call(angle, x, y, z)
 end
-fun glSampleCoverage(value : Float32, invert : UInt8) : Void
+fun glSampleCoverage(value : Float32, invert : UInt8)
   Proc(Float32, UInt8, Nil).new(GL::Loader.command(2040, "glSampleCoverage"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleCoverageARB(value : Float32, invert : UInt8) : Void
+fun glSampleCoverageARB(value : Float32, invert : UInt8)
   Proc(Float32, UInt8, Nil).new(GL::Loader.command(2041, "glSampleCoverageARB"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleCoveragex(value : Int32, invert : UInt8) : Void
+fun glSampleCoveragex(value : Int32, invert : UInt8)
   Proc(Int32, UInt8, Nil).new(GL::Loader.command(2042, "glSampleCoveragex"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleCoveragexOES(value : Int32, invert : UInt8) : Void
+fun glSampleCoveragexOES(value : Int32, invert : UInt8)
   Proc(Int32, UInt8, Nil).new(GL::Loader.command(2043, "glSampleCoveragexOES"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleMapATI(dst : UInt32, interp : UInt32, swizzle : UInt32) : Void
+fun glSampleMapATI(dst : UInt32, interp : UInt32, swizzle : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2044, "glSampleMapATI"), Pointer(Void).null).call(dst, interp, swizzle)
 end
-fun glSampleMaskEXT(value : Float32, invert : UInt8) : Void
+fun glSampleMaskEXT(value : Float32, invert : UInt8)
   Proc(Float32, UInt8, Nil).new(GL::Loader.command(2045, "glSampleMaskEXT"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleMaskIndexedNV(index : UInt32, mask : UInt32) : Void
+fun glSampleMaskIndexedNV(index : UInt32, mask : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2046, "glSampleMaskIndexedNV"), Pointer(Void).null).call(index, mask)
 end
-fun glSampleMaskSGIS(value : Float32, invert : UInt8) : Void
+fun glSampleMaskSGIS(value : Float32, invert : UInt8)
   Proc(Float32, UInt8, Nil).new(GL::Loader.command(2047, "glSampleMaskSGIS"), Pointer(Void).null).call(value, invert)
 end
-fun glSampleMaski(mask_number : UInt32, mask : UInt32) : Void
+fun glSampleMaski(mask_number : UInt32, mask : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2048, "glSampleMaski"), Pointer(Void).null).call(mask_number, mask)
 end
-fun glSamplePatternEXT(pattern : UInt32) : Void
+fun glSamplePatternEXT(pattern : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2049, "glSamplePatternEXT"), Pointer(Void).null).call(pattern)
 end
-fun glSamplePatternSGIS(pattern : UInt32) : Void
+fun glSamplePatternSGIS(pattern : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2050, "glSamplePatternSGIS"), Pointer(Void).null).call(pattern)
 end
-fun glSamplerParameterIiv(sampler : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glSamplerParameterIiv(sampler : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2051, "glSamplerParameterIiv"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterIivEXT(sampler : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glSamplerParameterIivEXT(sampler : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2052, "glSamplerParameterIivEXT"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterIivOES(sampler : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glSamplerParameterIivOES(sampler : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2053, "glSamplerParameterIivOES"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterIuiv(sampler : UInt32, pname : UInt32, param : Pointer(UInt32)) : Void
+fun glSamplerParameterIuiv(sampler : UInt32, pname : UInt32, param : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2054, "glSamplerParameterIuiv"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterIuivEXT(sampler : UInt32, pname : UInt32, param : Pointer(UInt32)) : Void
+fun glSamplerParameterIuivEXT(sampler : UInt32, pname : UInt32, param : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2055, "glSamplerParameterIuivEXT"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterIuivOES(sampler : UInt32, pname : UInt32, param : Pointer(UInt32)) : Void
+fun glSamplerParameterIuivOES(sampler : UInt32, pname : UInt32, param : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2056, "glSamplerParameterIuivOES"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterf(sampler : UInt32, pname : UInt32, param : Float32) : Void
+fun glSamplerParameterf(sampler : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(2057, "glSamplerParameterf"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameterfv(sampler : UInt32, pname : UInt32, param : Pointer(Float32)) : Void
+fun glSamplerParameterfv(sampler : UInt32, pname : UInt32, param : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2058, "glSamplerParameterfv"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameteri(sampler : UInt32, pname : UInt32, param : Int32) : Void
+fun glSamplerParameteri(sampler : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2059, "glSamplerParameteri"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glSamplerParameteriv(sampler : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glSamplerParameteriv(sampler : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2060, "glSamplerParameteriv"), Pointer(Void).null).call(sampler, pname, param)
 end
-fun glScalex(x : Int32, y : Int32, z : Int32) : Void
+fun glScalex(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2061, "glScalex"), Pointer(Void).null).call(x, y, z)
 end
-fun glScalexOES(x : Int32, y : Int32, z : Int32) : Void
+fun glScalexOES(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2062, "glScalexOES"), Pointer(Void).null).call(x, y, z)
 end
-fun glScissorArrayv(first : UInt32, count : Int32, v : Pointer(Int32)) : Void
+fun glScissorArrayv(first : UInt32, count : Int32, v : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2063, "glScissorArrayv"), Pointer(Void).null).call(first, count, v)
 end
-fun glScissorArrayvNV(first : UInt32, count : Int32, v : Pointer(Int32)) : Void
+fun glScissorArrayvNV(first : UInt32, count : Int32, v : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2064, "glScissorArrayvNV"), Pointer(Void).null).call(first, count, v)
 end
-fun glScissorArrayvOES(first : UInt32, count : Int32, v : Pointer(Int32)) : Void
+fun glScissorArrayvOES(first : UInt32, count : Int32, v : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2065, "glScissorArrayvOES"), Pointer(Void).null).call(first, count, v)
 end
-fun glScissorExclusiveArrayvNV(first : UInt32, count : Int32, v : Pointer(Int32)) : Void
+fun glScissorExclusiveArrayvNV(first : UInt32, count : Int32, v : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2066, "glScissorExclusiveArrayvNV"), Pointer(Void).null).call(first, count, v)
 end
-fun glScissorExclusiveNV(x : Int32, y : Int32, width : Int32, height : Int32) : Void
+fun glScissorExclusiveNV(x : Int32, y : Int32, width : Int32, height : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2067, "glScissorExclusiveNV"), Pointer(Void).null).call(x, y, width, height)
 end
-fun glScissorIndexed(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32) : Void
+fun glScissorIndexed(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2068, "glScissorIndexed"), Pointer(Void).null).call(index, left, bottom, width, height)
 end
-fun glScissorIndexedNV(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32) : Void
+fun glScissorIndexedNV(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2069, "glScissorIndexedNV"), Pointer(Void).null).call(index, left, bottom, width, height)
 end
-fun glScissorIndexedOES(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32) : Void
+fun glScissorIndexedOES(index : UInt32, left : Int32, bottom : Int32, width : Int32, height : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2070, "glScissorIndexedOES"), Pointer(Void).null).call(index, left, bottom, width, height)
 end
-fun glScissorIndexedv(index : UInt32, v : Pointer(Int32)) : Void
+fun glScissorIndexedv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2071, "glScissorIndexedv"), Pointer(Void).null).call(index, v)
 end
-fun glScissorIndexedvNV(index : UInt32, v : Pointer(Int32)) : Void
+fun glScissorIndexedvNV(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2072, "glScissorIndexedvNV"), Pointer(Void).null).call(index, v)
 end
-fun glScissorIndexedvOES(index : UInt32, v : Pointer(Int32)) : Void
+fun glScissorIndexedvOES(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2073, "glScissorIndexedvOES"), Pointer(Void).null).call(index, v)
 end
-fun glSecondaryColor3b(red : Int8, green : Int8, blue : Int8) : Void
+fun glSecondaryColor3b(red : Int8, green : Int8, blue : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(2074, "glSecondaryColor3b"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3bEXT(red : Int8, green : Int8, blue : Int8) : Void
+fun glSecondaryColor3bEXT(red : Int8, green : Int8, blue : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(2075, "glSecondaryColor3bEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3bv(v : Pointer(Int8)) : Void
+fun glSecondaryColor3bv(v : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2076, "glSecondaryColor3bv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3bvEXT(v : Pointer(Int8)) : Void
+fun glSecondaryColor3bvEXT(v : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2077, "glSecondaryColor3bvEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3d(red : Float64, green : Float64, blue : Float64) : Void
+fun glSecondaryColor3d(red : Float64, green : Float64, blue : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2078, "glSecondaryColor3d"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3dEXT(red : Float64, green : Float64, blue : Float64) : Void
+fun glSecondaryColor3dEXT(red : Float64, green : Float64, blue : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2079, "glSecondaryColor3dEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3dv(v : Pointer(Float64)) : Void
+fun glSecondaryColor3dv(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2080, "glSecondaryColor3dv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3dvEXT(v : Pointer(Float64)) : Void
+fun glSecondaryColor3dvEXT(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2081, "glSecondaryColor3dvEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3f(red : Float32, green : Float32, blue : Float32) : Void
+fun glSecondaryColor3f(red : Float32, green : Float32, blue : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2082, "glSecondaryColor3f"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3fEXT(red : Float32, green : Float32, blue : Float32) : Void
+fun glSecondaryColor3fEXT(red : Float32, green : Float32, blue : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2083, "glSecondaryColor3fEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3fv(v : Pointer(Float32)) : Void
+fun glSecondaryColor3fv(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2084, "glSecondaryColor3fv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3fvEXT(v : Pointer(Float32)) : Void
+fun glSecondaryColor3fvEXT(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2085, "glSecondaryColor3fvEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3hNV(red : UInt16, green : UInt16, blue : UInt16) : Void
+fun glSecondaryColor3hNV(red : UInt16, green : UInt16, blue : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2086, "glSecondaryColor3hNV"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3hvNV(v : Pointer(UInt16)) : Void
+fun glSecondaryColor3hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2087, "glSecondaryColor3hvNV"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3i(red : Int32, green : Int32, blue : Int32) : Void
+fun glSecondaryColor3i(red : Int32, green : Int32, blue : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2088, "glSecondaryColor3i"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3iEXT(red : Int32, green : Int32, blue : Int32) : Void
+fun glSecondaryColor3iEXT(red : Int32, green : Int32, blue : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2089, "glSecondaryColor3iEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3iv(v : Pointer(Int32)) : Void
+fun glSecondaryColor3iv(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2090, "glSecondaryColor3iv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3ivEXT(v : Pointer(Int32)) : Void
+fun glSecondaryColor3ivEXT(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2091, "glSecondaryColor3ivEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3s(red : Int16, green : Int16, blue : Int16) : Void
+fun glSecondaryColor3s(red : Int16, green : Int16, blue : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2092, "glSecondaryColor3s"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3sEXT(red : Int16, green : Int16, blue : Int16) : Void
+fun glSecondaryColor3sEXT(red : Int16, green : Int16, blue : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2093, "glSecondaryColor3sEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3sv(v : Pointer(Int16)) : Void
+fun glSecondaryColor3sv(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2094, "glSecondaryColor3sv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3svEXT(v : Pointer(Int16)) : Void
+fun glSecondaryColor3svEXT(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2095, "glSecondaryColor3svEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3ub(red : UInt8, green : UInt8, blue : UInt8) : Void
+fun glSecondaryColor3ub(red : UInt8, green : UInt8, blue : UInt8)
   Proc(UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2096, "glSecondaryColor3ub"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3ubEXT(red : UInt8, green : UInt8, blue : UInt8) : Void
+fun glSecondaryColor3ubEXT(red : UInt8, green : UInt8, blue : UInt8)
   Proc(UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2097, "glSecondaryColor3ubEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3ubv(v : Pointer(UInt8)) : Void
+fun glSecondaryColor3ubv(v : Pointer(UInt8))
   Proc(Pointer(UInt8), Nil).new(GL::Loader.command(2098, "glSecondaryColor3ubv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3ubvEXT(v : Pointer(UInt8)) : Void
+fun glSecondaryColor3ubvEXT(v : Pointer(UInt8))
   Proc(Pointer(UInt8), Nil).new(GL::Loader.command(2099, "glSecondaryColor3ubvEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3ui(red : UInt32, green : UInt32, blue : UInt32) : Void
+fun glSecondaryColor3ui(red : UInt32, green : UInt32, blue : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2100, "glSecondaryColor3ui"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3uiEXT(red : UInt32, green : UInt32, blue : UInt32) : Void
+fun glSecondaryColor3uiEXT(red : UInt32, green : UInt32, blue : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2101, "glSecondaryColor3uiEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3uiv(v : Pointer(UInt32)) : Void
+fun glSecondaryColor3uiv(v : Pointer(UInt32))
   Proc(Pointer(UInt32), Nil).new(GL::Loader.command(2102, "glSecondaryColor3uiv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3uivEXT(v : Pointer(UInt32)) : Void
+fun glSecondaryColor3uivEXT(v : Pointer(UInt32))
   Proc(Pointer(UInt32), Nil).new(GL::Loader.command(2103, "glSecondaryColor3uivEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3us(red : UInt16, green : UInt16, blue : UInt16) : Void
+fun glSecondaryColor3us(red : UInt16, green : UInt16, blue : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2104, "glSecondaryColor3us"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3usEXT(red : UInt16, green : UInt16, blue : UInt16) : Void
+fun glSecondaryColor3usEXT(red : UInt16, green : UInt16, blue : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2105, "glSecondaryColor3usEXT"), Pointer(Void).null).call(red, green, blue)
 end
-fun glSecondaryColor3usv(v : Pointer(UInt16)) : Void
+fun glSecondaryColor3usv(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2106, "glSecondaryColor3usv"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColor3usvEXT(v : Pointer(UInt16)) : Void
+fun glSecondaryColor3usvEXT(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2107, "glSecondaryColor3usvEXT"), Pointer(Void).null).call(v)
 end
-fun glSecondaryColorFormatNV(size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glSecondaryColorFormatNV(size : Int32, type_ : UInt32, stride : Int32)
   Proc(Int32, UInt32, Int32, Nil).new(GL::Loader.command(2108, "glSecondaryColorFormatNV"), Pointer(Void).null).call(size, type_, stride)
 end
-fun glSecondaryColorP3ui(type_ : UInt32, color : UInt32) : Void
+fun glSecondaryColorP3ui(type_ : UInt32, color : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2109, "glSecondaryColorP3ui"), Pointer(Void).null).call(type_, color)
 end
-fun glSecondaryColorP3uiv(type_ : UInt32, color : Pointer(UInt32)) : Void
+fun glSecondaryColorP3uiv(type_ : UInt32, color : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2110, "glSecondaryColorP3uiv"), Pointer(Void).null).call(type_, color)
 end
-fun glSecondaryColorPointer(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glSecondaryColorPointer(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2111, "glSecondaryColorPointer"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glSecondaryColorPointerEXT(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glSecondaryColorPointerEXT(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2112, "glSecondaryColorPointerEXT"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glSecondaryColorPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glSecondaryColorPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(Int32, UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(2113, "glSecondaryColorPointerListIBM"), Pointer(Void).null).call(size, type_, stride, pointer, ptrstride)
 end
-fun glSelectPerfMonitorCountersAMD(monitor : UInt32, enable : UInt8, group : UInt32, num_counters : Int32, counter_list : Pointer(UInt32)) : Void
+fun glSelectPerfMonitorCountersAMD(monitor : UInt32, enable : UInt8, group : UInt32, num_counters : Int32, counter_list : Pointer(UInt32))
   Proc(UInt32, UInt8, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2114, "glSelectPerfMonitorCountersAMD"), Pointer(Void).null).call(monitor, enable, group, num_counters, counter_list)
 end
-fun glSemaphoreParameterivNV(semaphore : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glSemaphoreParameterivNV(semaphore : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2115, "glSemaphoreParameterivNV"), Pointer(Void).null).call(semaphore, pname, params)
 end
-fun glSemaphoreParameterui64vEXT(semaphore : UInt32, pname : UInt32, params : Pointer(UInt64)) : Void
+fun glSemaphoreParameterui64vEXT(semaphore : UInt32, pname : UInt32, params : Pointer(UInt64))
   Proc(UInt32, UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2116, "glSemaphoreParameterui64vEXT"), Pointer(Void).null).call(semaphore, pname, params)
 end
-fun glSeparableFilter2D(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void)) : Void
+fun glSeparableFilter2D(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(2117, "glSeparableFilter2D"), Pointer(Void).null).call(target, internalformat, width, height, format, type_, row, column)
 end
-fun glSeparableFilter2DEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void)) : Void
+fun glSeparableFilter2DEXT(target : UInt32, internalformat : UInt32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, row : Pointer(Void), column : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, UInt32, UInt32, Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(2118, "glSeparableFilter2DEXT"), Pointer(Void).null).call(target, internalformat, width, height, format, type_, row, column)
 end
-fun glSetFenceAPPLE(fence : UInt32) : Void
+fun glSetFenceAPPLE(fence : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2119, "glSetFenceAPPLE"), Pointer(Void).null).call(fence)
 end
-fun glSetFenceNV(fence : UInt32, condition : UInt32) : Void
+fun glSetFenceNV(fence : UInt32, condition : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2120, "glSetFenceNV"), Pointer(Void).null).call(fence, condition)
 end
-fun glSetFragmentShaderConstantATI(dst : UInt32, value : Pointer(Float32)) : Void
+fun glSetFragmentShaderConstantATI(dst : UInt32, value : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2121, "glSetFragmentShaderConstantATI"), Pointer(Void).null).call(dst, value)
 end
-fun glSetInvariantEXT(id : UInt32, type_ : UInt32, addr : Pointer(Void)) : Void
+fun glSetInvariantEXT(id : UInt32, type_ : UInt32, addr : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2122, "glSetInvariantEXT"), Pointer(Void).null).call(id, type_, addr)
 end
-fun glSetLocalConstantEXT(id : UInt32, type_ : UInt32, addr : Pointer(Void)) : Void
+fun glSetLocalConstantEXT(id : UInt32, type_ : UInt32, addr : Pointer(Void))
   Proc(UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2123, "glSetLocalConstantEXT"), Pointer(Void).null).call(id, type_, addr)
 end
-fun glSetMultisamplefvAMD(pname : UInt32, index : UInt32, val : Pointer(Float32)) : Void
+fun glSetMultisamplefvAMD(pname : UInt32, index : UInt32, val : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2124, "glSetMultisamplefvAMD"), Pointer(Void).null).call(pname, index, val)
 end
-fun glShaderBinary(count : Int32, shaders : Pointer(UInt32), binary_format : UInt32, binary : Pointer(Void), length : Int32) : Void
+fun glShaderBinary(count : Int32, shaders : Pointer(UInt32), binary_format : UInt32, binary : Pointer(Void), length : Int32)
   Proc(Int32, Pointer(UInt32), UInt32, Pointer(Void), Int32, Nil).new(GL::Loader.command(2125, "glShaderBinary"), Pointer(Void).null).call(count, shaders, binary_format, binary, length)
 end
-fun glShaderOp1EXT(op : UInt32, res : UInt32, arg1 : UInt32) : Void
+fun glShaderOp1EXT(op : UInt32, res : UInt32, arg1 : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2126, "glShaderOp1EXT"), Pointer(Void).null).call(op, res, arg1)
 end
-fun glShaderOp2EXT(op : UInt32, res : UInt32, arg1 : UInt32, arg2 : UInt32) : Void
+fun glShaderOp2EXT(op : UInt32, res : UInt32, arg1 : UInt32, arg2 : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2127, "glShaderOp2EXT"), Pointer(Void).null).call(op, res, arg1, arg2)
 end
-fun glShaderOp3EXT(op : UInt32, res : UInt32, arg1 : UInt32, arg2 : UInt32, arg3 : UInt32) : Void
+fun glShaderOp3EXT(op : UInt32, res : UInt32, arg1 : UInt32, arg2 : UInt32, arg3 : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2128, "glShaderOp3EXT"), Pointer(Void).null).call(op, res, arg1, arg2, arg3)
 end
-fun glShaderSource(shader : UInt32, count : Int32, string : Pointer(Pointer(UInt8)), length : Pointer(Int32)) : Void
+fun glShaderSource(shader : UInt32, count : Int32, string : Pointer(Pointer(UInt8)), length : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), Pointer(Int32), Nil).new(GL::Loader.command(2129, "glShaderSource"), Pointer(Void).null).call(shader, count, string, length)
 end
-fun glShaderSourceARB(shader_obj : LibGL::HandleARB, count : Int32, string : Pointer(Pointer(UInt8)), length : Pointer(Int32)) : Void
+fun glShaderSourceARB(shader_obj : LibGL::HandleARB, count : Int32, string : Pointer(Pointer(UInt8)), length : Pointer(Int32))
   Proc(LibGL::HandleARB, Int32, Pointer(Pointer(UInt8)), Pointer(Int32), Nil).new(GL::Loader.command(2130, "glShaderSourceARB"), Pointer(Void).null).call(shader_obj, count, string, length)
 end
-fun glShaderStorageBlockBinding(program : UInt32, storage_block_index : UInt32, storage_block_binding : UInt32) : Void
+fun glShaderStorageBlockBinding(program : UInt32, storage_block_index : UInt32, storage_block_binding : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2131, "glShaderStorageBlockBinding"), Pointer(Void).null).call(program, storage_block_index, storage_block_binding)
 end
-fun glShadingRateEXT(rate : UInt32) : Void
+fun glShadingRateEXT(rate : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2132, "glShadingRateEXT"), Pointer(Void).null).call(rate)
 end
-fun glShadingRateCombinerOpsEXT(combiner_op0 : UInt32, combiner_op1 : UInt32) : Void
+fun glShadingRateCombinerOpsEXT(combiner_op0 : UInt32, combiner_op1 : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2133, "glShadingRateCombinerOpsEXT"), Pointer(Void).null).call(combiner_op0, combiner_op1)
 end
-fun glShadingRateImageBarrierNV(synchronize : UInt8) : Void
+fun glShadingRateImageBarrierNV(synchronize : UInt8)
   Proc(UInt8, Nil).new(GL::Loader.command(2134, "glShadingRateImageBarrierNV"), Pointer(Void).null).call(synchronize)
 end
-fun glShadingRateQCOM(rate : UInt32) : Void
+fun glShadingRateQCOM(rate : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2135, "glShadingRateQCOM"), Pointer(Void).null).call(rate)
 end
-fun glShadingRateImagePaletteNV(viewport : UInt32, first : UInt32, count : Int32, rates : Pointer(UInt32)) : Void
+fun glShadingRateImagePaletteNV(viewport : UInt32, first : UInt32, count : Int32, rates : Pointer(UInt32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2136, "glShadingRateImagePaletteNV"), Pointer(Void).null).call(viewport, first, count, rates)
 end
-fun glShadingRateSampleOrderNV(order : UInt32) : Void
+fun glShadingRateSampleOrderNV(order : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2137, "glShadingRateSampleOrderNV"), Pointer(Void).null).call(order)
 end
-fun glShadingRateSampleOrderCustomNV(rate : UInt32, samples : UInt32, locations : Pointer(Int32)) : Void
+fun glShadingRateSampleOrderCustomNV(rate : UInt32, samples : UInt32, locations : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2138, "glShadingRateSampleOrderCustomNV"), Pointer(Void).null).call(rate, samples, locations)
 end
-fun glSharpenTexFuncSGIS(target : UInt32, n : Int32, points : Pointer(Float32)) : Void
+fun glSharpenTexFuncSGIS(target : UInt32, n : Int32, points : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2139, "glSharpenTexFuncSGIS"), Pointer(Void).null).call(target, n, points)
 end
-fun glSignalSemaphoreEXT(semaphore : UInt32, num_buffer_barriers : UInt32, buffers : Pointer(UInt32), num_texture_barriers : UInt32, textures : Pointer(UInt32), dst_layouts : Pointer(UInt32)) : Void
+fun glSignalSemaphoreEXT(semaphore : UInt32, num_buffer_barriers : UInt32, buffers : Pointer(UInt32), num_texture_barriers : UInt32, textures : Pointer(UInt32), dst_layouts : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), UInt32, Pointer(UInt32), Pointer(UInt32), Nil).new(GL::Loader.command(2140, "glSignalSemaphoreEXT"), Pointer(Void).null).call(semaphore, num_buffer_barriers, buffers, num_texture_barriers, textures, dst_layouts)
 end
-fun glSignalSemaphoreui64NVX(signal_gpu : UInt32, fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64)) : Void
+fun glSignalSemaphoreui64NVX(signal_gpu : UInt32, fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64))
   Proc(UInt32, Int32, Pointer(UInt32), Pointer(UInt64), Nil).new(GL::Loader.command(2141, "glSignalSemaphoreui64NVX"), Pointer(Void).null).call(signal_gpu, fence_object_count, semaphore_array, fence_value_array)
 end
-fun glSpecializeShader(shader : UInt32, p_entry_point : Pointer(UInt8), num_specialization_constants : UInt32, p_constant_index : Pointer(UInt32), p_constant_value : Pointer(UInt32)) : Void
+fun glSpecializeShader(shader : UInt32, p_entry_point : Pointer(UInt8), num_specialization_constants : UInt32, p_constant_index : Pointer(UInt32), p_constant_value : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt8), UInt32, Pointer(UInt32), Pointer(UInt32), Nil).new(GL::Loader.command(2142, "glSpecializeShader"), Pointer(Void).null).call(shader, p_entry_point, num_specialization_constants, p_constant_index, p_constant_value)
 end
-fun glSpecializeShaderARB(shader : UInt32, p_entry_point : Pointer(UInt8), num_specialization_constants : UInt32, p_constant_index : Pointer(UInt32), p_constant_value : Pointer(UInt32)) : Void
+fun glSpecializeShaderARB(shader : UInt32, p_entry_point : Pointer(UInt8), num_specialization_constants : UInt32, p_constant_index : Pointer(UInt32), p_constant_value : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt8), UInt32, Pointer(UInt32), Pointer(UInt32), Nil).new(GL::Loader.command(2143, "glSpecializeShaderARB"), Pointer(Void).null).call(shader, p_entry_point, num_specialization_constants, p_constant_index, p_constant_value)
 end
-fun glSpriteParameterfSGIX(pname : UInt32, param : Float32) : Void
+fun glSpriteParameterfSGIX(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2144, "glSpriteParameterfSGIX"), Pointer(Void).null).call(pname, param)
 end
-fun glSpriteParameterfvSGIX(pname : UInt32, params : Pointer(Float32)) : Void
+fun glSpriteParameterfvSGIX(pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2145, "glSpriteParameterfvSGIX"), Pointer(Void).null).call(pname, params)
 end
-fun glSpriteParameteriSGIX(pname : UInt32, param : Int32) : Void
+fun glSpriteParameteriSGIX(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2146, "glSpriteParameteriSGIX"), Pointer(Void).null).call(pname, param)
 end
-fun glSpriteParameterivSGIX(pname : UInt32, params : Pointer(Int32)) : Void
+fun glSpriteParameterivSGIX(pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2147, "glSpriteParameterivSGIX"), Pointer(Void).null).call(pname, params)
 end
-fun glStartInstrumentsSGIX : Void
+fun glStartInstrumentsSGIX
   Proc(Nil).new(GL::Loader.command(2148, "glStartInstrumentsSGIX"), Pointer(Void).null).call
 end
-fun glStartTilingQCOM(x : UInt32, y : UInt32, width : UInt32, height : UInt32, preserve_mask : UInt32) : Void
+fun glStartTilingQCOM(x : UInt32, y : UInt32, width : UInt32, height : UInt32, preserve_mask : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2149, "glStartTilingQCOM"), Pointer(Void).null).call(x, y, width, height, preserve_mask)
 end
-fun glStateCaptureNV(state : UInt32, mode : UInt32) : Void
+fun glStateCaptureNV(state : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2150, "glStateCaptureNV"), Pointer(Void).null).call(state, mode)
 end
-fun glStencilClearTagEXT(stencil_tag_bits : Int32, stencil_clear_tag : UInt32) : Void
+fun glStencilClearTagEXT(stencil_tag_bits : Int32, stencil_clear_tag : UInt32)
   Proc(Int32, UInt32, Nil).new(GL::Loader.command(2151, "glStencilClearTagEXT"), Pointer(Void).null).call(stencil_tag_bits, stencil_clear_tag)
 end
-fun glStencilFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, fill_mode : UInt32, mask : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glStencilFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, fill_mode : UInt32, mask : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2152, "glStencilFillPathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, fill_mode, mask, transform_type, transform_values)
 end
-fun glStencilFillPathNV(path : UInt32, fill_mode : UInt32, mask : UInt32) : Void
+fun glStencilFillPathNV(path : UInt32, fill_mode : UInt32, mask : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2153, "glStencilFillPathNV"), Pointer(Void).null).call(path, fill_mode, mask)
 end
-fun glStencilFuncSeparate(face : UInt32, func : UInt32, ref : Int32, mask : UInt32) : Void
+fun glStencilFuncSeparate(face : UInt32, func : UInt32, ref : Int32, mask : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, Nil).new(GL::Loader.command(2154, "glStencilFuncSeparate"), Pointer(Void).null).call(face, func, ref, mask)
 end
-fun glStencilFuncSeparateATI(frontfunc : UInt32, backfunc : UInt32, ref : Int32, mask : UInt32) : Void
+fun glStencilFuncSeparateATI(frontfunc : UInt32, backfunc : UInt32, ref : Int32, mask : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, Nil).new(GL::Loader.command(2155, "glStencilFuncSeparateATI"), Pointer(Void).null).call(frontfunc, backfunc, ref, mask)
 end
-fun glStencilMaskSeparate(face : UInt32, mask : UInt32) : Void
+fun glStencilMaskSeparate(face : UInt32, mask : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2156, "glStencilMaskSeparate"), Pointer(Void).null).call(face, mask)
 end
-fun glStencilOpSeparate(face : UInt32, sfail : UInt32, dpfail : UInt32, dppass : UInt32) : Void
+fun glStencilOpSeparate(face : UInt32, sfail : UInt32, dpfail : UInt32, dppass : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2157, "glStencilOpSeparate"), Pointer(Void).null).call(face, sfail, dpfail, dppass)
 end
-fun glStencilOpSeparateATI(face : UInt32, sfail : UInt32, dpfail : UInt32, dppass : UInt32) : Void
+fun glStencilOpSeparateATI(face : UInt32, sfail : UInt32, dpfail : UInt32, dppass : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2158, "glStencilOpSeparateATI"), Pointer(Void).null).call(face, sfail, dpfail, dppass)
 end
-fun glStencilOpValueAMD(face : UInt32, value : UInt32) : Void
+fun glStencilOpValueAMD(face : UInt32, value : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2159, "glStencilOpValueAMD"), Pointer(Void).null).call(face, value)
 end
-fun glStencilStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, reference : Int32, mask : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glStencilStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, reference : Int32, mask : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, Int32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2160, "glStencilStrokePathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, reference, mask, transform_type, transform_values)
 end
-fun glStencilStrokePathNV(path : UInt32, reference : Int32, mask : UInt32) : Void
+fun glStencilStrokePathNV(path : UInt32, reference : Int32, mask : UInt32)
   Proc(UInt32, Int32, UInt32, Nil).new(GL::Loader.command(2161, "glStencilStrokePathNV"), Pointer(Void).null).call(path, reference, mask)
 end
-fun glStencilThenCoverFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, fill_mode : UInt32, mask : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glStencilThenCoverFillPathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, fill_mode : UInt32, mask : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, UInt32, UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2162, "glStencilThenCoverFillPathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, fill_mode, mask, cover_mode, transform_type, transform_values)
 end
-fun glStencilThenCoverFillPathNV(path : UInt32, fill_mode : UInt32, mask : UInt32, cover_mode : UInt32) : Void
+fun glStencilThenCoverFillPathNV(path : UInt32, fill_mode : UInt32, mask : UInt32, cover_mode : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2163, "glStencilThenCoverFillPathNV"), Pointer(Void).null).call(path, fill_mode, mask, cover_mode)
 end
-fun glStencilThenCoverStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, reference : Int32, mask : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glStencilThenCoverStrokePathInstancedNV(num_paths : Int32, path_name_type : UInt32, paths : Pointer(Void), path_base : UInt32, reference : Int32, mask : UInt32, cover_mode : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(Int32, UInt32, Pointer(Void), UInt32, Int32, UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2164, "glStencilThenCoverStrokePathInstancedNV"), Pointer(Void).null).call(num_paths, path_name_type, paths, path_base, reference, mask, cover_mode, transform_type, transform_values)
 end
-fun glStencilThenCoverStrokePathNV(path : UInt32, reference : Int32, mask : UInt32, cover_mode : UInt32) : Void
+fun glStencilThenCoverStrokePathNV(path : UInt32, reference : Int32, mask : UInt32, cover_mode : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2165, "glStencilThenCoverStrokePathNV"), Pointer(Void).null).call(path, reference, mask, cover_mode)
 end
-fun glStopInstrumentsSGIX(marker : Int32) : Void
+fun glStopInstrumentsSGIX(marker : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(2166, "glStopInstrumentsSGIX"), Pointer(Void).null).call(marker)
 end
-fun glStringMarkerGREMEDY(len : Int32, string : Pointer(Void)) : Void
+fun glStringMarkerGREMEDY(len : Int32, string : Pointer(Void))
   Proc(Int32, Pointer(Void), Nil).new(GL::Loader.command(2167, "glStringMarkerGREMEDY"), Pointer(Void).null).call(len, string)
 end
-fun glSubpixelPrecisionBiasNV(xbits : UInt32, ybits : UInt32) : Void
+fun glSubpixelPrecisionBiasNV(xbits : UInt32, ybits : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2168, "glSubpixelPrecisionBiasNV"), Pointer(Void).null).call(xbits, ybits)
 end
-fun glSwizzleEXT(res : UInt32, in_ : UInt32, out_x : UInt32, out_y : UInt32, out_z : UInt32, out_w : UInt32) : Void
+fun glSwizzleEXT(res : UInt32, in_ : UInt32, out_x : UInt32, out_y : UInt32, out_z : UInt32, out_w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2169, "glSwizzleEXT"), Pointer(Void).null).call(res, in_, out_x, out_y, out_z, out_w)
 end
-fun glSyncTextureINTEL(texture : UInt32) : Void
+fun glSyncTextureINTEL(texture : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2170, "glSyncTextureINTEL"), Pointer(Void).null).call(texture)
 end
-fun glTagSampleBufferSGIX : Void
+fun glTagSampleBufferSGIX
   Proc(Nil).new(GL::Loader.command(2171, "glTagSampleBufferSGIX"), Pointer(Void).null).call
 end
-fun glTangent3bEXT(tx : Int8, ty : Int8, tz : Int8) : Void
+fun glTangent3bEXT(tx : Int8, ty : Int8, tz : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(2172, "glTangent3bEXT"), Pointer(Void).null).call(tx, ty, tz)
 end
-fun glTangent3bvEXT(v : Pointer(Int8)) : Void
+fun glTangent3bvEXT(v : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2173, "glTangent3bvEXT"), Pointer(Void).null).call(v)
 end
-fun glTangent3dEXT(tx : Float64, ty : Float64, tz : Float64) : Void
+fun glTangent3dEXT(tx : Float64, ty : Float64, tz : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2174, "glTangent3dEXT"), Pointer(Void).null).call(tx, ty, tz)
 end
-fun glTangent3dvEXT(v : Pointer(Float64)) : Void
+fun glTangent3dvEXT(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2175, "glTangent3dvEXT"), Pointer(Void).null).call(v)
 end
-fun glTangent3fEXT(tx : Float32, ty : Float32, tz : Float32) : Void
+fun glTangent3fEXT(tx : Float32, ty : Float32, tz : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2176, "glTangent3fEXT"), Pointer(Void).null).call(tx, ty, tz)
 end
-fun glTangent3fvEXT(v : Pointer(Float32)) : Void
+fun glTangent3fvEXT(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2177, "glTangent3fvEXT"), Pointer(Void).null).call(v)
 end
-fun glTangent3iEXT(tx : Int32, ty : Int32, tz : Int32) : Void
+fun glTangent3iEXT(tx : Int32, ty : Int32, tz : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2178, "glTangent3iEXT"), Pointer(Void).null).call(tx, ty, tz)
 end
-fun glTangent3ivEXT(v : Pointer(Int32)) : Void
+fun glTangent3ivEXT(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2179, "glTangent3ivEXT"), Pointer(Void).null).call(v)
 end
-fun glTangent3sEXT(tx : Int16, ty : Int16, tz : Int16) : Void
+fun glTangent3sEXT(tx : Int16, ty : Int16, tz : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2180, "glTangent3sEXT"), Pointer(Void).null).call(tx, ty, tz)
 end
-fun glTangent3svEXT(v : Pointer(Int16)) : Void
+fun glTangent3svEXT(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2181, "glTangent3svEXT"), Pointer(Void).null).call(v)
 end
-fun glTangentPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glTangentPointerEXT(type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2182, "glTangentPointerEXT"), Pointer(Void).null).call(type_, stride, pointer)
 end
-fun glTbufferMask3DFX(mask : UInt32) : Void
+fun glTbufferMask3DFX(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2183, "glTbufferMask3DFX"), Pointer(Void).null).call(mask)
 end
-fun glTessellationFactorAMD(factor : Float32) : Void
+fun glTessellationFactorAMD(factor : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(2184, "glTessellationFactorAMD"), Pointer(Void).null).call(factor)
 end
-fun glTessellationModeAMD(mode : UInt32) : Void
+fun glTessellationModeAMD(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2185, "glTessellationModeAMD"), Pointer(Void).null).call(mode)
 end
 fun glTestFenceAPPLE(fence : UInt32) : UInt8
@@ -6570,955 +6570,955 @@ end
 fun glTestObjectAPPLE(object : UInt32, name : UInt32) : UInt8
   Proc(UInt32, UInt32, UInt8).new(GL::Loader.command(2188, "glTestObjectAPPLE"), Pointer(Void).null).call(object, name)
 end
-fun glTexAttachMemoryNV(target : UInt32, memory : UInt32, offset : UInt64) : Void
+fun glTexAttachMemoryNV(target : UInt32, memory : UInt32, offset : UInt64)
   Proc(UInt32, UInt32, UInt64, Nil).new(GL::Loader.command(2189, "glTexAttachMemoryNV"), Pointer(Void).null).call(target, memory, offset)
 end
-fun glTexBuffer(target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTexBuffer(target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2190, "glTexBuffer"), Pointer(Void).null).call(target, internalformat, buffer)
 end
-fun glTexBufferARB(target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTexBufferARB(target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2191, "glTexBufferARB"), Pointer(Void).null).call(target, internalformat, buffer)
 end
-fun glTexBufferEXT(target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTexBufferEXT(target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2192, "glTexBufferEXT"), Pointer(Void).null).call(target, internalformat, buffer)
 end
-fun glTexBufferOES(target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTexBufferOES(target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2193, "glTexBufferOES"), Pointer(Void).null).call(target, internalformat, buffer)
 end
-fun glTexBufferRange(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTexBufferRange(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2194, "glTexBufferRange"), Pointer(Void).null).call(target, internalformat, buffer, offset, size)
 end
-fun glTexBufferRangeEXT(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTexBufferRangeEXT(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2195, "glTexBufferRangeEXT"), Pointer(Void).null).call(target, internalformat, buffer, offset, size)
 end
-fun glTexBufferRangeOES(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTexBufferRangeOES(target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2196, "glTexBufferRangeOES"), Pointer(Void).null).call(target, internalformat, buffer, offset, size)
 end
-fun glTexBumpParameterfvATI(pname : UInt32, param : Pointer(Float32)) : Void
+fun glTexBumpParameterfvATI(pname : UInt32, param : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2197, "glTexBumpParameterfvATI"), Pointer(Void).null).call(pname, param)
 end
-fun glTexBumpParameterivATI(pname : UInt32, param : Pointer(Int32)) : Void
+fun glTexBumpParameterivATI(pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2198, "glTexBumpParameterivATI"), Pointer(Void).null).call(pname, param)
 end
-fun glTexCoord1bOES(s : Int8) : Void
+fun glTexCoord1bOES(s : Int8)
   Proc(Int8, Nil).new(GL::Loader.command(2199, "glTexCoord1bOES"), Pointer(Void).null).call(s)
 end
-fun glTexCoord1bvOES(coords : Pointer(Int8)) : Void
+fun glTexCoord1bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2200, "glTexCoord1bvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord1hNV(s : UInt16) : Void
+fun glTexCoord1hNV(s : UInt16)
   Proc(UInt16, Nil).new(GL::Loader.command(2201, "glTexCoord1hNV"), Pointer(Void).null).call(s)
 end
-fun glTexCoord1hvNV(v : Pointer(UInt16)) : Void
+fun glTexCoord1hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2202, "glTexCoord1hvNV"), Pointer(Void).null).call(v)
 end
-fun glTexCoord1xOES(s : Int32) : Void
+fun glTexCoord1xOES(s : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(2203, "glTexCoord1xOES"), Pointer(Void).null).call(s)
 end
-fun glTexCoord1xvOES(coords : Pointer(Int32)) : Void
+fun glTexCoord1xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2204, "glTexCoord1xvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord2bOES(s : Int8, t : Int8) : Void
+fun glTexCoord2bOES(s : Int8, t : Int8)
   Proc(Int8, Int8, Nil).new(GL::Loader.command(2205, "glTexCoord2bOES"), Pointer(Void).null).call(s, t)
 end
-fun glTexCoord2bvOES(coords : Pointer(Int8)) : Void
+fun glTexCoord2bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2206, "glTexCoord2bvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord2fColor3fVertex3fSUN(s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glTexCoord2fColor3fVertex3fSUN(s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2207, "glTexCoord2fColor3fVertex3fSUN"), Pointer(Void).null).call(s, t, r, g, b, x, y, z)
 end
-fun glTexCoord2fColor3fVertex3fvSUN(tc : Pointer(Float32), c : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord2fColor3fVertex3fvSUN(tc : Pointer(Float32), c : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2208, "glTexCoord2fColor3fVertex3fvSUN"), Pointer(Void).null).call(tc, c, v)
 end
-fun glTexCoord2fColor4fNormal3fVertex3fSUN(s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glTexCoord2fColor4fNormal3fVertex3fSUN(s : Float32, t : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2209, "glTexCoord2fColor4fNormal3fVertex3fSUN"), Pointer(Void).null).call(s, t, r, g, b, a, nx, ny, nz, x, y, z)
 end
-fun glTexCoord2fColor4fNormal3fVertex3fvSUN(tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord2fColor4fNormal3fVertex3fvSUN(tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2210, "glTexCoord2fColor4fNormal3fVertex3fvSUN"), Pointer(Void).null).call(tc, c, n, v)
 end
-fun glTexCoord2fColor4ubVertex3fSUN(s : Float32, t : Float32, r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32) : Void
+fun glTexCoord2fColor4ubVertex3fSUN(s : Float32, t : Float32, r : UInt8, g : UInt8, b : UInt8, a : UInt8, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, UInt8, UInt8, UInt8, UInt8, Float32, Float32, Float32, Nil).new(GL::Loader.command(2211, "glTexCoord2fColor4ubVertex3fSUN"), Pointer(Void).null).call(s, t, r, g, b, a, x, y, z)
 end
-fun glTexCoord2fColor4ubVertex3fvSUN(tc : Pointer(Float32), c : Pointer(UInt8), v : Pointer(Float32)) : Void
+fun glTexCoord2fColor4ubVertex3fvSUN(tc : Pointer(Float32), c : Pointer(UInt8), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(UInt8), Pointer(Float32), Nil).new(GL::Loader.command(2212, "glTexCoord2fColor4ubVertex3fvSUN"), Pointer(Void).null).call(tc, c, v)
 end
-fun glTexCoord2fNormal3fVertex3fSUN(s : Float32, t : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glTexCoord2fNormal3fVertex3fSUN(s : Float32, t : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2213, "glTexCoord2fNormal3fVertex3fSUN"), Pointer(Void).null).call(s, t, nx, ny, nz, x, y, z)
 end
-fun glTexCoord2fNormal3fVertex3fvSUN(tc : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord2fNormal3fVertex3fvSUN(tc : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2214, "glTexCoord2fNormal3fVertex3fvSUN"), Pointer(Void).null).call(tc, n, v)
 end
-fun glTexCoord2fVertex3fSUN(s : Float32, t : Float32, x : Float32, y : Float32, z : Float32) : Void
+fun glTexCoord2fVertex3fSUN(s : Float32, t : Float32, x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2215, "glTexCoord2fVertex3fSUN"), Pointer(Void).null).call(s, t, x, y, z)
 end
-fun glTexCoord2fVertex3fvSUN(tc : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord2fVertex3fvSUN(tc : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2216, "glTexCoord2fVertex3fvSUN"), Pointer(Void).null).call(tc, v)
 end
-fun glTexCoord2hNV(s : UInt16, t : UInt16) : Void
+fun glTexCoord2hNV(s : UInt16, t : UInt16)
   Proc(UInt16, UInt16, Nil).new(GL::Loader.command(2217, "glTexCoord2hNV"), Pointer(Void).null).call(s, t)
 end
-fun glTexCoord2hvNV(v : Pointer(UInt16)) : Void
+fun glTexCoord2hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2218, "glTexCoord2hvNV"), Pointer(Void).null).call(v)
 end
-fun glTexCoord2xOES(s : Int32, t : Int32) : Void
+fun glTexCoord2xOES(s : Int32, t : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2219, "glTexCoord2xOES"), Pointer(Void).null).call(s, t)
 end
-fun glTexCoord2xvOES(coords : Pointer(Int32)) : Void
+fun glTexCoord2xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2220, "glTexCoord2xvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord3bOES(s : Int8, t : Int8, r : Int8) : Void
+fun glTexCoord3bOES(s : Int8, t : Int8, r : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(2221, "glTexCoord3bOES"), Pointer(Void).null).call(s, t, r)
 end
-fun glTexCoord3bvOES(coords : Pointer(Int8)) : Void
+fun glTexCoord3bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2222, "glTexCoord3bvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord3hNV(s : UInt16, t : UInt16, r : UInt16) : Void
+fun glTexCoord3hNV(s : UInt16, t : UInt16, r : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2223, "glTexCoord3hNV"), Pointer(Void).null).call(s, t, r)
 end
-fun glTexCoord3hvNV(v : Pointer(UInt16)) : Void
+fun glTexCoord3hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2224, "glTexCoord3hvNV"), Pointer(Void).null).call(v)
 end
-fun glTexCoord3xOES(s : Int32, t : Int32, r : Int32) : Void
+fun glTexCoord3xOES(s : Int32, t : Int32, r : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2225, "glTexCoord3xOES"), Pointer(Void).null).call(s, t, r)
 end
-fun glTexCoord3xvOES(coords : Pointer(Int32)) : Void
+fun glTexCoord3xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2226, "glTexCoord3xvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord4bOES(s : Int8, t : Int8, r : Int8, q : Int8) : Void
+fun glTexCoord4bOES(s : Int8, t : Int8, r : Int8, q : Int8)
   Proc(Int8, Int8, Int8, Int8, Nil).new(GL::Loader.command(2227, "glTexCoord4bOES"), Pointer(Void).null).call(s, t, r, q)
 end
-fun glTexCoord4bvOES(coords : Pointer(Int8)) : Void
+fun glTexCoord4bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2228, "glTexCoord4bvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoord4fColor4fNormal3fVertex4fSUN(s : Float32, t : Float32, p : Float32, q : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glTexCoord4fColor4fNormal3fVertex4fSUN(s : Float32, t : Float32, p : Float32, q : Float32, r : Float32, g : Float32, b : Float32, a : Float32, nx : Float32, ny : Float32, nz : Float32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2229, "glTexCoord4fColor4fNormal3fVertex4fSUN"), Pointer(Void).null).call(s, t, p, q, r, g, b, a, nx, ny, nz, x, y, z, w)
 end
-fun glTexCoord4fColor4fNormal3fVertex4fvSUN(tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord4fColor4fNormal3fVertex4fvSUN(tc : Pointer(Float32), c : Pointer(Float32), n : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2230, "glTexCoord4fColor4fNormal3fVertex4fvSUN"), Pointer(Void).null).call(tc, c, n, v)
 end
-fun glTexCoord4fVertex4fSUN(s : Float32, t : Float32, p : Float32, q : Float32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glTexCoord4fVertex4fSUN(s : Float32, t : Float32, p : Float32, q : Float32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2231, "glTexCoord4fVertex4fSUN"), Pointer(Void).null).call(s, t, p, q, x, y, z, w)
 end
-fun glTexCoord4fVertex4fvSUN(tc : Pointer(Float32), v : Pointer(Float32)) : Void
+fun glTexCoord4fVertex4fvSUN(tc : Pointer(Float32), v : Pointer(Float32))
   Proc(Pointer(Float32), Pointer(Float32), Nil).new(GL::Loader.command(2232, "glTexCoord4fVertex4fvSUN"), Pointer(Void).null).call(tc, v)
 end
-fun glTexCoord4hNV(s : UInt16, t : UInt16, r : UInt16, q : UInt16) : Void
+fun glTexCoord4hNV(s : UInt16, t : UInt16, r : UInt16, q : UInt16)
   Proc(UInt16, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2233, "glTexCoord4hNV"), Pointer(Void).null).call(s, t, r, q)
 end
-fun glTexCoord4hvNV(v : Pointer(UInt16)) : Void
+fun glTexCoord4hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2234, "glTexCoord4hvNV"), Pointer(Void).null).call(v)
 end
-fun glTexCoord4xOES(s : Int32, t : Int32, r : Int32, q : Int32) : Void
+fun glTexCoord4xOES(s : Int32, t : Int32, r : Int32, q : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2235, "glTexCoord4xOES"), Pointer(Void).null).call(s, t, r, q)
 end
-fun glTexCoord4xvOES(coords : Pointer(Int32)) : Void
+fun glTexCoord4xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2236, "glTexCoord4xvOES"), Pointer(Void).null).call(coords)
 end
-fun glTexCoordFormatNV(size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glTexCoordFormatNV(size : Int32, type_ : UInt32, stride : Int32)
   Proc(Int32, UInt32, Int32, Nil).new(GL::Loader.command(2237, "glTexCoordFormatNV"), Pointer(Void).null).call(size, type_, stride)
 end
-fun glTexCoordP1ui(type_ : UInt32, coords : UInt32) : Void
+fun glTexCoordP1ui(type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2238, "glTexCoordP1ui"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP1uiv(type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glTexCoordP1uiv(type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2239, "glTexCoordP1uiv"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP2ui(type_ : UInt32, coords : UInt32) : Void
+fun glTexCoordP2ui(type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2240, "glTexCoordP2ui"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP2uiv(type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glTexCoordP2uiv(type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2241, "glTexCoordP2uiv"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP3ui(type_ : UInt32, coords : UInt32) : Void
+fun glTexCoordP3ui(type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2242, "glTexCoordP3ui"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP3uiv(type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glTexCoordP3uiv(type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2243, "glTexCoordP3uiv"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP4ui(type_ : UInt32, coords : UInt32) : Void
+fun glTexCoordP4ui(type_ : UInt32, coords : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2244, "glTexCoordP4ui"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordP4uiv(type_ : UInt32, coords : Pointer(UInt32)) : Void
+fun glTexCoordP4uiv(type_ : UInt32, coords : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2245, "glTexCoordP4uiv"), Pointer(Void).null).call(type_, coords)
 end
-fun glTexCoordPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void)) : Void
+fun glTexCoordPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2246, "glTexCoordPointerEXT"), Pointer(Void).null).call(size, type_, stride, count, pointer)
 end
-fun glTexCoordPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glTexCoordPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(Int32, UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(2247, "glTexCoordPointerListIBM"), Pointer(Void).null).call(size, type_, stride, pointer, ptrstride)
 end
-fun glTexCoordPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glTexCoordPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(Int32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(2248, "glTexCoordPointervINTEL"), Pointer(Void).null).call(size, type_, pointer)
 end
-fun glTexEnvx(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexEnvx(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2249, "glTexEnvx"), Pointer(Void).null).call(target, pname, param)
 end
-fun glTexEnvxOES(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexEnvxOES(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2250, "glTexEnvxOES"), Pointer(Void).null).call(target, pname, param)
 end
-fun glTexEnvxv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexEnvxv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2251, "glTexEnvxv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexEnvxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexEnvxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2252, "glTexEnvxvOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexEstimateMotionQCOM(ref : UInt32, target : UInt32, output : UInt32) : Void
+fun glTexEstimateMotionQCOM(ref : UInt32, target : UInt32, output : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2253, "glTexEstimateMotionQCOM"), Pointer(Void).null).call(ref, target, output)
 end
-fun glTexEstimateMotionRegionsQCOM(ref : UInt32, target : UInt32, output : UInt32, mask : UInt32) : Void
+fun glTexEstimateMotionRegionsQCOM(ref : UInt32, target : UInt32, output : UInt32, mask : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2254, "glTexEstimateMotionRegionsQCOM"), Pointer(Void).null).call(ref, target, output, mask)
 end
-fun glExtrapolateTex2DQCOM(src1 : UInt32, src2 : UInt32, output : UInt32, scale_factor : Float32) : Void
+fun glExtrapolateTex2DQCOM(src1 : UInt32, src2 : UInt32, output : UInt32, scale_factor : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(2255, "glExtrapolateTex2DQCOM"), Pointer(Void).null).call(src1, src2, output, scale_factor)
 end
-fun glTexFilterFuncSGIS(target : UInt32, filter : UInt32, n : Int32, weights : Pointer(Float32)) : Void
+fun glTexFilterFuncSGIS(target : UInt32, filter : UInt32, n : Int32, weights : Pointer(Float32))
   Proc(UInt32, UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2256, "glTexFilterFuncSGIS"), Pointer(Void).null).call(target, filter, n, weights)
 end
-fun glTexGenfOES(coord : UInt32, pname : UInt32, param : Float32) : Void
+fun glTexGenfOES(coord : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(2257, "glTexGenfOES"), Pointer(Void).null).call(coord, pname, param)
 end
-fun glTexGenfvOES(coord : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glTexGenfvOES(coord : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2258, "glTexGenfvOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glTexGeniOES(coord : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexGeniOES(coord : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2259, "glTexGeniOES"), Pointer(Void).null).call(coord, pname, param)
 end
-fun glTexGenivOES(coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexGenivOES(coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2260, "glTexGenivOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glTexGenxOES(coord : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexGenxOES(coord : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2261, "glTexGenxOES"), Pointer(Void).null).call(coord, pname, param)
 end
-fun glTexGenxvOES(coord : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexGenxvOES(coord : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2262, "glTexGenxvOES"), Pointer(Void).null).call(coord, pname, params)
 end
-fun glTexImage2DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8) : Void
+fun glTexImage2DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2263, "glTexImage2DMultisample"), Pointer(Void).null).call(target, samples, internalformat, width, height, fixedsamplelocations)
 end
-fun glTexImage2DMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8) : Void
+fun glTexImage2DMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2264, "glTexImage2DMultisampleCoverageNV"), Pointer(Void).null).call(target, coverage_samples, color_samples, internal_format, width, height, fixed_sample_locations)
 end
-fun glTexImage3D(target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexImage3D(target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2265, "glTexImage3D"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, format, type_, pixels)
 end
-fun glTexImage3DEXT(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexImage3DEXT(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2266, "glTexImage3DEXT"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, format, type_, pixels)
 end
-fun glTexImage3DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8) : Void
+fun glTexImage3DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2267, "glTexImage3DMultisample"), Pointer(Void).null).call(target, samples, internalformat, width, height, depth, fixedsamplelocations)
 end
-fun glTexImage3DMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8) : Void
+fun glTexImage3DMultisampleCoverageNV(target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2268, "glTexImage3DMultisampleCoverageNV"), Pointer(Void).null).call(target, coverage_samples, color_samples, internal_format, width, height, depth, fixed_sample_locations)
 end
-fun glTexImage3DOES(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexImage3DOES(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2269, "glTexImage3DOES"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, border, format, type_, pixels)
 end
-fun glTexImage4DSGIS(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, size4d : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexImage4DSGIS(target : UInt32, level : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, size4d : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2270, "glTexImage4DSGIS"), Pointer(Void).null).call(target, level, internalformat, width, height, depth, size4d, border, format, type_, pixels)
 end
-fun glTexPageCommitmentARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8) : Void
+fun glTexPageCommitmentARB(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2271, "glTexPageCommitmentARB"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, commit)
 end
-fun glTexPageCommitmentEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8) : Void
+fun glTexPageCommitmentEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2272, "glTexPageCommitmentEXT"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, commit)
 end
-fun glTexPageCommitmentMemNV(target : UInt32, layer : Int32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64, commit : UInt8) : Void
+fun glTexPageCommitmentMemNV(target : UInt32, layer : Int32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64, commit : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt64, UInt8, Nil).new(GL::Loader.command(2273, "glTexPageCommitmentMemNV"), Pointer(Void).null).call(target, layer, level, xoffset, yoffset, zoffset, width, height, depth, memory, offset, commit)
 end
-fun glTexParameterIiv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexParameterIiv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2274, "glTexParameterIiv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterIivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexParameterIivEXT(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2275, "glTexParameterIivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterIivOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexParameterIivOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2276, "glTexParameterIivOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterIuiv(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glTexParameterIuiv(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2277, "glTexParameterIuiv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterIuivEXT(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glTexParameterIuivEXT(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2278, "glTexParameterIuivEXT"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterIuivOES(target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glTexParameterIuivOES(target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2279, "glTexParameterIuivOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterx(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexParameterx(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2280, "glTexParameterx"), Pointer(Void).null).call(target, pname, param)
 end
-fun glTexParameterxOES(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glTexParameterxOES(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2281, "glTexParameterxOES"), Pointer(Void).null).call(target, pname, param)
 end
-fun glTexParameterxv(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexParameterxv(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2282, "glTexParameterxv"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTexParameterxvOES(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2283, "glTexParameterxvOES"), Pointer(Void).null).call(target, pname, params)
 end
-fun glTexRenderbufferNV(target : UInt32, renderbuffer : UInt32) : Void
+fun glTexRenderbufferNV(target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2284, "glTexRenderbufferNV"), Pointer(Void).null).call(target, renderbuffer)
 end
-fun glTexStorage1D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32) : Void
+fun glTexStorage1D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2285, "glTexStorage1D"), Pointer(Void).null).call(target, levels, internalformat, width)
 end
-fun glTexStorage1DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32) : Void
+fun glTexStorage1DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2286, "glTexStorage1DEXT"), Pointer(Void).null).call(target, levels, internalformat, width)
 end
-fun glTexStorage2D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glTexStorage2D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2287, "glTexStorage2D"), Pointer(Void).null).call(target, levels, internalformat, width, height)
 end
-fun glTexStorage2DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glTexStorage2DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2288, "glTexStorage2DEXT"), Pointer(Void).null).call(target, levels, internalformat, width, height)
 end
-fun glTexStorage2DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8) : Void
+fun glTexStorage2DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2289, "glTexStorage2DMultisample"), Pointer(Void).null).call(target, samples, internalformat, width, height, fixedsamplelocations)
 end
-fun glTexStorage3D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32) : Void
+fun glTexStorage3D(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2290, "glTexStorage3D"), Pointer(Void).null).call(target, levels, internalformat, width, height, depth)
 end
-fun glTexStorage3DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32) : Void
+fun glTexStorage3DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2291, "glTexStorage3DEXT"), Pointer(Void).null).call(target, levels, internalformat, width, height, depth)
 end
-fun glTexStorage3DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8) : Void
+fun glTexStorage3DMultisample(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2292, "glTexStorage3DMultisample"), Pointer(Void).null).call(target, samples, internalformat, width, height, depth, fixedsamplelocations)
 end
-fun glTexStorage3DMultisampleOES(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8) : Void
+fun glTexStorage3DMultisampleOES(target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2293, "glTexStorage3DMultisampleOES"), Pointer(Void).null).call(target, samples, internalformat, width, height, depth, fixedsamplelocations)
 end
-fun glTexStorageAttribs2DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, attrib_list : Pointer(Int32)) : Void
+fun glTexStorageAttribs2DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, attrib_list : Pointer(Int32))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2294, "glTexStorageAttribs2DEXT"), Pointer(Void).null).call(target, levels, internalformat, width, height, attrib_list)
 end
-fun glTexStorageAttribs3DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, attrib_list : Pointer(Int32)) : Void
+fun glTexStorageAttribs3DEXT(target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, attrib_list : Pointer(Int32))
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2295, "glTexStorageAttribs3DEXT"), Pointer(Void).null).call(target, levels, internalformat, width, height, depth, attrib_list)
 end
-fun glTexStorageMem1DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTexStorageMem1DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2296, "glTexStorageMem1DEXT"), Pointer(Void).null).call(target, levels, internal_format, width, memory, offset)
 end
-fun glTexStorageMem2DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTexStorageMem2DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2297, "glTexStorageMem2DEXT"), Pointer(Void).null).call(target, levels, internal_format, width, height, memory, offset)
 end
-fun glTexStorageMem2DMultisampleEXT(target : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64) : Void
+fun glTexStorageMem2DMultisampleEXT(target : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt8, UInt32, UInt64, Nil).new(GL::Loader.command(2298, "glTexStorageMem2DMultisampleEXT"), Pointer(Void).null).call(target, samples, internal_format, width, height, fixed_sample_locations, memory, offset)
 end
-fun glTexStorageMem3DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTexStorageMem3DEXT(target : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2299, "glTexStorageMem3DEXT"), Pointer(Void).null).call(target, levels, internal_format, width, height, depth, memory, offset)
 end
-fun glTexStorageMem3DMultisampleEXT(target : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64) : Void
+fun glTexStorageMem3DMultisampleEXT(target : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, UInt32, UInt64, Nil).new(GL::Loader.command(2300, "glTexStorageMem3DMultisampleEXT"), Pointer(Void).null).call(target, samples, internal_format, width, height, depth, fixed_sample_locations, memory, offset)
 end
-fun glTexStorageSparseAMD(target : UInt32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, layers : Int32, flags : UInt32) : Void
+fun glTexStorageSparseAMD(target : UInt32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, layers : Int32, flags : UInt32)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, Nil).new(GL::Loader.command(2301, "glTexStorageSparseAMD"), Pointer(Void).null).call(target, internal_format, width, height, depth, layers, flags)
 end
-fun glTexSubImage1DEXT(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage1DEXT(target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2302, "glTexSubImage1DEXT"), Pointer(Void).null).call(target, level, xoffset, width, format, type_, pixels)
 end
-fun glTexSubImage2DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage2DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2303, "glTexSubImage2DEXT"), Pointer(Void).null).call(target, level, xoffset, yoffset, width, height, format, type_, pixels)
 end
-fun glTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage3D(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2304, "glTexSubImage3D"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glTexSubImage3DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage3DEXT(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2305, "glTexSubImage3DEXT"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage3DOES(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2306, "glTexSubImage3DOES"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glTexSubImage4DSGIS(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, woffset : Int32, width : Int32, height : Int32, depth : Int32, size4d : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTexSubImage4DSGIS(target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, woffset : Int32, width : Int32, height : Int32, depth : Int32, size4d : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2307, "glTexSubImage4DSGIS"), Pointer(Void).null).call(target, level, xoffset, yoffset, zoffset, woffset, width, height, depth, size4d, format, type_, pixels)
 end
-fun glTextureAttachMemoryNV(texture : UInt32, memory : UInt32, offset : UInt64) : Void
+fun glTextureAttachMemoryNV(texture : UInt32, memory : UInt32, offset : UInt64)
   Proc(UInt32, UInt32, UInt64, Nil).new(GL::Loader.command(2308, "glTextureAttachMemoryNV"), Pointer(Void).null).call(texture, memory, offset)
 end
-fun glTextureBarrier : Void
+fun glTextureBarrier
   Proc(Nil).new(GL::Loader.command(2309, "glTextureBarrier"), Pointer(Void).null).call
 end
-fun glTextureBarrierNV : Void
+fun glTextureBarrierNV
   Proc(Nil).new(GL::Loader.command(2310, "glTextureBarrierNV"), Pointer(Void).null).call
 end
-fun glTextureBuffer(texture : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTextureBuffer(texture : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2311, "glTextureBuffer"), Pointer(Void).null).call(texture, internalformat, buffer)
 end
-fun glTextureBufferEXT(texture : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32) : Void
+fun glTextureBufferEXT(texture : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2312, "glTextureBufferEXT"), Pointer(Void).null).call(texture, target, internalformat, buffer)
 end
-fun glTextureBufferRange(texture : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTextureBufferRange(texture : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2313, "glTextureBufferRange"), Pointer(Void).null).call(texture, internalformat, buffer, offset, size)
 end
-fun glTextureBufferRangeEXT(texture : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTextureBufferRangeEXT(texture : UInt32, target : UInt32, internalformat : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2314, "glTextureBufferRangeEXT"), Pointer(Void).null).call(texture, target, internalformat, buffer, offset, size)
 end
-fun glTextureColorMaskSGIS(red : UInt8, green : UInt8, blue : UInt8, alpha : UInt8) : Void
+fun glTextureColorMaskSGIS(red : UInt8, green : UInt8, blue : UInt8, alpha : UInt8)
   Proc(UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2315, "glTextureColorMaskSGIS"), Pointer(Void).null).call(red, green, blue, alpha)
 end
-fun glTextureFoveationParametersQCOM(texture : UInt32, layer : UInt32, focal_point : UInt32, focal_x : Float32, focal_y : Float32, gain_x : Float32, gain_y : Float32, fovea_area : Float32) : Void
+fun glTextureFoveationParametersQCOM(texture : UInt32, layer : UInt32, focal_point : UInt32, focal_x : Float32, focal_y : Float32, gain_x : Float32, gain_y : Float32, fovea_area : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2316, "glTextureFoveationParametersQCOM"), Pointer(Void).null).call(texture, layer, focal_point, focal_x, focal_y, gain_x, gain_y, fovea_area)
 end
-fun glTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureImage1DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2317, "glTextureImage1DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, border, format, type_, pixels)
 end
-fun glTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureImage2DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2318, "glTextureImage2DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, height, border, format, type_, pixels)
 end
-fun glTextureImage2DMultisampleCoverageNV(texture : UInt32, target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8) : Void
+fun glTextureImage2DMultisampleCoverageNV(texture : UInt32, target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2319, "glTextureImage2DMultisampleCoverageNV"), Pointer(Void).null).call(texture, target, coverage_samples, color_samples, internal_format, width, height, fixed_sample_locations)
 end
-fun glTextureImage2DMultisampleNV(texture : UInt32, target : UInt32, samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8) : Void
+fun glTextureImage2DMultisampleNV(texture : UInt32, target : UInt32, samples : Int32, internal_format : Int32, width : Int32, height : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2320, "glTextureImage2DMultisampleNV"), Pointer(Void).null).call(texture, target, samples, internal_format, width, height, fixed_sample_locations)
 end
-fun glTextureImage3DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureImage3DEXT(texture : UInt32, target : UInt32, level : Int32, internalformat : Int32, width : Int32, height : Int32, depth : Int32, border : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2321, "glTextureImage3DEXT"), Pointer(Void).null).call(texture, target, level, internalformat, width, height, depth, border, format, type_, pixels)
 end
-fun glTextureImage3DMultisampleCoverageNV(texture : UInt32, target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8) : Void
+fun glTextureImage3DMultisampleCoverageNV(texture : UInt32, target : UInt32, coverage_samples : Int32, color_samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2322, "glTextureImage3DMultisampleCoverageNV"), Pointer(Void).null).call(texture, target, coverage_samples, color_samples, internal_format, width, height, depth, fixed_sample_locations)
 end
-fun glTextureImage3DMultisampleNV(texture : UInt32, target : UInt32, samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8) : Void
+fun glTextureImage3DMultisampleNV(texture : UInt32, target : UInt32, samples : Int32, internal_format : Int32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8)
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2323, "glTextureImage3DMultisampleNV"), Pointer(Void).null).call(texture, target, samples, internal_format, width, height, depth, fixed_sample_locations)
 end
-fun glTextureLightEXT(pname : UInt32) : Void
+fun glTextureLightEXT(pname : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2324, "glTextureLightEXT"), Pointer(Void).null).call(pname)
 end
-fun glTextureMaterialEXT(face : UInt32, mode : UInt32) : Void
+fun glTextureMaterialEXT(face : UInt32, mode : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2325, "glTextureMaterialEXT"), Pointer(Void).null).call(face, mode)
 end
-fun glTextureNormalEXT(mode : UInt32) : Void
+fun glTextureNormalEXT(mode : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2326, "glTextureNormalEXT"), Pointer(Void).null).call(mode)
 end
-fun glTexturePageCommitmentEXT(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8) : Void
+fun glTexturePageCommitmentEXT(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, commit : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2327, "glTexturePageCommitmentEXT"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, commit)
 end
-fun glTexturePageCommitmentMemNV(texture : UInt32, layer : Int32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64, commit : UInt8) : Void
+fun glTexturePageCommitmentMemNV(texture : UInt32, layer : Int32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64, commit : UInt8)
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt64, UInt8, Nil).new(GL::Loader.command(2328, "glTexturePageCommitmentMemNV"), Pointer(Void).null).call(texture, layer, level, xoffset, yoffset, zoffset, width, height, depth, memory, offset, commit)
 end
-fun glTextureParameterIiv(texture : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTextureParameterIiv(texture : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2329, "glTextureParameterIiv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glTextureParameterIivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTextureParameterIivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2330, "glTextureParameterIivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glTextureParameterIuiv(texture : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glTextureParameterIuiv(texture : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2331, "glTextureParameterIuiv"), Pointer(Void).null).call(texture, pname, params)
 end
-fun glTextureParameterIuivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32)) : Void
+fun glTextureParameterIuivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2332, "glTextureParameterIuivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glTextureParameterf(texture : UInt32, pname : UInt32, param : Float32) : Void
+fun glTextureParameterf(texture : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, Float32, Nil).new(GL::Loader.command(2333, "glTextureParameterf"), Pointer(Void).null).call(texture, pname, param)
 end
-fun glTextureParameterfEXT(texture : UInt32, target : UInt32, pname : UInt32, param : Float32) : Void
+fun glTextureParameterfEXT(texture : UInt32, target : UInt32, pname : UInt32, param : Float32)
   Proc(UInt32, UInt32, UInt32, Float32, Nil).new(GL::Loader.command(2334, "glTextureParameterfEXT"), Pointer(Void).null).call(texture, target, pname, param)
 end
-fun glTextureParameterfv(texture : UInt32, pname : UInt32, param : Pointer(Float32)) : Void
+fun glTextureParameterfv(texture : UInt32, pname : UInt32, param : Pointer(Float32))
   Proc(UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2335, "glTextureParameterfv"), Pointer(Void).null).call(texture, pname, param)
 end
-fun glTextureParameterfvEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glTextureParameterfvEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2336, "glTextureParameterfvEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glTextureParameteri(texture : UInt32, pname : UInt32, param : Int32) : Void
+fun glTextureParameteri(texture : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2337, "glTextureParameteri"), Pointer(Void).null).call(texture, pname, param)
 end
-fun glTextureParameteriEXT(texture : UInt32, target : UInt32, pname : UInt32, param : Int32) : Void
+fun glTextureParameteriEXT(texture : UInt32, target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2338, "glTextureParameteriEXT"), Pointer(Void).null).call(texture, target, pname, param)
 end
-fun glTextureParameteriv(texture : UInt32, pname : UInt32, param : Pointer(Int32)) : Void
+fun glTextureParameteriv(texture : UInt32, pname : UInt32, param : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2339, "glTextureParameteriv"), Pointer(Void).null).call(texture, pname, param)
 end
-fun glTextureParameterivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glTextureParameterivEXT(texture : UInt32, target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2340, "glTextureParameterivEXT"), Pointer(Void).null).call(texture, target, pname, params)
 end
-fun glTextureRangeAPPLE(target : UInt32, length : Int32, pointer : Pointer(Void)) : Void
+fun glTextureRangeAPPLE(target : UInt32, length : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2341, "glTextureRangeAPPLE"), Pointer(Void).null).call(target, length, pointer)
 end
-fun glTextureRenderbufferEXT(texture : UInt32, target : UInt32, renderbuffer : UInt32) : Void
+fun glTextureRenderbufferEXT(texture : UInt32, target : UInt32, renderbuffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2342, "glTextureRenderbufferEXT"), Pointer(Void).null).call(texture, target, renderbuffer)
 end
-fun glTextureStorage1D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32) : Void
+fun glTextureStorage1D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2343, "glTextureStorage1D"), Pointer(Void).null).call(texture, levels, internalformat, width)
 end
-fun glTextureStorage1DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32) : Void
+fun glTextureStorage1DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2344, "glTextureStorage1DEXT"), Pointer(Void).null).call(texture, target, levels, internalformat, width)
 end
-fun glTextureStorage2D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glTextureStorage2D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2345, "glTextureStorage2D"), Pointer(Void).null).call(texture, levels, internalformat, width, height)
 end
-fun glTextureStorage2DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32) : Void
+fun glTextureStorage2DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Nil).new(GL::Loader.command(2346, "glTextureStorage2DEXT"), Pointer(Void).null).call(texture, target, levels, internalformat, width, height)
 end
-fun glTextureStorage2DMultisample(texture : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8) : Void
+fun glTextureStorage2DMultisample(texture : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2347, "glTextureStorage2DMultisample"), Pointer(Void).null).call(texture, samples, internalformat, width, height, fixedsamplelocations)
 end
-fun glTextureStorage2DMultisampleEXT(texture : UInt32, target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8) : Void
+fun glTextureStorage2DMultisampleEXT(texture : UInt32, target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2348, "glTextureStorage2DMultisampleEXT"), Pointer(Void).null).call(texture, target, samples, internalformat, width, height, fixedsamplelocations)
 end
-fun glTextureStorage3D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32) : Void
+fun glTextureStorage3D(texture : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2349, "glTextureStorage3D"), Pointer(Void).null).call(texture, levels, internalformat, width, height, depth)
 end
-fun glTextureStorage3DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32) : Void
+fun glTextureStorage3DEXT(texture : UInt32, target : UInt32, levels : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2350, "glTextureStorage3DEXT"), Pointer(Void).null).call(texture, target, levels, internalformat, width, height, depth)
 end
-fun glTextureStorage3DMultisample(texture : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8) : Void
+fun glTextureStorage3DMultisample(texture : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2351, "glTextureStorage3DMultisample"), Pointer(Void).null).call(texture, samples, internalformat, width, height, depth, fixedsamplelocations)
 end
-fun glTextureStorage3DMultisampleEXT(texture : UInt32, target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8) : Void
+fun glTextureStorage3DMultisampleEXT(texture : UInt32, target : UInt32, samples : Int32, internalformat : UInt32, width : Int32, height : Int32, depth : Int32, fixedsamplelocations : UInt8)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, Nil).new(GL::Loader.command(2352, "glTextureStorage3DMultisampleEXT"), Pointer(Void).null).call(texture, target, samples, internalformat, width, height, depth, fixedsamplelocations)
 end
-fun glTextureStorageMem1DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTextureStorageMem1DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2353, "glTextureStorageMem1DEXT"), Pointer(Void).null).call(texture, levels, internal_format, width, memory, offset)
 end
-fun glTextureStorageMem2DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTextureStorageMem2DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2354, "glTextureStorageMem2DEXT"), Pointer(Void).null).call(texture, levels, internal_format, width, height, memory, offset)
 end
-fun glTextureStorageMem2DMultisampleEXT(texture : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64) : Void
+fun glTextureStorageMem2DMultisampleEXT(texture : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, UInt8, UInt32, UInt64, Nil).new(GL::Loader.command(2355, "glTextureStorageMem2DMultisampleEXT"), Pointer(Void).null).call(texture, samples, internal_format, width, height, fixed_sample_locations, memory, offset)
 end
-fun glTextureStorageMem3DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64) : Void
+fun glTextureStorageMem3DEXT(texture : UInt32, levels : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt32, UInt64, Nil).new(GL::Loader.command(2356, "glTextureStorageMem3DEXT"), Pointer(Void).null).call(texture, levels, internal_format, width, height, depth, memory, offset)
 end
-fun glTextureStorageMem3DMultisampleEXT(texture : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64) : Void
+fun glTextureStorageMem3DMultisampleEXT(texture : UInt32, samples : Int32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, fixed_sample_locations : UInt8, memory : UInt32, offset : UInt64)
   Proc(UInt32, Int32, UInt32, Int32, Int32, Int32, UInt8, UInt32, UInt64, Nil).new(GL::Loader.command(2357, "glTextureStorageMem3DMultisampleEXT"), Pointer(Void).null).call(texture, samples, internal_format, width, height, depth, fixed_sample_locations, memory, offset)
 end
-fun glTextureStorageSparseAMD(texture : UInt32, target : UInt32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, layers : Int32, flags : UInt32) : Void
+fun glTextureStorageSparseAMD(texture : UInt32, target : UInt32, internal_format : UInt32, width : Int32, height : Int32, depth : Int32, layers : Int32, flags : UInt32)
   Proc(UInt32, UInt32, UInt32, Int32, Int32, Int32, Int32, UInt32, Nil).new(GL::Loader.command(2358, "glTextureStorageSparseAMD"), Pointer(Void).null).call(texture, target, internal_format, width, height, depth, layers, flags)
 end
-fun glTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage1D(texture : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2359, "glTextureSubImage1D"), Pointer(Void).null).call(texture, level, xoffset, width, format, type_, pixels)
 end
-fun glTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage1DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, width : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2360, "glTextureSubImage1DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, width, format, type_, pixels)
 end
-fun glTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage2D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2361, "glTextureSubImage2D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, width, height, format, type_, pixels)
 end
-fun glTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage2DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, width : Int32, height : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2362, "glTextureSubImage2DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, width, height, format, type_, pixels)
 end
-fun glTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage3D(texture : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2363, "glTextureSubImage3D"), Pointer(Void).null).call(texture, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void)) : Void
+fun glTextureSubImage3DEXT(texture : UInt32, target : UInt32, level : Int32, xoffset : Int32, yoffset : Int32, zoffset : Int32, width : Int32, height : Int32, depth : Int32, format : UInt32, type_ : UInt32, pixels : Pointer(Void))
   Proc(UInt32, UInt32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2364, "glTextureSubImage3DEXT"), Pointer(Void).null).call(texture, target, level, xoffset, yoffset, zoffset, width, height, depth, format, type_, pixels)
 end
-fun glTextureView(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32) : Void
+fun glTextureView(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2365, "glTextureView"), Pointer(Void).null).call(texture, target, origtexture, internalformat, minlevel, numlevels, minlayer, numlayers)
 end
-fun glTextureViewEXT(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32) : Void
+fun glTextureViewEXT(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2366, "glTextureViewEXT"), Pointer(Void).null).call(texture, target, origtexture, internalformat, minlevel, numlevels, minlayer, numlayers)
 end
-fun glTextureViewOES(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32) : Void
+fun glTextureViewOES(texture : UInt32, target : UInt32, origtexture : UInt32, internalformat : UInt32, minlevel : UInt32, numlevels : UInt32, minlayer : UInt32, numlayers : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2367, "glTextureViewOES"), Pointer(Void).null).call(texture, target, origtexture, internalformat, minlevel, numlevels, minlayer, numlayers)
 end
-fun glTrackMatrixNV(target : UInt32, address : UInt32, matrix : UInt32, transform : UInt32) : Void
+fun glTrackMatrixNV(target : UInt32, address : UInt32, matrix : UInt32, transform : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2368, "glTrackMatrixNV"), Pointer(Void).null).call(target, address, matrix, transform)
 end
-fun glTransformFeedbackAttribsNV(count : Int32, attribs : Pointer(Int32), buffer_mode : UInt32) : Void
+fun glTransformFeedbackAttribsNV(count : Int32, attribs : Pointer(Int32), buffer_mode : UInt32)
   Proc(Int32, Pointer(Int32), UInt32, Nil).new(GL::Loader.command(2369, "glTransformFeedbackAttribsNV"), Pointer(Void).null).call(count, attribs, buffer_mode)
 end
-fun glTransformFeedbackBufferBase(xfb : UInt32, index : UInt32, buffer : UInt32) : Void
+fun glTransformFeedbackBufferBase(xfb : UInt32, index : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2370, "glTransformFeedbackBufferBase"), Pointer(Void).null).call(xfb, index, buffer)
 end
-fun glTransformFeedbackBufferRange(xfb : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Void
+fun glTransformFeedbackBufferRange(xfb : UInt32, index : UInt32, buffer : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(GL::Loader.command(2371, "glTransformFeedbackBufferRange"), Pointer(Void).null).call(xfb, index, buffer, offset, size)
 end
-fun glTransformFeedbackStreamAttribsNV(count : Int32, attribs : Pointer(Int32), nbuffers : Int32, bufstreams : Pointer(Int32), buffer_mode : UInt32) : Void
+fun glTransformFeedbackStreamAttribsNV(count : Int32, attribs : Pointer(Int32), nbuffers : Int32, bufstreams : Pointer(Int32), buffer_mode : UInt32)
   Proc(Int32, Pointer(Int32), Int32, Pointer(Int32), UInt32, Nil).new(GL::Loader.command(2372, "glTransformFeedbackStreamAttribsNV"), Pointer(Void).null).call(count, attribs, nbuffers, bufstreams, buffer_mode)
 end
-fun glTransformFeedbackVaryings(program : UInt32, count : Int32, varyings : Pointer(Pointer(UInt8)), buffer_mode : UInt32) : Void
+fun glTransformFeedbackVaryings(program : UInt32, count : Int32, varyings : Pointer(Pointer(UInt8)), buffer_mode : UInt32)
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), UInt32, Nil).new(GL::Loader.command(2373, "glTransformFeedbackVaryings"), Pointer(Void).null).call(program, count, varyings, buffer_mode)
 end
-fun glTransformFeedbackVaryingsEXT(program : UInt32, count : Int32, varyings : Pointer(Pointer(UInt8)), buffer_mode : UInt32) : Void
+fun glTransformFeedbackVaryingsEXT(program : UInt32, count : Int32, varyings : Pointer(Pointer(UInt8)), buffer_mode : UInt32)
   Proc(UInt32, Int32, Pointer(Pointer(UInt8)), UInt32, Nil).new(GL::Loader.command(2374, "glTransformFeedbackVaryingsEXT"), Pointer(Void).null).call(program, count, varyings, buffer_mode)
 end
-fun glTransformFeedbackVaryingsNV(program : UInt32, count : Int32, locations : Pointer(Int32), buffer_mode : UInt32) : Void
+fun glTransformFeedbackVaryingsNV(program : UInt32, count : Int32, locations : Pointer(Int32), buffer_mode : UInt32)
   Proc(UInt32, Int32, Pointer(Int32), UInt32, Nil).new(GL::Loader.command(2375, "glTransformFeedbackVaryingsNV"), Pointer(Void).null).call(program, count, locations, buffer_mode)
 end
-fun glTransformPathNV(result_path : UInt32, src_path : UInt32, transform_type : UInt32, transform_values : Pointer(Float32)) : Void
+fun glTransformPathNV(result_path : UInt32, src_path : UInt32, transform_type : UInt32, transform_values : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2376, "glTransformPathNV"), Pointer(Void).null).call(result_path, src_path, transform_type, transform_values)
 end
-fun glTranslatex(x : Int32, y : Int32, z : Int32) : Void
+fun glTranslatex(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2377, "glTranslatex"), Pointer(Void).null).call(x, y, z)
 end
-fun glTranslatexOES(x : Int32, y : Int32, z : Int32) : Void
+fun glTranslatexOES(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2378, "glTranslatexOES"), Pointer(Void).null).call(x, y, z)
 end
-fun glUniform1d(location : Int32, x : Float64) : Void
+fun glUniform1d(location : Int32, x : Float64)
   Proc(Int32, Float64, Nil).new(GL::Loader.command(2379, "glUniform1d"), Pointer(Void).null).call(location, x)
 end
-fun glUniform1dv(location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glUniform1dv(location : Int32, count : Int32, value : Pointer(Float64))
   Proc(Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2380, "glUniform1dv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1f(location : Int32, v0 : Float32) : Void
+fun glUniform1f(location : Int32, v0 : Float32)
   Proc(Int32, Float32, Nil).new(GL::Loader.command(2381, "glUniform1f"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1fARB(location : Int32, v0 : Float32) : Void
+fun glUniform1fARB(location : Int32, v0 : Float32)
   Proc(Int32, Float32, Nil).new(GL::Loader.command(2382, "glUniform1fARB"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1fv(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform1fv(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2383, "glUniform1fv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1fvARB(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform1fvARB(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2384, "glUniform1fvARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1i(location : Int32, v0 : Int32) : Void
+fun glUniform1i(location : Int32, v0 : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2385, "glUniform1i"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1i64ARB(location : Int32, x : Int64) : Void
+fun glUniform1i64ARB(location : Int32, x : Int64)
   Proc(Int32, Int64, Nil).new(GL::Loader.command(2386, "glUniform1i64ARB"), Pointer(Void).null).call(location, x)
 end
-fun glUniform1i64NV(location : Int32, x : Int64) : Void
+fun glUniform1i64NV(location : Int32, x : Int64)
   Proc(Int32, Int64, Nil).new(GL::Loader.command(2387, "glUniform1i64NV"), Pointer(Void).null).call(location, x)
 end
-fun glUniform1i64vARB(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform1i64vARB(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2388, "glUniform1i64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1i64vNV(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform1i64vNV(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2389, "glUniform1i64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1iARB(location : Int32, v0 : Int32) : Void
+fun glUniform1iARB(location : Int32, v0 : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2390, "glUniform1iARB"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1iv(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform1iv(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2391, "glUniform1iv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1ivARB(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform1ivARB(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2392, "glUniform1ivARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1ui(location : Int32, v0 : UInt32) : Void
+fun glUniform1ui(location : Int32, v0 : UInt32)
   Proc(Int32, UInt32, Nil).new(GL::Loader.command(2393, "glUniform1ui"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1ui64ARB(location : Int32, x : UInt64) : Void
+fun glUniform1ui64ARB(location : Int32, x : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2394, "glUniform1ui64ARB"), Pointer(Void).null).call(location, x)
 end
-fun glUniform1ui64NV(location : Int32, x : UInt64) : Void
+fun glUniform1ui64NV(location : Int32, x : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2395, "glUniform1ui64NV"), Pointer(Void).null).call(location, x)
 end
-fun glUniform1ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform1ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2396, "glUniform1ui64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform1ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2397, "glUniform1ui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1uiEXT(location : Int32, v0 : UInt32) : Void
+fun glUniform1uiEXT(location : Int32, v0 : UInt32)
   Proc(Int32, UInt32, Nil).new(GL::Loader.command(2398, "glUniform1uiEXT"), Pointer(Void).null).call(location, v0)
 end
-fun glUniform1uiv(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform1uiv(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2399, "glUniform1uiv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform1uivEXT(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform1uivEXT(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2400, "glUniform1uivEXT"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2d(location : Int32, x : Float64, y : Float64) : Void
+fun glUniform2d(location : Int32, x : Float64, y : Float64)
   Proc(Int32, Float64, Float64, Nil).new(GL::Loader.command(2401, "glUniform2d"), Pointer(Void).null).call(location, x, y)
 end
-fun glUniform2dv(location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glUniform2dv(location : Int32, count : Int32, value : Pointer(Float64))
   Proc(Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2402, "glUniform2dv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2f(location : Int32, v0 : Float32, v1 : Float32) : Void
+fun glUniform2f(location : Int32, v0 : Float32, v1 : Float32)
   Proc(Int32, Float32, Float32, Nil).new(GL::Loader.command(2403, "glUniform2f"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2fARB(location : Int32, v0 : Float32, v1 : Float32) : Void
+fun glUniform2fARB(location : Int32, v0 : Float32, v1 : Float32)
   Proc(Int32, Float32, Float32, Nil).new(GL::Loader.command(2404, "glUniform2fARB"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2fv(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform2fv(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2405, "glUniform2fv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2fvARB(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform2fvARB(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2406, "glUniform2fvARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2i(location : Int32, v0 : Int32, v1 : Int32) : Void
+fun glUniform2i(location : Int32, v0 : Int32, v1 : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2407, "glUniform2i"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2i64ARB(location : Int32, x : Int64, y : Int64) : Void
+fun glUniform2i64ARB(location : Int32, x : Int64, y : Int64)
   Proc(Int32, Int64, Int64, Nil).new(GL::Loader.command(2408, "glUniform2i64ARB"), Pointer(Void).null).call(location, x, y)
 end
-fun glUniform2i64NV(location : Int32, x : Int64, y : Int64) : Void
+fun glUniform2i64NV(location : Int32, x : Int64, y : Int64)
   Proc(Int32, Int64, Int64, Nil).new(GL::Loader.command(2409, "glUniform2i64NV"), Pointer(Void).null).call(location, x, y)
 end
-fun glUniform2i64vARB(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform2i64vARB(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2410, "glUniform2i64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2i64vNV(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform2i64vNV(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2411, "glUniform2i64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2iARB(location : Int32, v0 : Int32, v1 : Int32) : Void
+fun glUniform2iARB(location : Int32, v0 : Int32, v1 : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2412, "glUniform2iARB"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2iv(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform2iv(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2413, "glUniform2iv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2ivARB(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform2ivARB(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2414, "glUniform2ivARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2ui(location : Int32, v0 : UInt32, v1 : UInt32) : Void
+fun glUniform2ui(location : Int32, v0 : UInt32, v1 : UInt32)
   Proc(Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2415, "glUniform2ui"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2ui64ARB(location : Int32, x : UInt64, y : UInt64) : Void
+fun glUniform2ui64ARB(location : Int32, x : UInt64, y : UInt64)
   Proc(Int32, UInt64, UInt64, Nil).new(GL::Loader.command(2416, "glUniform2ui64ARB"), Pointer(Void).null).call(location, x, y)
 end
-fun glUniform2ui64NV(location : Int32, x : UInt64, y : UInt64) : Void
+fun glUniform2ui64NV(location : Int32, x : UInt64, y : UInt64)
   Proc(Int32, UInt64, UInt64, Nil).new(GL::Loader.command(2417, "glUniform2ui64NV"), Pointer(Void).null).call(location, x, y)
 end
-fun glUniform2ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform2ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2418, "glUniform2ui64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform2ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2419, "glUniform2ui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2uiEXT(location : Int32, v0 : UInt32, v1 : UInt32) : Void
+fun glUniform2uiEXT(location : Int32, v0 : UInt32, v1 : UInt32)
   Proc(Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2420, "glUniform2uiEXT"), Pointer(Void).null).call(location, v0, v1)
 end
-fun glUniform2uiv(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform2uiv(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2421, "glUniform2uiv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform2uivEXT(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform2uivEXT(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2422, "glUniform2uivEXT"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3d(location : Int32, x : Float64, y : Float64, z : Float64) : Void
+fun glUniform3d(location : Int32, x : Float64, y : Float64, z : Float64)
   Proc(Int32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2423, "glUniform3d"), Pointer(Void).null).call(location, x, y, z)
 end
-fun glUniform3dv(location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glUniform3dv(location : Int32, count : Int32, value : Pointer(Float64))
   Proc(Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2424, "glUniform3dv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3f(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32) : Void
+fun glUniform3f(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32)
   Proc(Int32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2425, "glUniform3f"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3fARB(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32) : Void
+fun glUniform3fARB(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32)
   Proc(Int32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2426, "glUniform3fARB"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3fv(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform3fv(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2427, "glUniform3fv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3fvARB(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform3fvARB(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2428, "glUniform3fvARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3i(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32) : Void
+fun glUniform3i(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2429, "glUniform3i"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3i64ARB(location : Int32, x : Int64, y : Int64, z : Int64) : Void
+fun glUniform3i64ARB(location : Int32, x : Int64, y : Int64, z : Int64)
   Proc(Int32, Int64, Int64, Int64, Nil).new(GL::Loader.command(2430, "glUniform3i64ARB"), Pointer(Void).null).call(location, x, y, z)
 end
-fun glUniform3i64NV(location : Int32, x : Int64, y : Int64, z : Int64) : Void
+fun glUniform3i64NV(location : Int32, x : Int64, y : Int64, z : Int64)
   Proc(Int32, Int64, Int64, Int64, Nil).new(GL::Loader.command(2431, "glUniform3i64NV"), Pointer(Void).null).call(location, x, y, z)
 end
-fun glUniform3i64vARB(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform3i64vARB(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2432, "glUniform3i64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3i64vNV(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform3i64vNV(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2433, "glUniform3i64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3iARB(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32) : Void
+fun glUniform3iARB(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2434, "glUniform3iARB"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3iv(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform3iv(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2435, "glUniform3iv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3ivARB(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform3ivARB(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2436, "glUniform3ivARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3ui(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32) : Void
+fun glUniform3ui(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32)
   Proc(Int32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2437, "glUniform3ui"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3ui64ARB(location : Int32, x : UInt64, y : UInt64, z : UInt64) : Void
+fun glUniform3ui64ARB(location : Int32, x : UInt64, y : UInt64, z : UInt64)
   Proc(Int32, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2438, "glUniform3ui64ARB"), Pointer(Void).null).call(location, x, y, z)
 end
-fun glUniform3ui64NV(location : Int32, x : UInt64, y : UInt64, z : UInt64) : Void
+fun glUniform3ui64NV(location : Int32, x : UInt64, y : UInt64, z : UInt64)
   Proc(Int32, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2439, "glUniform3ui64NV"), Pointer(Void).null).call(location, x, y, z)
 end
-fun glUniform3ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform3ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2440, "glUniform3ui64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform3ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2441, "glUniform3ui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3uiEXT(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32) : Void
+fun glUniform3uiEXT(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32)
   Proc(Int32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2442, "glUniform3uiEXT"), Pointer(Void).null).call(location, v0, v1, v2)
 end
-fun glUniform3uiv(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform3uiv(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2443, "glUniform3uiv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform3uivEXT(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform3uivEXT(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2444, "glUniform3uivEXT"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4d(location : Int32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glUniform4d(location : Int32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(Int32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2445, "glUniform4d"), Pointer(Void).null).call(location, x, y, z, w)
 end
-fun glUniform4dv(location : Int32, count : Int32, value : Pointer(Float64)) : Void
+fun glUniform4dv(location : Int32, count : Int32, value : Pointer(Float64))
   Proc(Int32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2446, "glUniform4dv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4f(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32) : Void
+fun glUniform4f(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32)
   Proc(Int32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2447, "glUniform4f"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4fARB(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32) : Void
+fun glUniform4fARB(location : Int32, v0 : Float32, v1 : Float32, v2 : Float32, v3 : Float32)
   Proc(Int32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2448, "glUniform4fARB"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4fv(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform4fv(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2449, "glUniform4fv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4fvARB(location : Int32, count : Int32, value : Pointer(Float32)) : Void
+fun glUniform4fvARB(location : Int32, count : Int32, value : Pointer(Float32))
   Proc(Int32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2450, "glUniform4fvARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4i(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32) : Void
+fun glUniform4i(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2451, "glUniform4i"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4i64ARB(location : Int32, x : Int64, y : Int64, z : Int64, w : Int64) : Void
+fun glUniform4i64ARB(location : Int32, x : Int64, y : Int64, z : Int64, w : Int64)
   Proc(Int32, Int64, Int64, Int64, Int64, Nil).new(GL::Loader.command(2452, "glUniform4i64ARB"), Pointer(Void).null).call(location, x, y, z, w)
 end
-fun glUniform4i64NV(location : Int32, x : Int64, y : Int64, z : Int64, w : Int64) : Void
+fun glUniform4i64NV(location : Int32, x : Int64, y : Int64, z : Int64, w : Int64)
   Proc(Int32, Int64, Int64, Int64, Int64, Nil).new(GL::Loader.command(2453, "glUniform4i64NV"), Pointer(Void).null).call(location, x, y, z, w)
 end
-fun glUniform4i64vARB(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform4i64vARB(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2454, "glUniform4i64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4i64vNV(location : Int32, count : Int32, value : Pointer(Int64)) : Void
+fun glUniform4i64vNV(location : Int32, count : Int32, value : Pointer(Int64))
   Proc(Int32, Int32, Pointer(Int64), Nil).new(GL::Loader.command(2455, "glUniform4i64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4iARB(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32) : Void
+fun glUniform4iARB(location : Int32, v0 : Int32, v1 : Int32, v2 : Int32, v3 : Int32)
   Proc(Int32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2456, "glUniform4iARB"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4iv(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform4iv(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2457, "glUniform4iv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4ivARB(location : Int32, count : Int32, value : Pointer(Int32)) : Void
+fun glUniform4ivARB(location : Int32, count : Int32, value : Pointer(Int32))
   Proc(Int32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2458, "glUniform4ivARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4ui(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32) : Void
+fun glUniform4ui(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32)
   Proc(Int32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2459, "glUniform4ui"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4ui64ARB(location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64) : Void
+fun glUniform4ui64ARB(location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64)
   Proc(Int32, UInt64, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2460, "glUniform4ui64ARB"), Pointer(Void).null).call(location, x, y, z, w)
 end
-fun glUniform4ui64NV(location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64) : Void
+fun glUniform4ui64NV(location : Int32, x : UInt64, y : UInt64, z : UInt64, w : UInt64)
   Proc(Int32, UInt64, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2461, "glUniform4ui64NV"), Pointer(Void).null).call(location, x, y, z, w)
 end
-fun glUniform4ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform4ui64vARB(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2462, "glUniform4ui64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniform4ui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2463, "glUniform4ui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4uiEXT(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32) : Void
+fun glUniform4uiEXT(location : Int32, v0 : UInt32, v1 : UInt32, v2 : UInt32, v3 : UInt32)
   Proc(Int32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2464, "glUniform4uiEXT"), Pointer(Void).null).call(location, v0, v1, v2, v3)
 end
-fun glUniform4uiv(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform4uiv(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2465, "glUniform4uiv"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniform4uivEXT(location : Int32, count : Int32, value : Pointer(UInt32)) : Void
+fun glUniform4uivEXT(location : Int32, count : Int32, value : Pointer(UInt32))
   Proc(Int32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2466, "glUniform4uivEXT"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniformBlockBinding(program : UInt32, uniform_block_index : UInt32, uniform_block_binding : UInt32) : Void
+fun glUniformBlockBinding(program : UInt32, uniform_block_index : UInt32, uniform_block_binding : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2467, "glUniformBlockBinding"), Pointer(Void).null).call(program, uniform_block_index, uniform_block_binding)
 end
-fun glUniformBufferEXT(program : UInt32, location : Int32, buffer : UInt32) : Void
+fun glUniformBufferEXT(program : UInt32, location : Int32, buffer : UInt32)
   Proc(UInt32, Int32, UInt32, Nil).new(GL::Loader.command(2468, "glUniformBufferEXT"), Pointer(Void).null).call(program, location, buffer)
 end
-fun glUniformHandleui64ARB(location : Int32, value : UInt64) : Void
+fun glUniformHandleui64ARB(location : Int32, value : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2469, "glUniformHandleui64ARB"), Pointer(Void).null).call(location, value)
 end
-fun glUniformHandleui64IMG(location : Int32, value : UInt64) : Void
+fun glUniformHandleui64IMG(location : Int32, value : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2470, "glUniformHandleui64IMG"), Pointer(Void).null).call(location, value)
 end
-fun glUniformHandleui64NV(location : Int32, value : UInt64) : Void
+fun glUniformHandleui64NV(location : Int32, value : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2471, "glUniformHandleui64NV"), Pointer(Void).null).call(location, value)
 end
-fun glUniformHandleui64vARB(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniformHandleui64vARB(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2472, "glUniformHandleui64vARB"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniformHandleui64vIMG(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniformHandleui64vIMG(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2473, "glUniformHandleui64vIMG"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniformHandleui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniformHandleui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2474, "glUniformHandleui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUniformMatrix2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2475, "glUniformMatrix2dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2476, "glUniformMatrix2fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2477, "glUniformMatrix2fvARB"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix2x3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2478, "glUniformMatrix2x3dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2x3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2479, "glUniformMatrix2x3fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x3fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2x3fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2480, "glUniformMatrix2x3fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix2x4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2481, "glUniformMatrix2x4dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2x4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2482, "glUniformMatrix2x4fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix2x4fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix2x4fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2483, "glUniformMatrix2x4fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2484, "glUniformMatrix3dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2485, "glUniformMatrix3fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2486, "glUniformMatrix3fvARB"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix3x2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2487, "glUniformMatrix3x2dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3x2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2488, "glUniformMatrix3x2fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x2fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3x2fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2489, "glUniformMatrix3x2fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix3x4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2490, "glUniformMatrix3x4dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3x4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2491, "glUniformMatrix3x4fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix3x4fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix3x4fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2492, "glUniformMatrix3x4fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix4dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2493, "glUniformMatrix4dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2494, "glUniformMatrix4fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4fvARB(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2495, "glUniformMatrix4fvARB"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix4x2dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2496, "glUniformMatrix4x2dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4x2fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2497, "glUniformMatrix4x2fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x2fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4x2fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2498, "glUniformMatrix4x2fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64)) : Void
+fun glUniformMatrix4x3dv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float64))
   Proc(Int32, Int32, UInt8, Pointer(Float64), Nil).new(GL::Loader.command(2499, "glUniformMatrix4x3dv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4x3fv(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2500, "glUniformMatrix4x3fv"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformMatrix4x3fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32)) : Void
+fun glUniformMatrix4x3fvNV(location : Int32, count : Int32, transpose : UInt8, value : Pointer(Float32))
   Proc(Int32, Int32, UInt8, Pointer(Float32), Nil).new(GL::Loader.command(2501, "glUniformMatrix4x3fvNV"), Pointer(Void).null).call(location, count, transpose, value)
 end
-fun glUniformSubroutinesuiv(shadertype : UInt32, count : Int32, indices : Pointer(UInt32)) : Void
+fun glUniformSubroutinesuiv(shadertype : UInt32, count : Int32, indices : Pointer(UInt32))
   Proc(UInt32, Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2502, "glUniformSubroutinesuiv"), Pointer(Void).null).call(shadertype, count, indices)
 end
-fun glUniformui64NV(location : Int32, value : UInt64) : Void
+fun glUniformui64NV(location : Int32, value : UInt64)
   Proc(Int32, UInt64, Nil).new(GL::Loader.command(2503, "glUniformui64NV"), Pointer(Void).null).call(location, value)
 end
-fun glUniformui64vNV(location : Int32, count : Int32, value : Pointer(UInt64)) : Void
+fun glUniformui64vNV(location : Int32, count : Int32, value : Pointer(UInt64))
   Proc(Int32, Int32, Pointer(UInt64), Nil).new(GL::Loader.command(2504, "glUniformui64vNV"), Pointer(Void).null).call(location, count, value)
 end
-fun glUnlockArraysEXT : Void
+fun glUnlockArraysEXT
   Proc(Nil).new(GL::Loader.command(2505, "glUnlockArraysEXT"), Pointer(Void).null).call
 end
 fun glUnmapBuffer(target : UInt32) : UInt8
@@ -7536,46 +7536,46 @@ end
 fun glUnmapNamedBufferEXT(buffer : UInt32) : UInt8
   Proc(UInt32, UInt8).new(GL::Loader.command(2510, "glUnmapNamedBufferEXT"), Pointer(Void).null).call(buffer)
 end
-fun glUnmapObjectBufferATI(buffer : UInt32) : Void
+fun glUnmapObjectBufferATI(buffer : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2511, "glUnmapObjectBufferATI"), Pointer(Void).null).call(buffer)
 end
-fun glUnmapTexture2DINTEL(texture : UInt32, level : Int32) : Void
+fun glUnmapTexture2DINTEL(texture : UInt32, level : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2512, "glUnmapTexture2DINTEL"), Pointer(Void).null).call(texture, level)
 end
-fun glUpdateObjectBufferATI(buffer : UInt32, offset : UInt32, size : Int32, pointer : Pointer(Void), preserve : UInt32) : Void
+fun glUpdateObjectBufferATI(buffer : UInt32, offset : UInt32, size : Int32, pointer : Pointer(Void), preserve : UInt32)
   Proc(UInt32, UInt32, Int32, Pointer(Void), UInt32, Nil).new(GL::Loader.command(2513, "glUpdateObjectBufferATI"), Pointer(Void).null).call(buffer, offset, size, pointer, preserve)
 end
-fun glUploadGpuMaskNVX(mask : UInt32) : Void
+fun glUploadGpuMaskNVX(mask : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2514, "glUploadGpuMaskNVX"), Pointer(Void).null).call(mask)
 end
-fun glUseProgram(program : UInt32) : Void
+fun glUseProgram(program : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2515, "glUseProgram"), Pointer(Void).null).call(program)
 end
-fun glUseProgramObjectARB(program_obj : LibGL::HandleARB) : Void
+fun glUseProgramObjectARB(program_obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, Nil).new(GL::Loader.command(2516, "glUseProgramObjectARB"), Pointer(Void).null).call(program_obj)
 end
-fun glUseProgramStages(pipeline : UInt32, stages : UInt32, program : UInt32) : Void
+fun glUseProgramStages(pipeline : UInt32, stages : UInt32, program : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2517, "glUseProgramStages"), Pointer(Void).null).call(pipeline, stages, program)
 end
-fun glUseProgramStagesEXT(pipeline : UInt32, stages : UInt32, program : UInt32) : Void
+fun glUseProgramStagesEXT(pipeline : UInt32, stages : UInt32, program : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2518, "glUseProgramStagesEXT"), Pointer(Void).null).call(pipeline, stages, program)
 end
-fun glUseShaderProgramEXT(type_ : UInt32, program : UInt32) : Void
+fun glUseShaderProgramEXT(type_ : UInt32, program : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2519, "glUseShaderProgramEXT"), Pointer(Void).null).call(type_, program)
 end
-fun glVDPAUFiniNV : Void
+fun glVDPAUFiniNV
   Proc(Nil).new(GL::Loader.command(2520, "glVDPAUFiniNV"), Pointer(Void).null).call
 end
-fun glVDPAUGetSurfaceivNV(surface : LibGL::IntPtr, pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32)) : Void
+fun glVDPAUGetSurfaceivNV(surface : LibGL::IntPtr, pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32))
   Proc(LibGL::IntPtr, UInt32, Int32, Pointer(Int32), Pointer(Int32), Nil).new(GL::Loader.command(2521, "glVDPAUGetSurfaceivNV"), Pointer(Void).null).call(surface, pname, count, length, values)
 end
-fun glVDPAUInitNV(vdp_device : Pointer(Void), get_proc_address : Pointer(Void)) : Void
+fun glVDPAUInitNV(vdp_device : Pointer(Void), get_proc_address : Pointer(Void))
   Proc(Pointer(Void), Pointer(Void), Nil).new(GL::Loader.command(2522, "glVDPAUInitNV"), Pointer(Void).null).call(vdp_device, get_proc_address)
 end
 fun glVDPAUIsSurfaceNV(surface : LibGL::IntPtr) : UInt8
   Proc(LibGL::IntPtr, UInt8).new(GL::Loader.command(2523, "glVDPAUIsSurfaceNV"), Pointer(Void).null).call(surface)
 end
-fun glVDPAUMapSurfacesNV(num_surfaces : Int32, surfaces : Pointer(LibGL::IntPtr)) : Void
+fun glVDPAUMapSurfacesNV(num_surfaces : Int32, surfaces : Pointer(LibGL::IntPtr))
   Proc(Int32, Pointer(LibGL::IntPtr), Nil).new(GL::Loader.command(2524, "glVDPAUMapSurfacesNV"), Pointer(Void).null).call(num_surfaces, surfaces)
 end
 fun glVDPAURegisterOutputSurfaceNV(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32)) : LibGL::IntPtr
@@ -7587,1314 +7587,1314 @@ end
 fun glVDPAURegisterVideoSurfaceWithPictureStructureNV(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32), is_frame_structure : UInt8) : LibGL::IntPtr
   Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), UInt8, LibGL::IntPtr).new(GL::Loader.command(2527, "glVDPAURegisterVideoSurfaceWithPictureStructureNV"), Pointer(Void).null).call(vdp_surface, target, num_texture_names, texture_names, is_frame_structure)
 end
-fun glVDPAUSurfaceAccessNV(surface : LibGL::IntPtr, access : UInt32) : Void
+fun glVDPAUSurfaceAccessNV(surface : LibGL::IntPtr, access : UInt32)
   Proc(LibGL::IntPtr, UInt32, Nil).new(GL::Loader.command(2528, "glVDPAUSurfaceAccessNV"), Pointer(Void).null).call(surface, access)
 end
-fun glVDPAUUnmapSurfacesNV(num_surface : Int32, surfaces : Pointer(LibGL::IntPtr)) : Void
+fun glVDPAUUnmapSurfacesNV(num_surface : Int32, surfaces : Pointer(LibGL::IntPtr))
   Proc(Int32, Pointer(LibGL::IntPtr), Nil).new(GL::Loader.command(2529, "glVDPAUUnmapSurfacesNV"), Pointer(Void).null).call(num_surface, surfaces)
 end
-fun glVDPAUUnregisterSurfaceNV(surface : LibGL::IntPtr) : Void
+fun glVDPAUUnregisterSurfaceNV(surface : LibGL::IntPtr)
   Proc(LibGL::IntPtr, Nil).new(GL::Loader.command(2530, "glVDPAUUnregisterSurfaceNV"), Pointer(Void).null).call(surface)
 end
-fun glValidateProgram(program : UInt32) : Void
+fun glValidateProgram(program : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2531, "glValidateProgram"), Pointer(Void).null).call(program)
 end
-fun glValidateProgramARB(program_obj : LibGL::HandleARB) : Void
+fun glValidateProgramARB(program_obj : LibGL::HandleARB)
   Proc(LibGL::HandleARB, Nil).new(GL::Loader.command(2532, "glValidateProgramARB"), Pointer(Void).null).call(program_obj)
 end
-fun glValidateProgramPipeline(pipeline : UInt32) : Void
+fun glValidateProgramPipeline(pipeline : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2533, "glValidateProgramPipeline"), Pointer(Void).null).call(pipeline)
 end
-fun glValidateProgramPipelineEXT(pipeline : UInt32) : Void
+fun glValidateProgramPipelineEXT(pipeline : UInt32)
   Proc(UInt32, Nil).new(GL::Loader.command(2534, "glValidateProgramPipelineEXT"), Pointer(Void).null).call(pipeline)
 end
-fun glVariantArrayObjectATI(id : UInt32, type_ : UInt32, stride : Int32, buffer : UInt32, offset : UInt32) : Void
+fun glVariantArrayObjectATI(id : UInt32, type_ : UInt32, stride : Int32, buffer : UInt32, offset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2535, "glVariantArrayObjectATI"), Pointer(Void).null).call(id, type_, stride, buffer, offset)
 end
-fun glVariantPointerEXT(id : UInt32, type_ : UInt32, stride : UInt32, addr : Pointer(Void)) : Void
+fun glVariantPointerEXT(id : UInt32, type_ : UInt32, stride : UInt32, addr : Pointer(Void))
   Proc(UInt32, UInt32, UInt32, Pointer(Void), Nil).new(GL::Loader.command(2536, "glVariantPointerEXT"), Pointer(Void).null).call(id, type_, stride, addr)
 end
-fun glVariantbvEXT(id : UInt32, addr : Pointer(Int8)) : Void
+fun glVariantbvEXT(id : UInt32, addr : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2537, "glVariantbvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantdvEXT(id : UInt32, addr : Pointer(Float64)) : Void
+fun glVariantdvEXT(id : UInt32, addr : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2538, "glVariantdvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantfvEXT(id : UInt32, addr : Pointer(Float32)) : Void
+fun glVariantfvEXT(id : UInt32, addr : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2539, "glVariantfvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantivEXT(id : UInt32, addr : Pointer(Int32)) : Void
+fun glVariantivEXT(id : UInt32, addr : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2540, "glVariantivEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantsvEXT(id : UInt32, addr : Pointer(Int16)) : Void
+fun glVariantsvEXT(id : UInt32, addr : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2541, "glVariantsvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantubvEXT(id : UInt32, addr : Pointer(UInt8)) : Void
+fun glVariantubvEXT(id : UInt32, addr : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2542, "glVariantubvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantuivEXT(id : UInt32, addr : Pointer(UInt32)) : Void
+fun glVariantuivEXT(id : UInt32, addr : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2543, "glVariantuivEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVariantusvEXT(id : UInt32, addr : Pointer(UInt16)) : Void
+fun glVariantusvEXT(id : UInt32, addr : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2544, "glVariantusvEXT"), Pointer(Void).null).call(id, addr)
 end
-fun glVertex2bOES(x : Int8, y : Int8) : Void
+fun glVertex2bOES(x : Int8, y : Int8)
   Proc(Int8, Int8, Nil).new(GL::Loader.command(2545, "glVertex2bOES"), Pointer(Void).null).call(x, y)
 end
-fun glVertex2bvOES(coords : Pointer(Int8)) : Void
+fun glVertex2bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2546, "glVertex2bvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertex2hNV(x : UInt16, y : UInt16) : Void
+fun glVertex2hNV(x : UInt16, y : UInt16)
   Proc(UInt16, UInt16, Nil).new(GL::Loader.command(2547, "glVertex2hNV"), Pointer(Void).null).call(x, y)
 end
-fun glVertex2hvNV(v : Pointer(UInt16)) : Void
+fun glVertex2hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2548, "glVertex2hvNV"), Pointer(Void).null).call(v)
 end
-fun glVertex2xOES(x : Int32) : Void
+fun glVertex2xOES(x : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(2549, "glVertex2xOES"), Pointer(Void).null).call(x)
 end
-fun glVertex2xvOES(coords : Pointer(Int32)) : Void
+fun glVertex2xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2550, "glVertex2xvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertex3bOES(x : Int8, y : Int8, z : Int8) : Void
+fun glVertex3bOES(x : Int8, y : Int8, z : Int8)
   Proc(Int8, Int8, Int8, Nil).new(GL::Loader.command(2551, "glVertex3bOES"), Pointer(Void).null).call(x, y, z)
 end
-fun glVertex3bvOES(coords : Pointer(Int8)) : Void
+fun glVertex3bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2552, "glVertex3bvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertex3hNV(x : UInt16, y : UInt16, z : UInt16) : Void
+fun glVertex3hNV(x : UInt16, y : UInt16, z : UInt16)
   Proc(UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2553, "glVertex3hNV"), Pointer(Void).null).call(x, y, z)
 end
-fun glVertex3hvNV(v : Pointer(UInt16)) : Void
+fun glVertex3hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2554, "glVertex3hvNV"), Pointer(Void).null).call(v)
 end
-fun glVertex3xOES(x : Int32, y : Int32) : Void
+fun glVertex3xOES(x : Int32, y : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2555, "glVertex3xOES"), Pointer(Void).null).call(x, y)
 end
-fun glVertex3xvOES(coords : Pointer(Int32)) : Void
+fun glVertex3xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2556, "glVertex3xvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertex4bOES(x : Int8, y : Int8, z : Int8, w : Int8) : Void
+fun glVertex4bOES(x : Int8, y : Int8, z : Int8, w : Int8)
   Proc(Int8, Int8, Int8, Int8, Nil).new(GL::Loader.command(2557, "glVertex4bOES"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glVertex4bvOES(coords : Pointer(Int8)) : Void
+fun glVertex4bvOES(coords : Pointer(Int8))
   Proc(Pointer(Int8), Nil).new(GL::Loader.command(2558, "glVertex4bvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertex4hNV(x : UInt16, y : UInt16, z : UInt16, w : UInt16) : Void
+fun glVertex4hNV(x : UInt16, y : UInt16, z : UInt16, w : UInt16)
   Proc(UInt16, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2559, "glVertex4hNV"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glVertex4hvNV(v : Pointer(UInt16)) : Void
+fun glVertex4hvNV(v : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2560, "glVertex4hvNV"), Pointer(Void).null).call(v)
 end
-fun glVertex4xOES(x : Int32, y : Int32, z : Int32) : Void
+fun glVertex4xOES(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2561, "glVertex4xOES"), Pointer(Void).null).call(x, y, z)
 end
-fun glVertex4xvOES(coords : Pointer(Int32)) : Void
+fun glVertex4xvOES(coords : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2562, "glVertex4xvOES"), Pointer(Void).null).call(coords)
 end
-fun glVertexArrayAttribBinding(vaobj : UInt32, attribindex : UInt32, bindingindex : UInt32) : Void
+fun glVertexArrayAttribBinding(vaobj : UInt32, attribindex : UInt32, bindingindex : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2563, "glVertexArrayAttribBinding"), Pointer(Void).null).call(vaobj, attribindex, bindingindex)
 end
-fun glVertexArrayAttribFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32) : Void
+fun glVertexArrayAttribFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2564, "glVertexArrayAttribFormat"), Pointer(Void).null).call(vaobj, attribindex, size, type_, normalized, relativeoffset)
 end
-fun glVertexArrayAttribIFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexArrayAttribIFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2565, "glVertexArrayAttribIFormat"), Pointer(Void).null).call(vaobj, attribindex, size, type_, relativeoffset)
 end
-fun glVertexArrayAttribLFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexArrayAttribLFormat(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2566, "glVertexArrayAttribLFormat"), Pointer(Void).null).call(vaobj, attribindex, size, type_, relativeoffset)
 end
-fun glVertexArrayBindVertexBufferEXT(vaobj : UInt32, bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32) : Void
+fun glVertexArrayBindVertexBufferEXT(vaobj : UInt32, bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(GL::Loader.command(2567, "glVertexArrayBindVertexBufferEXT"), Pointer(Void).null).call(vaobj, bindingindex, buffer, offset, stride)
 end
-fun glVertexArrayBindingDivisor(vaobj : UInt32, bindingindex : UInt32, divisor : UInt32) : Void
+fun glVertexArrayBindingDivisor(vaobj : UInt32, bindingindex : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2568, "glVertexArrayBindingDivisor"), Pointer(Void).null).call(vaobj, bindingindex, divisor)
 end
-fun glVertexArrayColorOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayColorOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2569, "glVertexArrayColorOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, size, type_, stride, offset)
 end
-fun glVertexArrayEdgeFlagOffsetEXT(vaobj : UInt32, buffer : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayEdgeFlagOffsetEXT(vaobj : UInt32, buffer : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2570, "glVertexArrayEdgeFlagOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, stride, offset)
 end
-fun glVertexArrayElementBuffer(vaobj : UInt32, buffer : UInt32) : Void
+fun glVertexArrayElementBuffer(vaobj : UInt32, buffer : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2571, "glVertexArrayElementBuffer"), Pointer(Void).null).call(vaobj, buffer)
 end
-fun glVertexArrayFogCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayFogCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2572, "glVertexArrayFogCoordOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, type_, stride, offset)
 end
-fun glVertexArrayIndexOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayIndexOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2573, "glVertexArrayIndexOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, type_, stride, offset)
 end
-fun glVertexArrayMultiTexCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, texunit : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayMultiTexCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, texunit : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2574, "glVertexArrayMultiTexCoordOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, texunit, size, type_, stride, offset)
 end
-fun glVertexArrayNormalOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayNormalOffsetEXT(vaobj : UInt32, buffer : UInt32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2575, "glVertexArrayNormalOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, type_, stride, offset)
 end
-fun glVertexArrayParameteriAPPLE(pname : UInt32, param : Int32) : Void
+fun glVertexArrayParameteriAPPLE(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2576, "glVertexArrayParameteriAPPLE"), Pointer(Void).null).call(pname, param)
 end
-fun glVertexArrayRangeAPPLE(length : Int32, pointer : Pointer(Void)) : Void
+fun glVertexArrayRangeAPPLE(length : Int32, pointer : Pointer(Void))
   Proc(Int32, Pointer(Void), Nil).new(GL::Loader.command(2577, "glVertexArrayRangeAPPLE"), Pointer(Void).null).call(length, pointer)
 end
-fun glVertexArrayRangeNV(length : Int32, pointer : Pointer(Void)) : Void
+fun glVertexArrayRangeNV(length : Int32, pointer : Pointer(Void))
   Proc(Int32, Pointer(Void), Nil).new(GL::Loader.command(2578, "glVertexArrayRangeNV"), Pointer(Void).null).call(length, pointer)
 end
-fun glVertexArraySecondaryColorOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArraySecondaryColorOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2579, "glVertexArraySecondaryColorOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, size, type_, stride, offset)
 end
-fun glVertexArrayTexCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayTexCoordOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2580, "glVertexArrayTexCoordOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, size, type_, stride, offset)
 end
-fun glVertexArrayVertexAttribBindingEXT(vaobj : UInt32, attribindex : UInt32, bindingindex : UInt32) : Void
+fun glVertexArrayVertexAttribBindingEXT(vaobj : UInt32, attribindex : UInt32, bindingindex : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2581, "glVertexArrayVertexAttribBindingEXT"), Pointer(Void).null).call(vaobj, attribindex, bindingindex)
 end
-fun glVertexArrayVertexAttribDivisorEXT(vaobj : UInt32, index : UInt32, divisor : UInt32) : Void
+fun glVertexArrayVertexAttribDivisorEXT(vaobj : UInt32, index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2582, "glVertexArrayVertexAttribDivisorEXT"), Pointer(Void).null).call(vaobj, index, divisor)
 end
-fun glVertexArrayVertexAttribFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32) : Void
+fun glVertexArrayVertexAttribFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2583, "glVertexArrayVertexAttribFormatEXT"), Pointer(Void).null).call(vaobj, attribindex, size, type_, normalized, relativeoffset)
 end
-fun glVertexArrayVertexAttribIFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexArrayVertexAttribIFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2584, "glVertexArrayVertexAttribIFormatEXT"), Pointer(Void).null).call(vaobj, attribindex, size, type_, relativeoffset)
 end
-fun glVertexArrayVertexAttribIOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayVertexAttribIOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2585, "glVertexArrayVertexAttribIOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, index, size, type_, stride, offset)
 end
-fun glVertexArrayVertexAttribLFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexArrayVertexAttribLFormatEXT(vaobj : UInt32, attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2586, "glVertexArrayVertexAttribLFormatEXT"), Pointer(Void).null).call(vaobj, attribindex, size, type_, relativeoffset)
 end
-fun glVertexArrayVertexAttribLOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayVertexAttribLOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2587, "glVertexArrayVertexAttribLOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, index, size, type_, stride, offset)
 end
-fun glVertexArrayVertexAttribOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayVertexAttribOffsetEXT(vaobj : UInt32, buffer : UInt32, index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, UInt32, Int32, UInt32, UInt8, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2588, "glVertexArrayVertexAttribOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, index, size, type_, normalized, stride, offset)
 end
-fun glVertexArrayVertexBindingDivisorEXT(vaobj : UInt32, bindingindex : UInt32, divisor : UInt32) : Void
+fun glVertexArrayVertexBindingDivisorEXT(vaobj : UInt32, bindingindex : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2589, "glVertexArrayVertexBindingDivisorEXT"), Pointer(Void).null).call(vaobj, bindingindex, divisor)
 end
-fun glVertexArrayVertexBuffer(vaobj : UInt32, bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32) : Void
+fun glVertexArrayVertexBuffer(vaobj : UInt32, bindingindex : UInt32, buffer : UInt32, offset : LibGL::IntPtr, stride : Int32)
   Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(GL::Loader.command(2590, "glVertexArrayVertexBuffer"), Pointer(Void).null).call(vaobj, bindingindex, buffer, offset, stride)
 end
-fun glVertexArrayVertexBuffers(vaobj : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32)) : Void
+fun glVertexArrayVertexBuffers(vaobj : UInt32, first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32))
   Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(Int32), Nil).new(GL::Loader.command(2591, "glVertexArrayVertexBuffers"), Pointer(Void).null).call(vaobj, first, count, buffers, offsets, strides)
 end
-fun glVertexArrayVertexOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr) : Void
+fun glVertexArrayVertexOffsetEXT(vaobj : UInt32, buffer : UInt32, size : Int32, type_ : UInt32, stride : Int32, offset : LibGL::IntPtr)
   Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(GL::Loader.command(2592, "glVertexArrayVertexOffsetEXT"), Pointer(Void).null).call(vaobj, buffer, size, type_, stride, offset)
 end
-fun glVertexAttrib1d(index : UInt32, x : Float64) : Void
+fun glVertexAttrib1d(index : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2593, "glVertexAttrib1d"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1dARB(index : UInt32, x : Float64) : Void
+fun glVertexAttrib1dARB(index : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2594, "glVertexAttrib1dARB"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1dNV(index : UInt32, x : Float64) : Void
+fun glVertexAttrib1dNV(index : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2595, "glVertexAttrib1dNV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib1dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2596, "glVertexAttrib1dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1dvARB(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib1dvARB(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2597, "glVertexAttrib1dvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1dvNV(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib1dvNV(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2598, "glVertexAttrib1dvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1f(index : UInt32, x : Float32) : Void
+fun glVertexAttrib1f(index : UInt32, x : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2599, "glVertexAttrib1f"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1fARB(index : UInt32, x : Float32) : Void
+fun glVertexAttrib1fARB(index : UInt32, x : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2600, "glVertexAttrib1fARB"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1fNV(index : UInt32, x : Float32) : Void
+fun glVertexAttrib1fNV(index : UInt32, x : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2601, "glVertexAttrib1fNV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1fv(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib1fv(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2602, "glVertexAttrib1fv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1fvARB(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib1fvARB(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2603, "glVertexAttrib1fvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1fvNV(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib1fvNV(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2604, "glVertexAttrib1fvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1hNV(index : UInt32, x : UInt16) : Void
+fun glVertexAttrib1hNV(index : UInt32, x : UInt16)
   Proc(UInt32, UInt16, Nil).new(GL::Loader.command(2605, "glVertexAttrib1hNV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1hvNV(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib1hvNV(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2606, "glVertexAttrib1hvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1s(index : UInt32, x : Int16) : Void
+fun glVertexAttrib1s(index : UInt32, x : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(2607, "glVertexAttrib1s"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1sARB(index : UInt32, x : Int16) : Void
+fun glVertexAttrib1sARB(index : UInt32, x : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(2608, "glVertexAttrib1sARB"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1sNV(index : UInt32, x : Int16) : Void
+fun glVertexAttrib1sNV(index : UInt32, x : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(2609, "glVertexAttrib1sNV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttrib1sv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib1sv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2610, "glVertexAttrib1sv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1svARB(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib1svARB(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2611, "glVertexAttrib1svARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib1svNV(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib1svNV(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2612, "glVertexAttrib1svNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2d(index : UInt32, x : Float64, y : Float64) : Void
+fun glVertexAttrib2d(index : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2613, "glVertexAttrib2d"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2dARB(index : UInt32, x : Float64, y : Float64) : Void
+fun glVertexAttrib2dARB(index : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2614, "glVertexAttrib2dARB"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2dNV(index : UInt32, x : Float64, y : Float64) : Void
+fun glVertexAttrib2dNV(index : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2615, "glVertexAttrib2dNV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib2dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2616, "glVertexAttrib2dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2dvARB(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib2dvARB(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2617, "glVertexAttrib2dvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2dvNV(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib2dvNV(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2618, "glVertexAttrib2dvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2f(index : UInt32, x : Float32, y : Float32) : Void
+fun glVertexAttrib2f(index : UInt32, x : Float32, y : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(2619, "glVertexAttrib2f"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2fARB(index : UInt32, x : Float32, y : Float32) : Void
+fun glVertexAttrib2fARB(index : UInt32, x : Float32, y : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(2620, "glVertexAttrib2fARB"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2fNV(index : UInt32, x : Float32, y : Float32) : Void
+fun glVertexAttrib2fNV(index : UInt32, x : Float32, y : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(2621, "glVertexAttrib2fNV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2fv(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib2fv(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2622, "glVertexAttrib2fv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2fvARB(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib2fvARB(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2623, "glVertexAttrib2fvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2fvNV(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib2fvNV(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2624, "glVertexAttrib2fvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2hNV(index : UInt32, x : UInt16, y : UInt16) : Void
+fun glVertexAttrib2hNV(index : UInt32, x : UInt16, y : UInt16)
   Proc(UInt32, UInt16, UInt16, Nil).new(GL::Loader.command(2625, "glVertexAttrib2hNV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2hvNV(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib2hvNV(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2626, "glVertexAttrib2hvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2s(index : UInt32, x : Int16, y : Int16) : Void
+fun glVertexAttrib2s(index : UInt32, x : Int16, y : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(2627, "glVertexAttrib2s"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2sARB(index : UInt32, x : Int16, y : Int16) : Void
+fun glVertexAttrib2sARB(index : UInt32, x : Int16, y : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(2628, "glVertexAttrib2sARB"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2sNV(index : UInt32, x : Int16, y : Int16) : Void
+fun glVertexAttrib2sNV(index : UInt32, x : Int16, y : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(2629, "glVertexAttrib2sNV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttrib2sv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib2sv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2630, "glVertexAttrib2sv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2svARB(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib2svARB(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2631, "glVertexAttrib2svARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib2svNV(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib2svNV(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2632, "glVertexAttrib2svNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3d(index : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexAttrib3d(index : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2633, "glVertexAttrib3d"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3dARB(index : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexAttrib3dARB(index : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2634, "glVertexAttrib3dARB"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3dNV(index : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexAttrib3dNV(index : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2635, "glVertexAttrib3dNV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib3dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2636, "glVertexAttrib3dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3dvARB(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib3dvARB(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2637, "glVertexAttrib3dvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3dvNV(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib3dvNV(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2638, "glVertexAttrib3dvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3f(index : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glVertexAttrib3f(index : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2639, "glVertexAttrib3f"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3fARB(index : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glVertexAttrib3fARB(index : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2640, "glVertexAttrib3fARB"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3fNV(index : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glVertexAttrib3fNV(index : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2641, "glVertexAttrib3fNV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3fv(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib3fv(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2642, "glVertexAttrib3fv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3fvARB(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib3fvARB(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2643, "glVertexAttrib3fvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3fvNV(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib3fvNV(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2644, "glVertexAttrib3fvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3hNV(index : UInt32, x : UInt16, y : UInt16, z : UInt16) : Void
+fun glVertexAttrib3hNV(index : UInt32, x : UInt16, y : UInt16, z : UInt16)
   Proc(UInt32, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2645, "glVertexAttrib3hNV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3hvNV(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib3hvNV(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2646, "glVertexAttrib3hvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3s(index : UInt32, x : Int16, y : Int16, z : Int16) : Void
+fun glVertexAttrib3s(index : UInt32, x : Int16, y : Int16, z : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(2647, "glVertexAttrib3s"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3sARB(index : UInt32, x : Int16, y : Int16, z : Int16) : Void
+fun glVertexAttrib3sARB(index : UInt32, x : Int16, y : Int16, z : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(2648, "glVertexAttrib3sARB"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3sNV(index : UInt32, x : Int16, y : Int16, z : Int16) : Void
+fun glVertexAttrib3sNV(index : UInt32, x : Int16, y : Int16, z : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(2649, "glVertexAttrib3sNV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttrib3sv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib3sv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2650, "glVertexAttrib3sv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3svARB(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib3svARB(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2651, "glVertexAttrib3svARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib3svNV(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib3svNV(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2652, "glVertexAttrib3svNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Nbv(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttrib4Nbv(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2653, "glVertexAttrib4Nbv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NbvARB(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttrib4NbvARB(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2654, "glVertexAttrib4NbvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Niv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttrib4Niv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2655, "glVertexAttrib4Niv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NivARB(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttrib4NivARB(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2656, "glVertexAttrib4NivARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Nsv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib4Nsv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2657, "glVertexAttrib4Nsv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NsvARB(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib4NsvARB(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2658, "glVertexAttrib4NsvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Nub(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8) : Void
+fun glVertexAttrib4Nub(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2659, "glVertexAttrib4Nub"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4NubARB(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8) : Void
+fun glVertexAttrib4NubARB(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2660, "glVertexAttrib4NubARB"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4Nubv(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttrib4Nubv(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2661, "glVertexAttrib4Nubv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NubvARB(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttrib4NubvARB(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2662, "glVertexAttrib4NubvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Nuiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttrib4Nuiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2663, "glVertexAttrib4Nuiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NuivARB(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttrib4NuivARB(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2664, "glVertexAttrib4NuivARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4Nusv(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib4Nusv(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2665, "glVertexAttrib4Nusv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4NusvARB(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib4NusvARB(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2666, "glVertexAttrib4NusvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4bv(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttrib4bv(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2667, "glVertexAttrib4bv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4bvARB(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttrib4bvARB(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2668, "glVertexAttrib4bvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4d(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexAttrib4d(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2669, "glVertexAttrib4d"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4dARB(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexAttrib4dARB(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2670, "glVertexAttrib4dARB"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4dNV(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexAttrib4dNV(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2671, "glVertexAttrib4dNV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib4dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2672, "glVertexAttrib4dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4dvARB(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib4dvARB(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2673, "glVertexAttrib4dvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4dvNV(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttrib4dvNV(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2674, "glVertexAttrib4dvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4f(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glVertexAttrib4f(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2675, "glVertexAttrib4f"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4fARB(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glVertexAttrib4fARB(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2676, "glVertexAttrib4fARB"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4fNV(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glVertexAttrib4fNV(index : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2677, "glVertexAttrib4fNV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4fv(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib4fv(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2678, "glVertexAttrib4fv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4fvARB(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib4fvARB(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2679, "glVertexAttrib4fvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4fvNV(index : UInt32, v : Pointer(Float32)) : Void
+fun glVertexAttrib4fvNV(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2680, "glVertexAttrib4fvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4hNV(index : UInt32, x : UInt16, y : UInt16, z : UInt16, w : UInt16) : Void
+fun glVertexAttrib4hNV(index : UInt32, x : UInt16, y : UInt16, z : UInt16, w : UInt16)
   Proc(UInt32, UInt16, UInt16, UInt16, UInt16, Nil).new(GL::Loader.command(2681, "glVertexAttrib4hNV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4hvNV(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib4hvNV(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2682, "glVertexAttrib4hvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4iv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttrib4iv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2683, "glVertexAttrib4iv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4ivARB(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttrib4ivARB(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2684, "glVertexAttrib4ivARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4s(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16) : Void
+fun glVertexAttrib4s(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(2685, "glVertexAttrib4s"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4sARB(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16) : Void
+fun glVertexAttrib4sARB(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(2686, "glVertexAttrib4sARB"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4sNV(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16) : Void
+fun glVertexAttrib4sNV(index : UInt32, x : Int16, y : Int16, z : Int16, w : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(2687, "glVertexAttrib4sNV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4sv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib4sv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2688, "glVertexAttrib4sv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4svARB(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib4svARB(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2689, "glVertexAttrib4svARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4svNV(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttrib4svNV(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2690, "glVertexAttrib4svNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4ubNV(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8) : Void
+fun glVertexAttrib4ubNV(index : UInt32, x : UInt8, y : UInt8, z : UInt8, w : UInt8)
   Proc(UInt32, UInt8, UInt8, UInt8, UInt8, Nil).new(GL::Loader.command(2691, "glVertexAttrib4ubNV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttrib4ubv(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttrib4ubv(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2692, "glVertexAttrib4ubv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4ubvARB(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttrib4ubvARB(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2693, "glVertexAttrib4ubvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4ubvNV(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttrib4ubvNV(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2694, "glVertexAttrib4ubvNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4uiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttrib4uiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2695, "glVertexAttrib4uiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4uivARB(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttrib4uivARB(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2696, "glVertexAttrib4uivARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4usv(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib4usv(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2697, "glVertexAttrib4usv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttrib4usvARB(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttrib4usvARB(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2698, "glVertexAttrib4usvARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribArrayObjectATI(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, buffer : UInt32, offset : UInt32) : Void
+fun glVertexAttribArrayObjectATI(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, buffer : UInt32, offset : UInt32)
   Proc(UInt32, Int32, UInt32, UInt8, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2699, "glVertexAttribArrayObjectATI"), Pointer(Void).null).call(index, size, type_, normalized, stride, buffer, offset)
 end
-fun glVertexAttribBinding(attribindex : UInt32, bindingindex : UInt32) : Void
+fun glVertexAttribBinding(attribindex : UInt32, bindingindex : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2700, "glVertexAttribBinding"), Pointer(Void).null).call(attribindex, bindingindex)
 end
-fun glVertexAttribDivisor(index : UInt32, divisor : UInt32) : Void
+fun glVertexAttribDivisor(index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2701, "glVertexAttribDivisor"), Pointer(Void).null).call(index, divisor)
 end
-fun glVertexAttribDivisorANGLE(index : UInt32, divisor : UInt32) : Void
+fun glVertexAttribDivisorANGLE(index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2702, "glVertexAttribDivisorANGLE"), Pointer(Void).null).call(index, divisor)
 end
-fun glVertexAttribDivisorARB(index : UInt32, divisor : UInt32) : Void
+fun glVertexAttribDivisorARB(index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2703, "glVertexAttribDivisorARB"), Pointer(Void).null).call(index, divisor)
 end
-fun glVertexAttribDivisorEXT(index : UInt32, divisor : UInt32) : Void
+fun glVertexAttribDivisorEXT(index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2704, "glVertexAttribDivisorEXT"), Pointer(Void).null).call(index, divisor)
 end
-fun glVertexAttribDivisorNV(index : UInt32, divisor : UInt32) : Void
+fun glVertexAttribDivisorNV(index : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2705, "glVertexAttribDivisorNV"), Pointer(Void).null).call(index, divisor)
 end
-fun glVertexAttribFormat(attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32) : Void
+fun glVertexAttribFormat(attribindex : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, relativeoffset : UInt32)
   Proc(UInt32, Int32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2706, "glVertexAttribFormat"), Pointer(Void).null).call(attribindex, size, type_, normalized, relativeoffset)
 end
-fun glVertexAttribFormatNV(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32) : Void
+fun glVertexAttribFormatNV(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32)
   Proc(UInt32, Int32, UInt32, UInt8, Int32, Nil).new(GL::Loader.command(2707, "glVertexAttribFormatNV"), Pointer(Void).null).call(index, size, type_, normalized, stride)
 end
-fun glVertexAttribI1i(index : UInt32, x : Int32) : Void
+fun glVertexAttribI1i(index : UInt32, x : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2708, "glVertexAttribI1i"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribI1iEXT(index : UInt32, x : Int32) : Void
+fun glVertexAttribI1iEXT(index : UInt32, x : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2709, "glVertexAttribI1iEXT"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribI1iv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI1iv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2710, "glVertexAttribI1iv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI1ivEXT(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI1ivEXT(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2711, "glVertexAttribI1ivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI1ui(index : UInt32, x : UInt32) : Void
+fun glVertexAttribI1ui(index : UInt32, x : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2712, "glVertexAttribI1ui"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribI1uiEXT(index : UInt32, x : UInt32) : Void
+fun glVertexAttribI1uiEXT(index : UInt32, x : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2713, "glVertexAttribI1uiEXT"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribI1uiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI1uiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2714, "glVertexAttribI1uiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI1uivEXT(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI1uivEXT(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2715, "glVertexAttribI1uivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI2i(index : UInt32, x : Int32, y : Int32) : Void
+fun glVertexAttribI2i(index : UInt32, x : Int32, y : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(2716, "glVertexAttribI2i"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribI2iEXT(index : UInt32, x : Int32, y : Int32) : Void
+fun glVertexAttribI2iEXT(index : UInt32, x : Int32, y : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(2717, "glVertexAttribI2iEXT"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribI2iv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI2iv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2718, "glVertexAttribI2iv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI2ivEXT(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI2ivEXT(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2719, "glVertexAttribI2ivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI2ui(index : UInt32, x : UInt32, y : UInt32) : Void
+fun glVertexAttribI2ui(index : UInt32, x : UInt32, y : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2720, "glVertexAttribI2ui"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribI2uiEXT(index : UInt32, x : UInt32, y : UInt32) : Void
+fun glVertexAttribI2uiEXT(index : UInt32, x : UInt32, y : UInt32)
   Proc(UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2721, "glVertexAttribI2uiEXT"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribI2uiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI2uiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2722, "glVertexAttribI2uiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI2uivEXT(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI2uivEXT(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2723, "glVertexAttribI2uivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI3i(index : UInt32, x : Int32, y : Int32, z : Int32) : Void
+fun glVertexAttribI3i(index : UInt32, x : Int32, y : Int32, z : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2724, "glVertexAttribI3i"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribI3iEXT(index : UInt32, x : Int32, y : Int32, z : Int32) : Void
+fun glVertexAttribI3iEXT(index : UInt32, x : Int32, y : Int32, z : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2725, "glVertexAttribI3iEXT"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribI3iv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI3iv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2726, "glVertexAttribI3iv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI3ivEXT(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI3ivEXT(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2727, "glVertexAttribI3ivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI3ui(index : UInt32, x : UInt32, y : UInt32, z : UInt32) : Void
+fun glVertexAttribI3ui(index : UInt32, x : UInt32, y : UInt32, z : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2728, "glVertexAttribI3ui"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribI3uiEXT(index : UInt32, x : UInt32, y : UInt32, z : UInt32) : Void
+fun glVertexAttribI3uiEXT(index : UInt32, x : UInt32, y : UInt32, z : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2729, "glVertexAttribI3uiEXT"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribI3uiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI3uiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2730, "glVertexAttribI3uiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI3uivEXT(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI3uivEXT(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2731, "glVertexAttribI3uivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4bv(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttribI4bv(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2732, "glVertexAttribI4bv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4bvEXT(index : UInt32, v : Pointer(Int8)) : Void
+fun glVertexAttribI4bvEXT(index : UInt32, v : Pointer(Int8))
   Proc(UInt32, Pointer(Int8), Nil).new(GL::Loader.command(2733, "glVertexAttribI4bvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4i(index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glVertexAttribI4i(index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2734, "glVertexAttribI4i"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribI4iEXT(index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glVertexAttribI4iEXT(index : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2735, "glVertexAttribI4iEXT"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribI4iv(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI4iv(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2736, "glVertexAttribI4iv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4ivEXT(index : UInt32, v : Pointer(Int32)) : Void
+fun glVertexAttribI4ivEXT(index : UInt32, v : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2737, "glVertexAttribI4ivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4sv(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttribI4sv(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2738, "glVertexAttribI4sv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4svEXT(index : UInt32, v : Pointer(Int16)) : Void
+fun glVertexAttribI4svEXT(index : UInt32, v : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2739, "glVertexAttribI4svEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4ubv(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttribI4ubv(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2740, "glVertexAttribI4ubv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4ubvEXT(index : UInt32, v : Pointer(UInt8)) : Void
+fun glVertexAttribI4ubvEXT(index : UInt32, v : Pointer(UInt8))
   Proc(UInt32, Pointer(UInt8), Nil).new(GL::Loader.command(2741, "glVertexAttribI4ubvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4ui(index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32) : Void
+fun glVertexAttribI4ui(index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2742, "glVertexAttribI4ui"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribI4uiEXT(index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32) : Void
+fun glVertexAttribI4uiEXT(index : UInt32, x : UInt32, y : UInt32, z : UInt32, w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2743, "glVertexAttribI4uiEXT"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribI4uiv(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI4uiv(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2744, "glVertexAttribI4uiv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4uivEXT(index : UInt32, v : Pointer(UInt32)) : Void
+fun glVertexAttribI4uivEXT(index : UInt32, v : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2745, "glVertexAttribI4uivEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4usv(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttribI4usv(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2746, "glVertexAttribI4usv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribI4usvEXT(index : UInt32, v : Pointer(UInt16)) : Void
+fun glVertexAttribI4usvEXT(index : UInt32, v : Pointer(UInt16))
   Proc(UInt32, Pointer(UInt16), Nil).new(GL::Loader.command(2747, "glVertexAttribI4usvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribIFormat(attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexAttribIFormat(attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2748, "glVertexAttribIFormat"), Pointer(Void).null).call(attribindex, size, type_, relativeoffset)
 end
-fun glVertexAttribIFormatNV(index : UInt32, size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glVertexAttribIFormatNV(index : UInt32, size : Int32, type_ : UInt32, stride : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2749, "glVertexAttribIFormatNV"), Pointer(Void).null).call(index, size, type_, stride)
 end
-fun glVertexAttribIPointer(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribIPointer(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2750, "glVertexAttribIPointer"), Pointer(Void).null).call(index, size, type_, stride, pointer)
 end
-fun glVertexAttribIPointerEXT(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribIPointerEXT(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2751, "glVertexAttribIPointerEXT"), Pointer(Void).null).call(index, size, type_, stride, pointer)
 end
-fun glVertexAttribL1d(index : UInt32, x : Float64) : Void
+fun glVertexAttribL1d(index : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2752, "glVertexAttribL1d"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribL1dEXT(index : UInt32, x : Float64) : Void
+fun glVertexAttribL1dEXT(index : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2753, "glVertexAttribL1dEXT"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribL1dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL1dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2754, "glVertexAttribL1dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL1dvEXT(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL1dvEXT(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2755, "glVertexAttribL1dvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL1i64NV(index : UInt32, x : Int64) : Void
+fun glVertexAttribL1i64NV(index : UInt32, x : Int64)
   Proc(UInt32, Int64, Nil).new(GL::Loader.command(2756, "glVertexAttribL1i64NV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribL1i64vNV(index : UInt32, v : Pointer(Int64)) : Void
+fun glVertexAttribL1i64vNV(index : UInt32, v : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(2757, "glVertexAttribL1i64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL1ui64ARB(index : UInt32, x : UInt64) : Void
+fun glVertexAttribL1ui64ARB(index : UInt32, x : UInt64)
   Proc(UInt32, UInt64, Nil).new(GL::Loader.command(2758, "glVertexAttribL1ui64ARB"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribL1ui64NV(index : UInt32, x : UInt64) : Void
+fun glVertexAttribL1ui64NV(index : UInt32, x : UInt64)
   Proc(UInt32, UInt64, Nil).new(GL::Loader.command(2759, "glVertexAttribL1ui64NV"), Pointer(Void).null).call(index, x)
 end
-fun glVertexAttribL1ui64vARB(index : UInt32, v : Pointer(UInt64)) : Void
+fun glVertexAttribL1ui64vARB(index : UInt32, v : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2760, "glVertexAttribL1ui64vARB"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL1ui64vNV(index : UInt32, v : Pointer(UInt64)) : Void
+fun glVertexAttribL1ui64vNV(index : UInt32, v : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2761, "glVertexAttribL1ui64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL2d(index : UInt32, x : Float64, y : Float64) : Void
+fun glVertexAttribL2d(index : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2762, "glVertexAttribL2d"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribL2dEXT(index : UInt32, x : Float64, y : Float64) : Void
+fun glVertexAttribL2dEXT(index : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2763, "glVertexAttribL2dEXT"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribL2dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL2dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2764, "glVertexAttribL2dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL2dvEXT(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL2dvEXT(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2765, "glVertexAttribL2dvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL2i64NV(index : UInt32, x : Int64, y : Int64) : Void
+fun glVertexAttribL2i64NV(index : UInt32, x : Int64, y : Int64)
   Proc(UInt32, Int64, Int64, Nil).new(GL::Loader.command(2766, "glVertexAttribL2i64NV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribL2i64vNV(index : UInt32, v : Pointer(Int64)) : Void
+fun glVertexAttribL2i64vNV(index : UInt32, v : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(2767, "glVertexAttribL2i64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL2ui64NV(index : UInt32, x : UInt64, y : UInt64) : Void
+fun glVertexAttribL2ui64NV(index : UInt32, x : UInt64, y : UInt64)
   Proc(UInt32, UInt64, UInt64, Nil).new(GL::Loader.command(2768, "glVertexAttribL2ui64NV"), Pointer(Void).null).call(index, x, y)
 end
-fun glVertexAttribL2ui64vNV(index : UInt32, v : Pointer(UInt64)) : Void
+fun glVertexAttribL2ui64vNV(index : UInt32, v : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2769, "glVertexAttribL2ui64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL3d(index : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexAttribL3d(index : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2770, "glVertexAttribL3d"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribL3dEXT(index : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexAttribL3dEXT(index : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2771, "glVertexAttribL3dEXT"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribL3dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL3dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2772, "glVertexAttribL3dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL3dvEXT(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL3dvEXT(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2773, "glVertexAttribL3dvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL3i64NV(index : UInt32, x : Int64, y : Int64, z : Int64) : Void
+fun glVertexAttribL3i64NV(index : UInt32, x : Int64, y : Int64, z : Int64)
   Proc(UInt32, Int64, Int64, Int64, Nil).new(GL::Loader.command(2774, "glVertexAttribL3i64NV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribL3i64vNV(index : UInt32, v : Pointer(Int64)) : Void
+fun glVertexAttribL3i64vNV(index : UInt32, v : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(2775, "glVertexAttribL3i64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL3ui64NV(index : UInt32, x : UInt64, y : UInt64, z : UInt64) : Void
+fun glVertexAttribL3ui64NV(index : UInt32, x : UInt64, y : UInt64, z : UInt64)
   Proc(UInt32, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2776, "glVertexAttribL3ui64NV"), Pointer(Void).null).call(index, x, y, z)
 end
-fun glVertexAttribL3ui64vNV(index : UInt32, v : Pointer(UInt64)) : Void
+fun glVertexAttribL3ui64vNV(index : UInt32, v : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2777, "glVertexAttribL3ui64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL4d(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexAttribL4d(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2778, "glVertexAttribL4d"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribL4dEXT(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexAttribL4dEXT(index : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2779, "glVertexAttribL4dEXT"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribL4dv(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL4dv(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2780, "glVertexAttribL4dv"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL4dvEXT(index : UInt32, v : Pointer(Float64)) : Void
+fun glVertexAttribL4dvEXT(index : UInt32, v : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2781, "glVertexAttribL4dvEXT"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL4i64NV(index : UInt32, x : Int64, y : Int64, z : Int64, w : Int64) : Void
+fun glVertexAttribL4i64NV(index : UInt32, x : Int64, y : Int64, z : Int64, w : Int64)
   Proc(UInt32, Int64, Int64, Int64, Int64, Nil).new(GL::Loader.command(2782, "glVertexAttribL4i64NV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribL4i64vNV(index : UInt32, v : Pointer(Int64)) : Void
+fun glVertexAttribL4i64vNV(index : UInt32, v : Pointer(Int64))
   Proc(UInt32, Pointer(Int64), Nil).new(GL::Loader.command(2783, "glVertexAttribL4i64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribL4ui64NV(index : UInt32, x : UInt64, y : UInt64, z : UInt64, w : UInt64) : Void
+fun glVertexAttribL4ui64NV(index : UInt32, x : UInt64, y : UInt64, z : UInt64, w : UInt64)
   Proc(UInt32, UInt64, UInt64, UInt64, UInt64, Nil).new(GL::Loader.command(2784, "glVertexAttribL4ui64NV"), Pointer(Void).null).call(index, x, y, z, w)
 end
-fun glVertexAttribL4ui64vNV(index : UInt32, v : Pointer(UInt64)) : Void
+fun glVertexAttribL4ui64vNV(index : UInt32, v : Pointer(UInt64))
   Proc(UInt32, Pointer(UInt64), Nil).new(GL::Loader.command(2785, "glVertexAttribL4ui64vNV"), Pointer(Void).null).call(index, v)
 end
-fun glVertexAttribLFormat(attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32) : Void
+fun glVertexAttribLFormat(attribindex : UInt32, size : Int32, type_ : UInt32, relativeoffset : UInt32)
   Proc(UInt32, Int32, UInt32, UInt32, Nil).new(GL::Loader.command(2786, "glVertexAttribLFormat"), Pointer(Void).null).call(attribindex, size, type_, relativeoffset)
 end
-fun glVertexAttribLFormatNV(index : UInt32, size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glVertexAttribLFormatNV(index : UInt32, size : Int32, type_ : UInt32, stride : Int32)
   Proc(UInt32, Int32, UInt32, Int32, Nil).new(GL::Loader.command(2787, "glVertexAttribLFormatNV"), Pointer(Void).null).call(index, size, type_, stride)
 end
-fun glVertexAttribLPointer(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribLPointer(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2788, "glVertexAttribLPointer"), Pointer(Void).null).call(index, size, type_, stride, pointer)
 end
-fun glVertexAttribLPointerEXT(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribLPointerEXT(index : UInt32, size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2789, "glVertexAttribLPointerEXT"), Pointer(Void).null).call(index, size, type_, stride, pointer)
 end
-fun glVertexAttribP1ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32) : Void
+fun glVertexAttribP1ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32)
   Proc(UInt32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2790, "glVertexAttribP1ui"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP1uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32)) : Void
+fun glVertexAttribP1uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt8, Pointer(UInt32), Nil).new(GL::Loader.command(2791, "glVertexAttribP1uiv"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP2ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32) : Void
+fun glVertexAttribP2ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32)
   Proc(UInt32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2792, "glVertexAttribP2ui"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP2uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32)) : Void
+fun glVertexAttribP2uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt8, Pointer(UInt32), Nil).new(GL::Loader.command(2793, "glVertexAttribP2uiv"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP3ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32) : Void
+fun glVertexAttribP3ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32)
   Proc(UInt32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2794, "glVertexAttribP3ui"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP3uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32)) : Void
+fun glVertexAttribP3uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt8, Pointer(UInt32), Nil).new(GL::Loader.command(2795, "glVertexAttribP3uiv"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP4ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32) : Void
+fun glVertexAttribP4ui(index : UInt32, type_ : UInt32, normalized : UInt8, value : UInt32)
   Proc(UInt32, UInt32, UInt8, UInt32, Nil).new(GL::Loader.command(2796, "glVertexAttribP4ui"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribP4uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32)) : Void
+fun glVertexAttribP4uiv(index : UInt32, type_ : UInt32, normalized : UInt8, value : Pointer(UInt32))
   Proc(UInt32, UInt32, UInt8, Pointer(UInt32), Nil).new(GL::Loader.command(2797, "glVertexAttribP4uiv"), Pointer(Void).null).call(index, type_, normalized, value)
 end
-fun glVertexAttribParameteriAMD(index : UInt32, pname : UInt32, param : Int32) : Void
+fun glVertexAttribParameteriAMD(index : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2798, "glVertexAttribParameteriAMD"), Pointer(Void).null).call(index, pname, param)
 end
-fun glVertexAttribPointer(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribPointer(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt8, Int32, Pointer(Void), Nil).new(GL::Loader.command(2799, "glVertexAttribPointer"), Pointer(Void).null).call(index, size, type_, normalized, stride, pointer)
 end
-fun glVertexAttribPointerARB(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribPointerARB(index : UInt32, size : Int32, type_ : UInt32, normalized : UInt8, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, UInt8, Int32, Pointer(Void), Nil).new(GL::Loader.command(2800, "glVertexAttribPointerARB"), Pointer(Void).null).call(index, size, type_, normalized, stride, pointer)
 end
-fun glVertexAttribPointerNV(index : UInt32, fsize : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexAttribPointerNV(index : UInt32, fsize : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(UInt32, Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2801, "glVertexAttribPointerNV"), Pointer(Void).null).call(index, fsize, type_, stride, pointer)
 end
-fun glVertexAttribs1dvNV(index : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glVertexAttribs1dvNV(index : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2802, "glVertexAttribs1dvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs1fvNV(index : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glVertexAttribs1fvNV(index : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2803, "glVertexAttribs1fvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs1hvNV(index : UInt32, n : Int32, v : Pointer(UInt16)) : Void
+fun glVertexAttribs1hvNV(index : UInt32, n : Int32, v : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(2804, "glVertexAttribs1hvNV"), Pointer(Void).null).call(index, n, v)
 end
-fun glVertexAttribs1svNV(index : UInt32, count : Int32, v : Pointer(Int16)) : Void
+fun glVertexAttribs1svNV(index : UInt32, count : Int32, v : Pointer(Int16))
   Proc(UInt32, Int32, Pointer(Int16), Nil).new(GL::Loader.command(2805, "glVertexAttribs1svNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs2dvNV(index : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glVertexAttribs2dvNV(index : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2806, "glVertexAttribs2dvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs2fvNV(index : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glVertexAttribs2fvNV(index : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2807, "glVertexAttribs2fvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs2hvNV(index : UInt32, n : Int32, v : Pointer(UInt16)) : Void
+fun glVertexAttribs2hvNV(index : UInt32, n : Int32, v : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(2808, "glVertexAttribs2hvNV"), Pointer(Void).null).call(index, n, v)
 end
-fun glVertexAttribs2svNV(index : UInt32, count : Int32, v : Pointer(Int16)) : Void
+fun glVertexAttribs2svNV(index : UInt32, count : Int32, v : Pointer(Int16))
   Proc(UInt32, Int32, Pointer(Int16), Nil).new(GL::Loader.command(2809, "glVertexAttribs2svNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs3dvNV(index : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glVertexAttribs3dvNV(index : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2810, "glVertexAttribs3dvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs3fvNV(index : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glVertexAttribs3fvNV(index : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2811, "glVertexAttribs3fvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs3hvNV(index : UInt32, n : Int32, v : Pointer(UInt16)) : Void
+fun glVertexAttribs3hvNV(index : UInt32, n : Int32, v : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(2812, "glVertexAttribs3hvNV"), Pointer(Void).null).call(index, n, v)
 end
-fun glVertexAttribs3svNV(index : UInt32, count : Int32, v : Pointer(Int16)) : Void
+fun glVertexAttribs3svNV(index : UInt32, count : Int32, v : Pointer(Int16))
   Proc(UInt32, Int32, Pointer(Int16), Nil).new(GL::Loader.command(2813, "glVertexAttribs3svNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs4dvNV(index : UInt32, count : Int32, v : Pointer(Float64)) : Void
+fun glVertexAttribs4dvNV(index : UInt32, count : Int32, v : Pointer(Float64))
   Proc(UInt32, Int32, Pointer(Float64), Nil).new(GL::Loader.command(2814, "glVertexAttribs4dvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs4fvNV(index : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glVertexAttribs4fvNV(index : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2815, "glVertexAttribs4fvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs4hvNV(index : UInt32, n : Int32, v : Pointer(UInt16)) : Void
+fun glVertexAttribs4hvNV(index : UInt32, n : Int32, v : Pointer(UInt16))
   Proc(UInt32, Int32, Pointer(UInt16), Nil).new(GL::Loader.command(2816, "glVertexAttribs4hvNV"), Pointer(Void).null).call(index, n, v)
 end
-fun glVertexAttribs4svNV(index : UInt32, count : Int32, v : Pointer(Int16)) : Void
+fun glVertexAttribs4svNV(index : UInt32, count : Int32, v : Pointer(Int16))
   Proc(UInt32, Int32, Pointer(Int16), Nil).new(GL::Loader.command(2817, "glVertexAttribs4svNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexAttribs4ubvNV(index : UInt32, count : Int32, v : Pointer(UInt8)) : Void
+fun glVertexAttribs4ubvNV(index : UInt32, count : Int32, v : Pointer(UInt8))
   Proc(UInt32, Int32, Pointer(UInt8), Nil).new(GL::Loader.command(2818, "glVertexAttribs4ubvNV"), Pointer(Void).null).call(index, count, v)
 end
-fun glVertexBindingDivisor(bindingindex : UInt32, divisor : UInt32) : Void
+fun glVertexBindingDivisor(bindingindex : UInt32, divisor : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2819, "glVertexBindingDivisor"), Pointer(Void).null).call(bindingindex, divisor)
 end
-fun glVertexBlendARB(count : Int32) : Void
+fun glVertexBlendARB(count : Int32)
   Proc(Int32, Nil).new(GL::Loader.command(2820, "glVertexBlendARB"), Pointer(Void).null).call(count)
 end
-fun glVertexBlendEnvfATI(pname : UInt32, param : Float32) : Void
+fun glVertexBlendEnvfATI(pname : UInt32, param : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2821, "glVertexBlendEnvfATI"), Pointer(Void).null).call(pname, param)
 end
-fun glVertexBlendEnviATI(pname : UInt32, param : Int32) : Void
+fun glVertexBlendEnviATI(pname : UInt32, param : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2822, "glVertexBlendEnviATI"), Pointer(Void).null).call(pname, param)
 end
-fun glVertexFormatNV(size : Int32, type_ : UInt32, stride : Int32) : Void
+fun glVertexFormatNV(size : Int32, type_ : UInt32, stride : Int32)
   Proc(Int32, UInt32, Int32, Nil).new(GL::Loader.command(2823, "glVertexFormatNV"), Pointer(Void).null).call(size, type_, stride)
 end
-fun glVertexP2ui(type_ : UInt32, value : UInt32) : Void
+fun glVertexP2ui(type_ : UInt32, value : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2824, "glVertexP2ui"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexP2uiv(type_ : UInt32, value : Pointer(UInt32)) : Void
+fun glVertexP2uiv(type_ : UInt32, value : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2825, "glVertexP2uiv"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexP3ui(type_ : UInt32, value : UInt32) : Void
+fun glVertexP3ui(type_ : UInt32, value : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2826, "glVertexP3ui"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexP3uiv(type_ : UInt32, value : Pointer(UInt32)) : Void
+fun glVertexP3uiv(type_ : UInt32, value : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2827, "glVertexP3uiv"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexP4ui(type_ : UInt32, value : UInt32) : Void
+fun glVertexP4ui(type_ : UInt32, value : UInt32)
   Proc(UInt32, UInt32, Nil).new(GL::Loader.command(2828, "glVertexP4ui"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexP4uiv(type_ : UInt32, value : Pointer(UInt32)) : Void
+fun glVertexP4uiv(type_ : UInt32, value : Pointer(UInt32))
   Proc(UInt32, Pointer(UInt32), Nil).new(GL::Loader.command(2829, "glVertexP4uiv"), Pointer(Void).null).call(type_, value)
 end
-fun glVertexPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void)) : Void
+fun glVertexPointerEXT(size : Int32, type_ : UInt32, stride : Int32, count : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2830, "glVertexPointerEXT"), Pointer(Void).null).call(size, type_, stride, count, pointer)
 end
-fun glVertexPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32) : Void
+fun glVertexPointerListIBM(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Pointer(Void)), ptrstride : Int32)
   Proc(Int32, UInt32, Int32, Pointer(Pointer(Void)), Int32, Nil).new(GL::Loader.command(2831, "glVertexPointerListIBM"), Pointer(Void).null).call(size, type_, stride, pointer, ptrstride)
 end
-fun glVertexPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void))) : Void
+fun glVertexPointervINTEL(size : Int32, type_ : UInt32, pointer : Pointer(Pointer(Void)))
   Proc(Int32, UInt32, Pointer(Pointer(Void)), Nil).new(GL::Loader.command(2832, "glVertexPointervINTEL"), Pointer(Void).null).call(size, type_, pointer)
 end
-fun glVertexStream1dATI(stream : UInt32, x : Float64) : Void
+fun glVertexStream1dATI(stream : UInt32, x : Float64)
   Proc(UInt32, Float64, Nil).new(GL::Loader.command(2833, "glVertexStream1dATI"), Pointer(Void).null).call(stream, x)
 end
-fun glVertexStream1dvATI(stream : UInt32, coords : Pointer(Float64)) : Void
+fun glVertexStream1dvATI(stream : UInt32, coords : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2834, "glVertexStream1dvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream1fATI(stream : UInt32, x : Float32) : Void
+fun glVertexStream1fATI(stream : UInt32, x : Float32)
   Proc(UInt32, Float32, Nil).new(GL::Loader.command(2835, "glVertexStream1fATI"), Pointer(Void).null).call(stream, x)
 end
-fun glVertexStream1fvATI(stream : UInt32, coords : Pointer(Float32)) : Void
+fun glVertexStream1fvATI(stream : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2836, "glVertexStream1fvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream1iATI(stream : UInt32, x : Int32) : Void
+fun glVertexStream1iATI(stream : UInt32, x : Int32)
   Proc(UInt32, Int32, Nil).new(GL::Loader.command(2837, "glVertexStream1iATI"), Pointer(Void).null).call(stream, x)
 end
-fun glVertexStream1ivATI(stream : UInt32, coords : Pointer(Int32)) : Void
+fun glVertexStream1ivATI(stream : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2838, "glVertexStream1ivATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream1sATI(stream : UInt32, x : Int16) : Void
+fun glVertexStream1sATI(stream : UInt32, x : Int16)
   Proc(UInt32, Int16, Nil).new(GL::Loader.command(2839, "glVertexStream1sATI"), Pointer(Void).null).call(stream, x)
 end
-fun glVertexStream1svATI(stream : UInt32, coords : Pointer(Int16)) : Void
+fun glVertexStream1svATI(stream : UInt32, coords : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2840, "glVertexStream1svATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream2dATI(stream : UInt32, x : Float64, y : Float64) : Void
+fun glVertexStream2dATI(stream : UInt32, x : Float64, y : Float64)
   Proc(UInt32, Float64, Float64, Nil).new(GL::Loader.command(2841, "glVertexStream2dATI"), Pointer(Void).null).call(stream, x, y)
 end
-fun glVertexStream2dvATI(stream : UInt32, coords : Pointer(Float64)) : Void
+fun glVertexStream2dvATI(stream : UInt32, coords : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2842, "glVertexStream2dvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream2fATI(stream : UInt32, x : Float32, y : Float32) : Void
+fun glVertexStream2fATI(stream : UInt32, x : Float32, y : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(2843, "glVertexStream2fATI"), Pointer(Void).null).call(stream, x, y)
 end
-fun glVertexStream2fvATI(stream : UInt32, coords : Pointer(Float32)) : Void
+fun glVertexStream2fvATI(stream : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2844, "glVertexStream2fvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream2iATI(stream : UInt32, x : Int32, y : Int32) : Void
+fun glVertexStream2iATI(stream : UInt32, x : Int32, y : Int32)
   Proc(UInt32, Int32, Int32, Nil).new(GL::Loader.command(2845, "glVertexStream2iATI"), Pointer(Void).null).call(stream, x, y)
 end
-fun glVertexStream2ivATI(stream : UInt32, coords : Pointer(Int32)) : Void
+fun glVertexStream2ivATI(stream : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2846, "glVertexStream2ivATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream2sATI(stream : UInt32, x : Int16, y : Int16) : Void
+fun glVertexStream2sATI(stream : UInt32, x : Int16, y : Int16)
   Proc(UInt32, Int16, Int16, Nil).new(GL::Loader.command(2847, "glVertexStream2sATI"), Pointer(Void).null).call(stream, x, y)
 end
-fun glVertexStream2svATI(stream : UInt32, coords : Pointer(Int16)) : Void
+fun glVertexStream2svATI(stream : UInt32, coords : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2848, "glVertexStream2svATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream3dATI(stream : UInt32, x : Float64, y : Float64, z : Float64) : Void
+fun glVertexStream3dATI(stream : UInt32, x : Float64, y : Float64, z : Float64)
   Proc(UInt32, Float64, Float64, Float64, Nil).new(GL::Loader.command(2849, "glVertexStream3dATI"), Pointer(Void).null).call(stream, x, y, z)
 end
-fun glVertexStream3dvATI(stream : UInt32, coords : Pointer(Float64)) : Void
+fun glVertexStream3dvATI(stream : UInt32, coords : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2850, "glVertexStream3dvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream3fATI(stream : UInt32, x : Float32, y : Float32, z : Float32) : Void
+fun glVertexStream3fATI(stream : UInt32, x : Float32, y : Float32, z : Float32)
   Proc(UInt32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2851, "glVertexStream3fATI"), Pointer(Void).null).call(stream, x, y, z)
 end
-fun glVertexStream3fvATI(stream : UInt32, coords : Pointer(Float32)) : Void
+fun glVertexStream3fvATI(stream : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2852, "glVertexStream3fvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream3iATI(stream : UInt32, x : Int32, y : Int32, z : Int32) : Void
+fun glVertexStream3iATI(stream : UInt32, x : Int32, y : Int32, z : Int32)
   Proc(UInt32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2853, "glVertexStream3iATI"), Pointer(Void).null).call(stream, x, y, z)
 end
-fun glVertexStream3ivATI(stream : UInt32, coords : Pointer(Int32)) : Void
+fun glVertexStream3ivATI(stream : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2854, "glVertexStream3ivATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream3sATI(stream : UInt32, x : Int16, y : Int16, z : Int16) : Void
+fun glVertexStream3sATI(stream : UInt32, x : Int16, y : Int16, z : Int16)
   Proc(UInt32, Int16, Int16, Int16, Nil).new(GL::Loader.command(2855, "glVertexStream3sATI"), Pointer(Void).null).call(stream, x, y, z)
 end
-fun glVertexStream3svATI(stream : UInt32, coords : Pointer(Int16)) : Void
+fun glVertexStream3svATI(stream : UInt32, coords : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2856, "glVertexStream3svATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream4dATI(stream : UInt32, x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glVertexStream4dATI(stream : UInt32, x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(UInt32, Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2857, "glVertexStream4dATI"), Pointer(Void).null).call(stream, x, y, z, w)
 end
-fun glVertexStream4dvATI(stream : UInt32, coords : Pointer(Float64)) : Void
+fun glVertexStream4dvATI(stream : UInt32, coords : Pointer(Float64))
   Proc(UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2858, "glVertexStream4dvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream4fATI(stream : UInt32, x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glVertexStream4fATI(stream : UInt32, x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2859, "glVertexStream4fATI"), Pointer(Void).null).call(stream, x, y, z, w)
 end
-fun glVertexStream4fvATI(stream : UInt32, coords : Pointer(Float32)) : Void
+fun glVertexStream4fvATI(stream : UInt32, coords : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2860, "glVertexStream4fvATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream4iATI(stream : UInt32, x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glVertexStream4iATI(stream : UInt32, x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(UInt32, Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2861, "glVertexStream4iATI"), Pointer(Void).null).call(stream, x, y, z, w)
 end
-fun glVertexStream4ivATI(stream : UInt32, coords : Pointer(Int32)) : Void
+fun glVertexStream4ivATI(stream : UInt32, coords : Pointer(Int32))
   Proc(UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2862, "glVertexStream4ivATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexStream4sATI(stream : UInt32, x : Int16, y : Int16, z : Int16, w : Int16) : Void
+fun glVertexStream4sATI(stream : UInt32, x : Int16, y : Int16, z : Int16, w : Int16)
   Proc(UInt32, Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(2863, "glVertexStream4sATI"), Pointer(Void).null).call(stream, x, y, z, w)
 end
-fun glVertexStream4svATI(stream : UInt32, coords : Pointer(Int16)) : Void
+fun glVertexStream4svATI(stream : UInt32, coords : Pointer(Int16))
   Proc(UInt32, Pointer(Int16), Nil).new(GL::Loader.command(2864, "glVertexStream4svATI"), Pointer(Void).null).call(stream, coords)
 end
-fun glVertexWeightPointerEXT(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glVertexWeightPointerEXT(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2865, "glVertexWeightPointerEXT"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glVertexWeightfEXT(weight : Float32) : Void
+fun glVertexWeightfEXT(weight : Float32)
   Proc(Float32, Nil).new(GL::Loader.command(2866, "glVertexWeightfEXT"), Pointer(Void).null).call(weight)
 end
-fun glVertexWeightfvEXT(weight : Pointer(Float32)) : Void
+fun glVertexWeightfvEXT(weight : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2867, "glVertexWeightfvEXT"), Pointer(Void).null).call(weight)
 end
-fun glVertexWeighthNV(weight : UInt16) : Void
+fun glVertexWeighthNV(weight : UInt16)
   Proc(UInt16, Nil).new(GL::Loader.command(2868, "glVertexWeighthNV"), Pointer(Void).null).call(weight)
 end
-fun glVertexWeighthvNV(weight : Pointer(UInt16)) : Void
+fun glVertexWeighthvNV(weight : Pointer(UInt16))
   Proc(Pointer(UInt16), Nil).new(GL::Loader.command(2869, "glVertexWeighthvNV"), Pointer(Void).null).call(weight)
 end
 fun glVideoCaptureNV(video_capture_slot : UInt32, sequence_num : Pointer(UInt32), capture_time : Pointer(UInt64)) : UInt32
   Proc(UInt32, Pointer(UInt32), Pointer(UInt64), UInt32).new(GL::Loader.command(2870, "glVideoCaptureNV"), Pointer(Void).null).call(video_capture_slot, sequence_num, capture_time)
 end
-fun glVideoCaptureStreamParameterdvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float64)) : Void
+fun glVideoCaptureStreamParameterdvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float64))
   Proc(UInt32, UInt32, UInt32, Pointer(Float64), Nil).new(GL::Loader.command(2871, "glVideoCaptureStreamParameterdvNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glVideoCaptureStreamParameterfvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float32)) : Void
+fun glVideoCaptureStreamParameterfvNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Float32))
   Proc(UInt32, UInt32, UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2872, "glVideoCaptureStreamParameterfvNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glVideoCaptureStreamParameterivNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glVideoCaptureStreamParameterivNV(video_capture_slot : UInt32, stream : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2873, "glVideoCaptureStreamParameterivNV"), Pointer(Void).null).call(video_capture_slot, stream, pname, params)
 end
-fun glViewportArrayv(first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glViewportArrayv(first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2874, "glViewportArrayv"), Pointer(Void).null).call(first, count, v)
 end
-fun glViewportArrayvNV(first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glViewportArrayvNV(first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2875, "glViewportArrayvNV"), Pointer(Void).null).call(first, count, v)
 end
-fun glViewportArrayvOES(first : UInt32, count : Int32, v : Pointer(Float32)) : Void
+fun glViewportArrayvOES(first : UInt32, count : Int32, v : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(Float32), Nil).new(GL::Loader.command(2876, "glViewportArrayvOES"), Pointer(Void).null).call(first, count, v)
 end
-fun glViewportIndexedf(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32) : Void
+fun glViewportIndexedf(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2877, "glViewportIndexedf"), Pointer(Void).null).call(index, x, y, w, h)
 end
-fun glViewportIndexedfOES(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32) : Void
+fun glViewportIndexedfOES(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2878, "glViewportIndexedfOES"), Pointer(Void).null).call(index, x, y, w, h)
 end
-fun glViewportIndexedfNV(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32) : Void
+fun glViewportIndexedfNV(index : UInt32, x : Float32, y : Float32, w : Float32, h : Float32)
   Proc(UInt32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2879, "glViewportIndexedfNV"), Pointer(Void).null).call(index, x, y, w, h)
 end
-fun glViewportIndexedfv(index : UInt32, v : Pointer(Float32)) : Void
+fun glViewportIndexedfv(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2880, "glViewportIndexedfv"), Pointer(Void).null).call(index, v)
 end
-fun glViewportIndexedfvOES(index : UInt32, v : Pointer(Float32)) : Void
+fun glViewportIndexedfvOES(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2881, "glViewportIndexedfvOES"), Pointer(Void).null).call(index, v)
 end
-fun glViewportIndexedfvNV(index : UInt32, v : Pointer(Float32)) : Void
+fun glViewportIndexedfvNV(index : UInt32, v : Pointer(Float32))
   Proc(UInt32, Pointer(Float32), Nil).new(GL::Loader.command(2882, "glViewportIndexedfvNV"), Pointer(Void).null).call(index, v)
 end
-fun glViewportPositionWScaleNV(index : UInt32, xcoeff : Float32, ycoeff : Float32) : Void
+fun glViewportPositionWScaleNV(index : UInt32, xcoeff : Float32, ycoeff : Float32)
   Proc(UInt32, Float32, Float32, Nil).new(GL::Loader.command(2883, "glViewportPositionWScaleNV"), Pointer(Void).null).call(index, xcoeff, ycoeff)
 end
-fun glViewportSwizzleNV(index : UInt32, swizzlex : UInt32, swizzley : UInt32, swizzlez : UInt32, swizzlew : UInt32) : Void
+fun glViewportSwizzleNV(index : UInt32, swizzlex : UInt32, swizzley : UInt32, swizzlez : UInt32, swizzlew : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2884, "glViewportSwizzleNV"), Pointer(Void).null).call(index, swizzlex, swizzley, swizzlez, swizzlew)
 end
-fun glWaitSemaphoreEXT(semaphore : UInt32, num_buffer_barriers : UInt32, buffers : Pointer(UInt32), num_texture_barriers : UInt32, textures : Pointer(UInt32), src_layouts : Pointer(UInt32)) : Void
+fun glWaitSemaphoreEXT(semaphore : UInt32, num_buffer_barriers : UInt32, buffers : Pointer(UInt32), num_texture_barriers : UInt32, textures : Pointer(UInt32), src_layouts : Pointer(UInt32))
   Proc(UInt32, UInt32, Pointer(UInt32), UInt32, Pointer(UInt32), Pointer(UInt32), Nil).new(GL::Loader.command(2885, "glWaitSemaphoreEXT"), Pointer(Void).null).call(semaphore, num_buffer_barriers, buffers, num_texture_barriers, textures, src_layouts)
 end
-fun glWaitSemaphoreui64NVX(wait_gpu : UInt32, fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64)) : Void
+fun glWaitSemaphoreui64NVX(wait_gpu : UInt32, fence_object_count : Int32, semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64))
   Proc(UInt32, Int32, Pointer(UInt32), Pointer(UInt64), Nil).new(GL::Loader.command(2886, "glWaitSemaphoreui64NVX"), Pointer(Void).null).call(wait_gpu, fence_object_count, semaphore_array, fence_value_array)
 end
-fun glWaitSync(sync : Pointer(Void), flags : UInt32, timeout : UInt64) : Void
+fun glWaitSync(sync : Pointer(Void), flags : UInt32, timeout : UInt64)
   Proc(Pointer(Void), UInt32, UInt64, Nil).new(GL::Loader.command(2887, "glWaitSync"), Pointer(Void).null).call(sync, flags, timeout)
 end
-fun glWaitSyncAPPLE(sync : Pointer(Void), flags : UInt32, timeout : UInt64) : Void
+fun glWaitSyncAPPLE(sync : Pointer(Void), flags : UInt32, timeout : UInt64)
   Proc(Pointer(Void), UInt32, UInt64, Nil).new(GL::Loader.command(2888, "glWaitSyncAPPLE"), Pointer(Void).null).call(sync, flags, timeout)
 end
-fun glWeightPathsNV(result_path : UInt32, num_paths : Int32, paths : Pointer(UInt32), weights : Pointer(Float32)) : Void
+fun glWeightPathsNV(result_path : UInt32, num_paths : Int32, paths : Pointer(UInt32), weights : Pointer(Float32))
   Proc(UInt32, Int32, Pointer(UInt32), Pointer(Float32), Nil).new(GL::Loader.command(2889, "glWeightPathsNV"), Pointer(Void).null).call(result_path, num_paths, paths, weights)
 end
-fun glWeightPointerARB(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glWeightPointerARB(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2890, "glWeightPointerARB"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glWeightPointerOES(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void)) : Void
+fun glWeightPointerOES(size : Int32, type_ : UInt32, stride : Int32, pointer : Pointer(Void))
   Proc(Int32, UInt32, Int32, Pointer(Void), Nil).new(GL::Loader.command(2891, "glWeightPointerOES"), Pointer(Void).null).call(size, type_, stride, pointer)
 end
-fun glWeightbvARB(size : Int32, weights : Pointer(Int8)) : Void
+fun glWeightbvARB(size : Int32, weights : Pointer(Int8))
   Proc(Int32, Pointer(Int8), Nil).new(GL::Loader.command(2892, "glWeightbvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightdvARB(size : Int32, weights : Pointer(Float64)) : Void
+fun glWeightdvARB(size : Int32, weights : Pointer(Float64))
   Proc(Int32, Pointer(Float64), Nil).new(GL::Loader.command(2893, "glWeightdvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightfvARB(size : Int32, weights : Pointer(Float32)) : Void
+fun glWeightfvARB(size : Int32, weights : Pointer(Float32))
   Proc(Int32, Pointer(Float32), Nil).new(GL::Loader.command(2894, "glWeightfvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightivARB(size : Int32, weights : Pointer(Int32)) : Void
+fun glWeightivARB(size : Int32, weights : Pointer(Int32))
   Proc(Int32, Pointer(Int32), Nil).new(GL::Loader.command(2895, "glWeightivARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightsvARB(size : Int32, weights : Pointer(Int16)) : Void
+fun glWeightsvARB(size : Int32, weights : Pointer(Int16))
   Proc(Int32, Pointer(Int16), Nil).new(GL::Loader.command(2896, "glWeightsvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightubvARB(size : Int32, weights : Pointer(UInt8)) : Void
+fun glWeightubvARB(size : Int32, weights : Pointer(UInt8))
   Proc(Int32, Pointer(UInt8), Nil).new(GL::Loader.command(2897, "glWeightubvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightuivARB(size : Int32, weights : Pointer(UInt32)) : Void
+fun glWeightuivARB(size : Int32, weights : Pointer(UInt32))
   Proc(Int32, Pointer(UInt32), Nil).new(GL::Loader.command(2898, "glWeightuivARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWeightusvARB(size : Int32, weights : Pointer(UInt16)) : Void
+fun glWeightusvARB(size : Int32, weights : Pointer(UInt16))
   Proc(Int32, Pointer(UInt16), Nil).new(GL::Loader.command(2899, "glWeightusvARB"), Pointer(Void).null).call(size, weights)
 end
-fun glWindowPos2d(x : Float64, y : Float64) : Void
+fun glWindowPos2d(x : Float64, y : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(2900, "glWindowPos2d"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2dARB(x : Float64, y : Float64) : Void
+fun glWindowPos2dARB(x : Float64, y : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(2901, "glWindowPos2dARB"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2dMESA(x : Float64, y : Float64) : Void
+fun glWindowPos2dMESA(x : Float64, y : Float64)
   Proc(Float64, Float64, Nil).new(GL::Loader.command(2902, "glWindowPos2dMESA"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2dv(v : Pointer(Float64)) : Void
+fun glWindowPos2dv(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2903, "glWindowPos2dv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2dvARB(v : Pointer(Float64)) : Void
+fun glWindowPos2dvARB(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2904, "glWindowPos2dvARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2dvMESA(v : Pointer(Float64)) : Void
+fun glWindowPos2dvMESA(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2905, "glWindowPos2dvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2f(x : Float32, y : Float32) : Void
+fun glWindowPos2f(x : Float32, y : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(2906, "glWindowPos2f"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2fARB(x : Float32, y : Float32) : Void
+fun glWindowPos2fARB(x : Float32, y : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(2907, "glWindowPos2fARB"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2fMESA(x : Float32, y : Float32) : Void
+fun glWindowPos2fMESA(x : Float32, y : Float32)
   Proc(Float32, Float32, Nil).new(GL::Loader.command(2908, "glWindowPos2fMESA"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2fv(v : Pointer(Float32)) : Void
+fun glWindowPos2fv(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2909, "glWindowPos2fv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2fvARB(v : Pointer(Float32)) : Void
+fun glWindowPos2fvARB(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2910, "glWindowPos2fvARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2fvMESA(v : Pointer(Float32)) : Void
+fun glWindowPos2fvMESA(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2911, "glWindowPos2fvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2i(x : Int32, y : Int32) : Void
+fun glWindowPos2i(x : Int32, y : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2912, "glWindowPos2i"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2iARB(x : Int32, y : Int32) : Void
+fun glWindowPos2iARB(x : Int32, y : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2913, "glWindowPos2iARB"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2iMESA(x : Int32, y : Int32) : Void
+fun glWindowPos2iMESA(x : Int32, y : Int32)
   Proc(Int32, Int32, Nil).new(GL::Loader.command(2914, "glWindowPos2iMESA"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2iv(v : Pointer(Int32)) : Void
+fun glWindowPos2iv(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2915, "glWindowPos2iv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2ivARB(v : Pointer(Int32)) : Void
+fun glWindowPos2ivARB(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2916, "glWindowPos2ivARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2ivMESA(v : Pointer(Int32)) : Void
+fun glWindowPos2ivMESA(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2917, "glWindowPos2ivMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2s(x : Int16, y : Int16) : Void
+fun glWindowPos2s(x : Int16, y : Int16)
   Proc(Int16, Int16, Nil).new(GL::Loader.command(2918, "glWindowPos2s"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2sARB(x : Int16, y : Int16) : Void
+fun glWindowPos2sARB(x : Int16, y : Int16)
   Proc(Int16, Int16, Nil).new(GL::Loader.command(2919, "glWindowPos2sARB"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2sMESA(x : Int16, y : Int16) : Void
+fun glWindowPos2sMESA(x : Int16, y : Int16)
   Proc(Int16, Int16, Nil).new(GL::Loader.command(2920, "glWindowPos2sMESA"), Pointer(Void).null).call(x, y)
 end
-fun glWindowPos2sv(v : Pointer(Int16)) : Void
+fun glWindowPos2sv(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2921, "glWindowPos2sv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2svARB(v : Pointer(Int16)) : Void
+fun glWindowPos2svARB(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2922, "glWindowPos2svARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos2svMESA(v : Pointer(Int16)) : Void
+fun glWindowPos2svMESA(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2923, "glWindowPos2svMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3d(x : Float64, y : Float64, z : Float64) : Void
+fun glWindowPos3d(x : Float64, y : Float64, z : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2924, "glWindowPos3d"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3dARB(x : Float64, y : Float64, z : Float64) : Void
+fun glWindowPos3dARB(x : Float64, y : Float64, z : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2925, "glWindowPos3dARB"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3dMESA(x : Float64, y : Float64, z : Float64) : Void
+fun glWindowPos3dMESA(x : Float64, y : Float64, z : Float64)
   Proc(Float64, Float64, Float64, Nil).new(GL::Loader.command(2926, "glWindowPos3dMESA"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3dv(v : Pointer(Float64)) : Void
+fun glWindowPos3dv(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2927, "glWindowPos3dv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3dvARB(v : Pointer(Float64)) : Void
+fun glWindowPos3dvARB(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2928, "glWindowPos3dvARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3dvMESA(v : Pointer(Float64)) : Void
+fun glWindowPos3dvMESA(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2929, "glWindowPos3dvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3f(x : Float32, y : Float32, z : Float32) : Void
+fun glWindowPos3f(x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2930, "glWindowPos3f"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3fARB(x : Float32, y : Float32, z : Float32) : Void
+fun glWindowPos3fARB(x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2931, "glWindowPos3fARB"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3fMESA(x : Float32, y : Float32, z : Float32) : Void
+fun glWindowPos3fMESA(x : Float32, y : Float32, z : Float32)
   Proc(Float32, Float32, Float32, Nil).new(GL::Loader.command(2932, "glWindowPos3fMESA"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3fv(v : Pointer(Float32)) : Void
+fun glWindowPos3fv(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2933, "glWindowPos3fv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3fvARB(v : Pointer(Float32)) : Void
+fun glWindowPos3fvARB(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2934, "glWindowPos3fvARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3fvMESA(v : Pointer(Float32)) : Void
+fun glWindowPos3fvMESA(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2935, "glWindowPos3fvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3i(x : Int32, y : Int32, z : Int32) : Void
+fun glWindowPos3i(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2936, "glWindowPos3i"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3iARB(x : Int32, y : Int32, z : Int32) : Void
+fun glWindowPos3iARB(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2937, "glWindowPos3iARB"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3iMESA(x : Int32, y : Int32, z : Int32) : Void
+fun glWindowPos3iMESA(x : Int32, y : Int32, z : Int32)
   Proc(Int32, Int32, Int32, Nil).new(GL::Loader.command(2938, "glWindowPos3iMESA"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3iv(v : Pointer(Int32)) : Void
+fun glWindowPos3iv(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2939, "glWindowPos3iv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3ivARB(v : Pointer(Int32)) : Void
+fun glWindowPos3ivARB(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2940, "glWindowPos3ivARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3ivMESA(v : Pointer(Int32)) : Void
+fun glWindowPos3ivMESA(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2941, "glWindowPos3ivMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3s(x : Int16, y : Int16, z : Int16) : Void
+fun glWindowPos3s(x : Int16, y : Int16, z : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2942, "glWindowPos3s"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3sARB(x : Int16, y : Int16, z : Int16) : Void
+fun glWindowPos3sARB(x : Int16, y : Int16, z : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2943, "glWindowPos3sARB"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3sMESA(x : Int16, y : Int16, z : Int16) : Void
+fun glWindowPos3sMESA(x : Int16, y : Int16, z : Int16)
   Proc(Int16, Int16, Int16, Nil).new(GL::Loader.command(2944, "glWindowPos3sMESA"), Pointer(Void).null).call(x, y, z)
 end
-fun glWindowPos3sv(v : Pointer(Int16)) : Void
+fun glWindowPos3sv(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2945, "glWindowPos3sv"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3svARB(v : Pointer(Int16)) : Void
+fun glWindowPos3svARB(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2946, "glWindowPos3svARB"), Pointer(Void).null).call(v)
 end
-fun glWindowPos3svMESA(v : Pointer(Int16)) : Void
+fun glWindowPos3svMESA(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2947, "glWindowPos3svMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos4dMESA(x : Float64, y : Float64, z : Float64, w : Float64) : Void
+fun glWindowPos4dMESA(x : Float64, y : Float64, z : Float64, w : Float64)
   Proc(Float64, Float64, Float64, Float64, Nil).new(GL::Loader.command(2948, "glWindowPos4dMESA"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glWindowPos4dvMESA(v : Pointer(Float64)) : Void
+fun glWindowPos4dvMESA(v : Pointer(Float64))
   Proc(Pointer(Float64), Nil).new(GL::Loader.command(2949, "glWindowPos4dvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos4fMESA(x : Float32, y : Float32, z : Float32, w : Float32) : Void
+fun glWindowPos4fMESA(x : Float32, y : Float32, z : Float32, w : Float32)
   Proc(Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2950, "glWindowPos4fMESA"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glWindowPos4fvMESA(v : Pointer(Float32)) : Void
+fun glWindowPos4fvMESA(v : Pointer(Float32))
   Proc(Pointer(Float32), Nil).new(GL::Loader.command(2951, "glWindowPos4fvMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos4iMESA(x : Int32, y : Int32, z : Int32, w : Int32) : Void
+fun glWindowPos4iMESA(x : Int32, y : Int32, z : Int32, w : Int32)
   Proc(Int32, Int32, Int32, Int32, Nil).new(GL::Loader.command(2952, "glWindowPos4iMESA"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glWindowPos4ivMESA(v : Pointer(Int32)) : Void
+fun glWindowPos4ivMESA(v : Pointer(Int32))
   Proc(Pointer(Int32), Nil).new(GL::Loader.command(2953, "glWindowPos4ivMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowPos4sMESA(x : Int16, y : Int16, z : Int16, w : Int16) : Void
+fun glWindowPos4sMESA(x : Int16, y : Int16, z : Int16, w : Int16)
   Proc(Int16, Int16, Int16, Int16, Nil).new(GL::Loader.command(2954, "glWindowPos4sMESA"), Pointer(Void).null).call(x, y, z, w)
 end
-fun glWindowPos4svMESA(v : Pointer(Int16)) : Void
+fun glWindowPos4svMESA(v : Pointer(Int16))
   Proc(Pointer(Int16), Nil).new(GL::Loader.command(2955, "glWindowPos4svMESA"), Pointer(Void).null).call(v)
 end
-fun glWindowRectanglesEXT(mode : UInt32, count : Int32, box : Pointer(Int32)) : Void
+fun glWindowRectanglesEXT(mode : UInt32, count : Int32, box : Pointer(Int32))
   Proc(UInt32, Int32, Pointer(Int32), Nil).new(GL::Loader.command(2956, "glWindowRectanglesEXT"), Pointer(Void).null).call(mode, count, box)
 end
-fun glWriteMaskEXT(res : UInt32, in_ : UInt32, out_x : UInt32, out_y : UInt32, out_z : UInt32, out_w : UInt32) : Void
+fun glWriteMaskEXT(res : UInt32, in_ : UInt32, out_x : UInt32, out_y : UInt32, out_z : UInt32, out_w : UInt32)
   Proc(UInt32, UInt32, UInt32, UInt32, UInt32, UInt32, Nil).new(GL::Loader.command(2957, "glWriteMaskEXT"), Pointer(Void).null).call(res, in_, out_x, out_y, out_z, out_w)
 end
-fun glDrawVkImageNV(vk_image : UInt64, sampler : UInt32, x0 : Float32, y0 : Float32, x1 : Float32, y1 : Float32, z : Float32, s0 : Float32, t0 : Float32, s1 : Float32, t1 : Float32) : Void
+fun glDrawVkImageNV(vk_image : UInt64, sampler : UInt32, x0 : Float32, y0 : Float32, x1 : Float32, y1 : Float32, z : Float32, s0 : Float32, t0 : Float32, s1 : Float32, t1 : Float32)
   Proc(UInt64, UInt32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Float32, Nil).new(GL::Loader.command(2958, "glDrawVkImageNV"), Pointer(Void).null).call(vk_image, sampler, x0, y0, x1, y1, z, s0, t0, s1, t1)
 end
 fun glGetVkProcAddrNV(name : Pointer(UInt8)) : LibGL::VulkanProcNV
   LibGL::VulkanProcNV.new(Proc(Pointer(UInt8), Pointer(Void)).new(GL::Loader.command(2959, "glGetVkProcAddrNV"), Pointer(Void).null).call(name), Pointer(Void).null)
 end
-fun glWaitVkSemaphoreNV(vk_semaphore : UInt64) : Void
+fun glWaitVkSemaphoreNV(vk_semaphore : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(2960, "glWaitVkSemaphoreNV"), Pointer(Void).null).call(vk_semaphore)
 end
-fun glSignalVkSemaphoreNV(vk_semaphore : UInt64) : Void
+fun glSignalVkSemaphoreNV(vk_semaphore : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(2961, "glSignalVkSemaphoreNV"), Pointer(Void).null).call(vk_semaphore)
 end
-fun glSignalVkFenceNV(vk_fence : UInt64) : Void
+fun glSignalVkFenceNV(vk_fence : UInt64)
   Proc(UInt64, Nil).new(GL::Loader.command(2962, "glSignalVkFenceNV"), Pointer(Void).null).call(vk_fence)
 end
-fun glFramebufferParameteriMESA(target : UInt32, pname : UInt32, param : Int32) : Void
+fun glFramebufferParameteriMESA(target : UInt32, pname : UInt32, param : Int32)
   Proc(UInt32, UInt32, Int32, Nil).new(GL::Loader.command(2963, "glFramebufferParameteriMESA"), Pointer(Void).null).call(target, pname, param)
 end
-fun glGetFramebufferParameterivMESA(target : UInt32, pname : UInt32, params : Pointer(Int32)) : Void
+fun glGetFramebufferParameterivMESA(target : UInt32, pname : UInt32, params : Pointer(Int32))
   Proc(UInt32, UInt32, Pointer(Int32), Nil).new(GL::Loader.command(2964, "glGetFramebufferParameterivMESA"), Pointer(Void).null).call(target, pname, params)
 end
