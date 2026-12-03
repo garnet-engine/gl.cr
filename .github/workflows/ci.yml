@@ -38,3 +38,51 @@ jobs:
 
       - name: Run specs
         run: xvfb-run -a env CRYSTAL_PATH="$(crystal env CRYSTAL_PATH):src" crystal spec --release
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      GLFW_VERSION: "3.4"
+      MESA_VERSION: "26.3.1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: crystal-lang/install-crystal@v1
+        with:
+          crystal: 1.19.1
+
+      - name: Install GLFW
+        run: |
+          curl -fsSL -o glfw.zip "https://github.com/glfw/glfw/releases/download/${GLFW_VERSION}/glfw-${GLFW_VERSION}.bin.WIN64.zip"
+          unzip -q glfw.zip -d "$RUNNER_TEMP"
+          glfw_lib="$(cygpath -w "$RUNNER_TEMP/glfw-${GLFW_VERSION}.bin.WIN64/lib-vc2022")"
+          echo "CRYSTAL_LIBRARY_PATH=$(crystal env CRYSTAL_LIBRARY_PATH);${glfw_lib}" >> "$GITHUB_ENV"
+
+      # The runners have no GPU and Windows' own opengl32.dll stops at
+      # OpenGL 1.1. Mesa's llvmpipe opengl32.dll, placed beside the
+      # executable, provides a software OpenGL 4.5 context.
+      - name: Install Mesa llvmpipe
+        run: |
+          curl -fsSL -o mesa.7z "https://github.com/pal1000/mesa-dist-win/releases/download/${MESA_VERSION}/mesa3d-${MESA_VERSION}-release-msvc.7z"
+          7z x -y -o"$RUNNER_TEMP/mesa" mesa.7z > /dev/null
+
+      - name: Install shards
+        run: shards install
+
+      - name: Run the loader spec without a GL context
+        run: |
+          mkdir -p bin
+          crystal build --release spec/loader_spec.cr -o bin/loader_spec.exe
+          ./bin/loader_spec.exe
+
+      - name: Run specs against Mesa llvmpipe
+        env:
+          GALLIUM_DRIVER: llvmpipe
+        run: |
+          crystal build --release spec/loader_spec.cr spec/crystgl_spec.cr -o bin/spec.exe
+          cp "$RUNNER_TEMP"/mesa/x64/*.dll bin/
+          ./bin/spec.exe

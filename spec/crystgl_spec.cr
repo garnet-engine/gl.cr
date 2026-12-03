@@ -51,6 +51,7 @@ it "uploads caller-selected buffer data and exposes the low-level API" do
     GLFW.window_hint(GLFW::WindowHint::Visible, false)
     window = GLFW::Window.new(32, 32, "GL API spec")
     window.make_context_current
+    GL.load { |name| GLFW.proc_address(name).pointer }
     context = GL::Context.current
     GL::Context.current = context
     disposable = GL::Buffer.new
@@ -127,6 +128,7 @@ it "keeps only the currently bound element buffer reachable from a vertex array"
     GLFW.window_hint(GLFW::WindowHint::Visible, false)
     window = GLFW::Window.new(32, 32, "GL VAO retention spec")
     window.make_context_current
+    GL.load { |name| GLFW.proc_address(name).pointer }
     GL::Context.open do |context|
       vao = GL::VertexArray.new
       vao.bind
