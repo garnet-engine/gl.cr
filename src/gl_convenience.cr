@@ -83,7 +83,7 @@ module GL
     # Replaces the buffer's data store directly from raw *bytes* without staging copies.
     def upload_bytes(bytes : Bytes, usage : UsageHint = UsageHint::StaticDraw, target : Target = Target::Array) : Nil
       bind(target) do |_, bound|
-        LibGL.buffer_data(bound, LibC::SSizeT.new(bytes.size), bytes.to_unsafe.as(Void*), usage)
+        LibGL.buffer_data(bound, LibGL::IntPtr.new(bytes.size), bytes.to_unsafe.as(Void*), usage)
         GL.keep_alive(bytes)
       end
     end

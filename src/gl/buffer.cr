@@ -47,11 +47,11 @@ module GL
       # Replaces the bound buffer's data store with contiguous *data* using *usage_hint*.
       def buffer_data(data : Enumerable(T), usage_hint : UsageHint) forall T
         if data.is_a?(::Array(T)) || data.is_a?(::Slice(T))
-          LibGL.buffer_data(self, LibC::SSizeT.new(data.size) * sizeof(T), data.to_unsafe, usage_hint)
+          LibGL.buffer_data(self, LibGL::IntPtr.new(data.size) * sizeof(T), data.to_unsafe, usage_hint)
           GL.keep_alive(data)
         else
           staging = data.to_a
-          LibGL.buffer_data(self, LibC::SSizeT.new(staging.size) * sizeof(T), staging.to_unsafe, usage_hint)
+          LibGL.buffer_data(self, LibGL::IntPtr.new(staging.size) * sizeof(T), staging.to_unsafe, usage_hint)
           GL.keep_alive(staging)
         end
       end

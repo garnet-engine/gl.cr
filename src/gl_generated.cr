@@ -29,48 +29,48 @@ module GL
     end
 
     # glClearNamedBufferSubData
-    def clear_sub_data(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearNamedBufferSubData"), Pointer(Void).null)
+    def clear_sub_data(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearNamedBufferSubData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), offset, size, (format.is_a?(::Enum) ? format.value.to_u32 : format), (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), data)
     ensure
       GL.keep_alive({self, internalformat, offset, size, format, type_, data})
     end
 
     # glClearNamedBufferSubDataEXT
-    def clear_sub_data_ext(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearNamedBufferSubDataEXT"), Pointer(Void).null)
+    def clear_sub_data_ext(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearNamedBufferSubDataEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), offset, size, (format.is_a?(::Enum) ? format.value.to_u32 : format), (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), data)
     ensure
       GL.keep_alive({self, internalformat, offset, size, format, type_, data})
     end
 
     # glCopyNamedBufferSubData
-    def copy_sub_data(write_buffer : GL::Buffer, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glCopyNamedBufferSubData"), Pointer(Void).null)
+    def copy_sub_data(write_buffer : GL::Buffer, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glCopyNamedBufferSubData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, write_buffer.to_unsafe, read_offset, write_offset, size)
     ensure
       GL.keep_alive({self, write_buffer, read_offset, write_offset, size})
     end
 
     # glDrawCommandsStatesNV
-    def draw_commands_states_nv(indirects : Pointer(LibC::SSizeT), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32) : Nil
-      __gl_entry = Proc(UInt32, Pointer(LibC::SSizeT), Pointer(Int32), Pointer(UInt32), Pointer(UInt32), UInt32, Nil).new(self.context.address("glDrawCommandsStatesNV"), Pointer(Void).null)
+    def draw_commands_states_nv(indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), states : Pointer(UInt32), fbos : Pointer(UInt32), count : UInt32) : Nil
+      __gl_entry = Proc(UInt32, Pointer(LibGL::IntPtr), Pointer(Int32), Pointer(UInt32), Pointer(UInt32), UInt32, Nil).new(self.context.address("glDrawCommandsStatesNV"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, indirects, sizes, states, fbos, count)
     ensure
       GL.keep_alive({self, indirects, sizes, states, fbos, count})
     end
 
     # glFlushMappedNamedBufferRange
-    def flush_mapped_range(offset : LibC::SSizeT, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glFlushMappedNamedBufferRange"), Pointer(Void).null)
+    def flush_mapped_range(offset : LibGL::IntPtr, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glFlushMappedNamedBufferRange"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, length)
     ensure
       GL.keep_alive({self, offset, length})
     end
 
     # glFlushMappedNamedBufferRangeEXT
-    def flush_mapped_range_ext(offset : LibC::SSizeT, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glFlushMappedNamedBufferRangeEXT"), Pointer(Void).null)
+    def flush_mapped_range_ext(offset : LibGL::IntPtr, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glFlushMappedNamedBufferRangeEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, length)
     ensure
       GL.keep_alive({self, offset, length})
@@ -133,16 +133,16 @@ module GL
     end
 
     # glGetNamedBufferSubData
-    def get_sub_data(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glGetNamedBufferSubData"), Pointer(Void).null)
+    def get_sub_data(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glGetNamedBufferSubData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glGetNamedBufferSubDataEXT
-    def get_sub_data_ext(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glGetNamedBufferSubDataEXT"), Pointer(Void).null)
+    def get_sub_data_ext(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glGetNamedBufferSubDataEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
@@ -173,8 +173,8 @@ module GL
     end
 
     # glInvalidateBufferSubData
-    def invalidate_sub_data(offset : LibC::SSizeT, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glInvalidateBufferSubData"), Pointer(Void).null)
+    def invalidate_sub_data(offset : LibGL::IntPtr, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glInvalidateBufferSubData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, length)
     ensure
       GL.keep_alive({self, offset, length})
@@ -245,16 +245,16 @@ module GL
     end
 
     # glMapNamedBufferRange
-    def map_range(offset : LibC::SSizeT, length : LibC::SSizeT, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, Pointer(Void)).new(self.context.address("glMapNamedBufferRange"), Pointer(Void).null)
+    def map_range(offset : LibGL::IntPtr, length : LibGL::IntPtr, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, Pointer(Void)).new(self.context.address("glMapNamedBufferRange"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, length, (access.is_a?(::Enum) ? access.value.to_u32 : access))
     ensure
       GL.keep_alive({self, offset, length, access})
     end
 
     # glMapNamedBufferRangeEXT
-    def map_range_ext(offset : LibC::SSizeT, length : LibC::SSizeT, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, Pointer(Void)).new(self.context.address("glMapNamedBufferRangeEXT"), Pointer(Void).null)
+    def map_range_ext(offset : LibGL::IntPtr, length : LibGL::IntPtr, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, Pointer(Void)).new(self.context.address("glMapNamedBufferRangeEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, length, (access.is_a?(::Enum) ? access.value.to_u32 : access))
     ensure
       GL.keep_alive({self, offset, length, access})
@@ -277,96 +277,96 @@ module GL
     end
 
     # glNamedBufferData
-    def data(size : LibC::SSizeT, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferData"), Pointer(Void).null)
+    def data(size : LibGL::IntPtr, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, size, data, (usage.is_a?(::Enum) ? usage.value.to_u32 : usage))
     ensure
       GL.keep_alive({self, size, data, usage})
     end
 
     # glNamedBufferDataEXT
-    def data_ext(size : LibC::SSizeT, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferDataEXT"), Pointer(Void).null)
+    def data_ext(size : LibGL::IntPtr, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferDataEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, size, data, (usage.is_a?(::Enum) ? usage.value.to_u32 : usage))
     ensure
       GL.keep_alive({self, size, data, usage})
     end
 
     # glNamedBufferPageCommitmentARB
-    def page_commitment_arb(offset : LibC::SSizeT, size : LibC::SSizeT, commit : UInt8) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentARB"), Pointer(Void).null)
+    def page_commitment_arb(offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentARB"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, commit)
     ensure
       GL.keep_alive({self, offset, size, commit})
     end
 
     # glNamedBufferPageCommitmentEXT
-    def page_commitment_ext(offset : LibC::SSizeT, size : LibC::SSizeT, commit : UInt8) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentEXT"), Pointer(Void).null)
+    def page_commitment_ext(offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, commit)
     ensure
       GL.keep_alive({self, offset, size, commit})
     end
 
     # glNamedBufferPageCommitmentMemNV
-    def page_commitment_mem_nv(offset : LibC::SSizeT, size : LibC::SSizeT, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, UInt64, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentMemNV"), Pointer(Void).null)
+    def page_commitment_mem_nv(offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt64, UInt8, Nil).new(self.context.address("glNamedBufferPageCommitmentMemNV"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, memory, mem_offset, commit)
     ensure
       GL.keep_alive({self, offset, size, memory, mem_offset, commit})
     end
 
     # glNamedBufferStorage
-    def storage(size : LibC::SSizeT, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorage"), Pointer(Void).null)
+    def storage(size : LibGL::IntPtr, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorage"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, size, data, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, size, data, flags})
     end
 
     # glNamedBufferStorageExternalEXT
-    def storage_external_ext(offset : LibC::SSizeT, size : LibC::SSizeT, client_buffer : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorageExternalEXT"), Pointer(Void).null)
+    def storage_external_ext(offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorageExternalEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, client_buffer, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, offset, size, client_buffer, flags})
     end
 
     # glNamedBufferStorageEXT
-    def storage_ext(size : LibC::SSizeT, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorageEXT"), Pointer(Void).null)
+    def storage_ext(size : LibGL::IntPtr, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glNamedBufferStorageEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, size, data, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, size, data, flags})
     end
 
     # glNamedBufferStorageMemEXT
-    def storage_mem_ext(size : LibC::SSizeT, memory : UInt32, offset : UInt64) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, UInt32, UInt64, Nil).new(self.context.address("glNamedBufferStorageMemEXT"), Pointer(Void).null)
+    def storage_mem_ext(size : LibGL::IntPtr, memory : UInt32, offset : UInt64) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, UInt32, UInt64, Nil).new(self.context.address("glNamedBufferStorageMemEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, size, memory, offset)
     ensure
       GL.keep_alive({self, size, memory, offset})
     end
 
     # glNamedBufferSubData
-    def sub_data(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glNamedBufferSubData"), Pointer(Void).null)
+    def sub_data(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glNamedBufferSubData"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glNamedBufferSubDataEXT
-    def sub_data_ext(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glNamedBufferSubDataEXT"), Pointer(Void).null)
+    def sub_data_ext(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glNamedBufferSubDataEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glNamedCopyBufferSubDataEXT
-    def named_copy_sub_data_ext(write_buffer : GL::Buffer, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glNamedCopyBufferSubDataEXT"), Pointer(Void).null)
+    def named_copy_sub_data_ext(write_buffer : GL::Buffer, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glNamedCopyBufferSubDataEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, write_buffer.to_unsafe, read_offset, write_offset, size)
     ensure
       GL.keep_alive({self, write_buffer, read_offset, write_offset, size})
@@ -461,8 +461,8 @@ module GL
     end
 
     # glBindBufferOffsetEXT
-    def bind_buffer_offset_ext(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glBindBufferOffsetEXT"), Pointer(Void).null)
+    def bind_buffer_offset_ext(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glBindBufferOffsetEXT"), Pointer(Void).null)
       context.bind_reference("buffer:#{value}", buffer)
       context.bound_reference("vertex_array").try(&.retain_slot(GL::Context::ELEMENT_SLOT, buffer)) if value == LibGL::ELEMENT_ARRAY_BUFFER
       __gl_entry.call(value, index, buffer.to_unsafe, offset)
@@ -471,8 +471,8 @@ module GL
     end
 
     # glBindBufferOffsetNV
-    def bind_buffer_offset_nv(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glBindBufferOffsetNV"), Pointer(Void).null)
+    def bind_buffer_offset_nv(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glBindBufferOffsetNV"), Pointer(Void).null)
       context.bind_reference("buffer:#{value}", buffer)
       context.bound_reference("vertex_array").try(&.retain_slot(GL::Context::ELEMENT_SLOT, buffer)) if value == LibGL::ELEMENT_ARRAY_BUFFER
       __gl_entry.call(value, index, buffer.to_unsafe, offset)
@@ -481,8 +481,8 @@ module GL
     end
 
     # glBindBufferRange
-    def bind_buffer_range(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glBindBufferRange"), Pointer(Void).null)
+    def bind_buffer_range(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glBindBufferRange"), Pointer(Void).null)
       context.bind_reference("buffer:#{value}", buffer)
       context.bound_reference("vertex_array").try(&.retain_slot(GL::Context::ELEMENT_SLOT, buffer)) if value == LibGL::ELEMENT_ARRAY_BUFFER
       __gl_entry.call(value, index, buffer.to_unsafe, offset, size)
@@ -491,8 +491,8 @@ module GL
     end
 
     # glBindBufferRangeEXT
-    def bind_buffer_range_ext(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glBindBufferRangeEXT"), Pointer(Void).null)
+    def bind_buffer_range_ext(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glBindBufferRangeEXT"), Pointer(Void).null)
       context.bind_reference("buffer:#{value}", buffer)
       context.bound_reference("vertex_array").try(&.retain_slot(GL::Context::ELEMENT_SLOT, buffer)) if value == LibGL::ELEMENT_ARRAY_BUFFER
       __gl_entry.call(value, index, buffer.to_unsafe, offset, size)
@@ -501,8 +501,8 @@ module GL
     end
 
     # glBindBufferRangeNV
-    def bind_buffer_range_nv(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glBindBufferRangeNV"), Pointer(Void).null)
+    def bind_buffer_range_nv(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glBindBufferRangeNV"), Pointer(Void).null)
       context.bind_reference("buffer:#{value}", buffer)
       context.bound_reference("vertex_array").try(&.retain_slot(GL::Context::ELEMENT_SLOT, buffer)) if value == LibGL::ELEMENT_ARRAY_BUFFER
       __gl_entry.call(value, index, buffer.to_unsafe, offset, size)
@@ -519,8 +519,8 @@ module GL
     end
 
     # glBindBuffersRange
-    def bind_buffers_range(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibC::SSizeT), sizes : Pointer(LibC::SSizeT)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibC::SSizeT), Pointer(LibC::SSizeT), Nil).new(self.context.address("glBindBuffersRange"), Pointer(Void).null)
+    def bind_buffers_range(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), sizes : Pointer(LibGL::IntPtr)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(LibGL::IntPtr), Nil).new(self.context.address("glBindBuffersRange"), Pointer(Void).null)
       __gl_entry.call(value, first, count, buffers, offsets, sizes)
     ensure
       GL.keep_alive({self, first, count, buffers, offsets, sizes})
@@ -543,72 +543,72 @@ module GL
     end
 
     # glBufferData
-    def buffer_data(size : LibC::SSizeT, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferData"), Pointer(Void).null)
+    def buffer_data(size : LibGL::IntPtr, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferData"), Pointer(Void).null)
       __gl_entry.call(value, size, data, (usage.is_a?(::Enum) ? usage.value.to_u32 : usage))
     ensure
       GL.keep_alive({self, size, data, usage})
     end
 
     # glBufferDataARB
-    def buffer_data_arb(size : LibC::SSizeT, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferDataARB"), Pointer(Void).null)
+    def buffer_data_arb(size : LibGL::IntPtr, data : Pointer(Void), usage : GL::Enums::BufferUsageARB | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferDataARB"), Pointer(Void).null)
       __gl_entry.call(value, size, data, (usage.is_a?(::Enum) ? usage.value.to_u32 : usage))
     ensure
       GL.keep_alive({self, size, data, usage})
     end
 
     # glBufferStorageMemEXT
-    def buffer_storage_mem_ext(size : LibC::SSizeT, memory : UInt32, offset : UInt64) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, UInt32, UInt64, Nil).new(self.context.address("glBufferStorageMemEXT"), Pointer(Void).null)
+    def buffer_storage_mem_ext(size : LibGL::IntPtr, memory : UInt32, offset : UInt64) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, UInt32, UInt64, Nil).new(self.context.address("glBufferStorageMemEXT"), Pointer(Void).null)
       __gl_entry.call(value, size, memory, offset)
     ensure
       GL.keep_alive({self, size, memory, offset})
     end
 
     # glBufferSubData
-    def buffer_sub_data(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glBufferSubData"), Pointer(Void).null)
+    def buffer_sub_data(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glBufferSubData"), Pointer(Void).null)
       __gl_entry.call(value, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glBufferSubDataARB
-    def buffer_sub_data_arb(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glBufferSubDataARB"), Pointer(Void).null)
+    def buffer_sub_data_arb(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glBufferSubDataARB"), Pointer(Void).null)
       __gl_entry.call(value, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glClearBufferSubData
-    def clear_buffer_sub_data(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearBufferSubData"), Pointer(Void).null)
+    def clear_buffer_sub_data(internalformat : GL::Enums::SizedInternalFormat | UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, format : GL::Enums::PixelFormat | UInt32, type_ : GL::Enums::PixelType | UInt32, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt32, Pointer(Void), Nil).new(self.context.address("glClearBufferSubData"), Pointer(Void).null)
       __gl_entry.call(value, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), offset, size, (format.is_a?(::Enum) ? format.value.to_u32 : format), (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), data)
     ensure
       GL.keep_alive({self, internalformat, offset, size, format, type_, data})
     end
 
     # glFlushMappedBufferRange
-    def flush_mapped_buffer_range(offset : LibC::SSizeT, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glFlushMappedBufferRange"), Pointer(Void).null)
+    def flush_mapped_buffer_range(offset : LibGL::IntPtr, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glFlushMappedBufferRange"), Pointer(Void).null)
       __gl_entry.call(value, offset, length)
     ensure
       GL.keep_alive({self, offset, length})
     end
 
     # glFlushMappedBufferRangeAPPLE
-    def flush_mapped_buffer_range_apple(offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glFlushMappedBufferRangeAPPLE"), Pointer(Void).null)
+    def flush_mapped_buffer_range_apple(offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glFlushMappedBufferRangeAPPLE"), Pointer(Void).null)
       __gl_entry.call(value, offset, size)
     ensure
       GL.keep_alive({self, offset, size})
     end
 
     # glFlushMappedBufferRangeEXT
-    def flush_mapped_buffer_range_ext(offset : LibC::SSizeT, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glFlushMappedBufferRangeEXT"), Pointer(Void).null)
+    def flush_mapped_buffer_range_ext(offset : LibGL::IntPtr, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glFlushMappedBufferRangeEXT"), Pointer(Void).null)
       __gl_entry.call(value, offset, length)
     ensure
       GL.keep_alive({self, offset, length})
@@ -687,16 +687,16 @@ module GL
     end
 
     # glGetBufferSubData
-    def get_buffer_sub_data(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glGetBufferSubData"), Pointer(Void).null)
+    def get_buffer_sub_data(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glGetBufferSubData"), Pointer(Void).null)
       __gl_entry.call(value, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
     end
 
     # glGetBufferSubDataARB
-    def get_buffer_sub_data_arb(offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glGetBufferSubDataARB"), Pointer(Void).null)
+    def get_buffer_sub_data_arb(offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glGetBufferSubDataARB"), Pointer(Void).null)
       __gl_entry.call(value, offset, size, data)
     ensure
       GL.keep_alive({self, offset, size, data})
@@ -727,16 +727,16 @@ module GL
     end
 
     # glMapBufferRange
-    def map_buffer_range(offset : LibC::SSizeT, length : LibC::SSizeT, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, Pointer(Void)).new(self.context.address("glMapBufferRange"), Pointer(Void).null)
+    def map_buffer_range(offset : LibGL::IntPtr, length : LibGL::IntPtr, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, Pointer(Void)).new(self.context.address("glMapBufferRange"), Pointer(Void).null)
       __gl_entry.call(value, offset, length, (access.is_a?(::Enum) ? access.value.to_u32 : access))
     ensure
       GL.keep_alive({self, offset, length, access})
     end
 
     # glMapBufferRangeEXT
-    def map_buffer_range_ext(offset : LibC::SSizeT, length : LibC::SSizeT, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, Pointer(Void)).new(self.context.address("glMapBufferRangeEXT"), Pointer(Void).null)
+    def map_buffer_range_ext(offset : LibGL::IntPtr, length : LibGL::IntPtr, access : GL::Enums::MapBufferAccessMask | UInt32) : Pointer(Void)
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, Pointer(Void)).new(self.context.address("glMapBufferRangeEXT"), Pointer(Void).null)
       __gl_entry.call(value, offset, length, (access.is_a?(::Enum) ? access.value.to_u32 : access))
     ensure
       GL.keep_alive({self, offset, length, access})
@@ -866,8 +866,8 @@ module GL
     end
 
     # glAddClientPointerRangeMESA
-    def add_client_pointer_range_mesa(addr : Pointer(Void), size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(Pointer(Void), LibC::SSizeT, Nil).new(self.context.address("glAddClientPointerRangeMESA"), Pointer(Void).null)
+    def add_client_pointer_range_mesa(addr : Pointer(Void), size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(Pointer(Void), LibGL::IntPtr, Nil).new(self.context.address("glAddClientPointerRangeMESA"), Pointer(Void).null)
       __gl_entry.call(addr, size)
     ensure
       GL.keep_alive({self, addr, size})
@@ -1002,8 +1002,8 @@ module GL
     end
 
     # glAsyncCopyBufferSubDataNVX
-    def async_copy_buffer_sub_data_nvx(wait_semaphore_count : Int32, wait_semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64), read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : GL::Buffer, write_buffer : GL::Buffer, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT, signal_semaphore_count : Int32, signal_semaphore_array : Pointer(UInt32), signal_value_array : Pointer(UInt64)) : UInt32
-      __gl_entry = Proc(Int32, Pointer(UInt32), Pointer(UInt64), UInt32, UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Int32, Pointer(UInt32), Pointer(UInt64), UInt32).new(self.context.address("glAsyncCopyBufferSubDataNVX"), Pointer(Void).null)
+    def async_copy_buffer_sub_data_nvx(wait_semaphore_count : Int32, wait_semaphore_array : Pointer(UInt32), fence_value_array : Pointer(UInt64), read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : GL::Buffer, write_buffer : GL::Buffer, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr, signal_semaphore_count : Int32, signal_semaphore_array : Pointer(UInt32), signal_value_array : Pointer(UInt64)) : UInt32
+      __gl_entry = Proc(Int32, Pointer(UInt32), Pointer(UInt64), UInt32, UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Int32, Pointer(UInt32), Pointer(UInt64), UInt32).new(self.context.address("glAsyncCopyBufferSubDataNVX"), Pointer(Void).null)
       __gl_entry.call(wait_semaphore_count, wait_semaphore_array, fence_value_array, read_gpu, write_gpu_mask, read_buffer.to_unsafe, write_buffer.to_unsafe, read_offset, write_offset, size, signal_semaphore_count, signal_semaphore_array, signal_value_array)
     ensure
       GL.keep_alive({self, wait_semaphore_count, wait_semaphore_array, fence_value_array, read_gpu, write_gpu_mask, read_buffer, write_buffer, read_offset, write_offset, size, signal_semaphore_count, signal_semaphore_array, signal_value_array})
@@ -1210,24 +1210,24 @@ module GL
     end
 
     # glBindVertexBuffer
-    def bind_vertex_buffer(bindingindex : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, Int32, Nil).new(self.context.address("glBindVertexBuffer"), Pointer(Void).null)
+    def bind_vertex_buffer(bindingindex : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(self.context.address("glBindVertexBuffer"), Pointer(Void).null)
       __gl_entry.call(bindingindex, buffer.to_unsafe, offset, stride)
     ensure
       GL.keep_alive({self, bindingindex, buffer, offset, stride})
     end
 
     # glBindVertexBuffers
-    def bind_vertex_buffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibC::SSizeT), strides : Pointer(Int32)) : Nil
-      __gl_entry = Proc(UInt32, Int32, Pointer(UInt32), Pointer(LibC::SSizeT), Pointer(Int32), Nil).new(self.context.address("glBindVertexBuffers"), Pointer(Void).null)
+    def bind_vertex_buffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32)) : Nil
+      __gl_entry = Proc(UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(Int32), Nil).new(self.context.address("glBindVertexBuffers"), Pointer(Void).null)
       __gl_entry.call(first, count, buffers, offsets, strides)
     ensure
       GL.keep_alive({self, first, count, buffers, offsets, strides})
     end
 
     # glBindVideoCaptureStreamBufferNV
-    def bind_video_capture_stream_buffer_nv(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glBindVideoCaptureStreamBufferNV"), Pointer(Void).null)
+    def bind_video_capture_stream_buffer_nv(video_capture_slot : UInt32, stream : UInt32, frame_region : UInt32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glBindVideoCaptureStreamBufferNV"), Pointer(Void).null)
       __gl_entry.call(video_capture_slot, stream, frame_region, offset)
     ensure
       GL.keep_alive({self, video_capture_slot, stream, frame_region, offset})
@@ -1698,24 +1698,24 @@ module GL
     end
 
     # glBufferAddressRangeNV
-    def buffer_address_range_nv(pname : UInt32, index : UInt32, address : UInt64, length : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt64, LibC::SSizeT, Nil).new(self.context.address("glBufferAddressRangeNV"), Pointer(Void).null)
+    def buffer_address_range_nv(pname : UInt32, index : UInt32, address : UInt64, length : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt64, LibGL::IntPtr, Nil).new(self.context.address("glBufferAddressRangeNV"), Pointer(Void).null)
       __gl_entry.call(pname, index, address, length)
     ensure
       GL.keep_alive({self, pname, index, address, length})
     end
 
     # glBufferPageCommitmentARB
-    def buffer_page_commitment_arb(target : UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, commit : UInt8) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt8, Nil).new(self.context.address("glBufferPageCommitmentARB"), Pointer(Void).null)
+    def buffer_page_commitment_arb(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, commit : UInt8) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt8, Nil).new(self.context.address("glBufferPageCommitmentARB"), Pointer(Void).null)
       __gl_entry.call(target, offset, size, commit)
     ensure
       GL.keep_alive({self, target, offset, size, commit})
     end
 
     # glBufferPageCommitmentMemNV
-    def buffer_page_commitment_mem_nv(target : GL::Enums::BufferStorageTarget | UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, UInt32, UInt64, UInt8, Nil).new(self.context.address("glBufferPageCommitmentMemNV"), Pointer(Void).null)
+    def buffer_page_commitment_mem_nv(target : GL::Enums::BufferStorageTarget | UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, memory : UInt32, mem_offset : UInt64, commit : UInt8) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, UInt32, UInt64, UInt8, Nil).new(self.context.address("glBufferPageCommitmentMemNV"), Pointer(Void).null)
       __gl_entry.call((target.is_a?(::Enum) ? target.value.to_u32 : target), offset, size, memory, mem_offset, commit)
     ensure
       GL.keep_alive({self, target, offset, size, memory, mem_offset, commit})
@@ -1730,24 +1730,24 @@ module GL
     end
 
     # glBufferStorage
-    def buffer_storage(target : GL::Enums::BufferStorageTarget | UInt32, size : LibC::SSizeT, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorage"), Pointer(Void).null)
+    def buffer_storage(target : GL::Enums::BufferStorageTarget | UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorage"), Pointer(Void).null)
       __gl_entry.call((target.is_a?(::Enum) ? target.value.to_u32 : target), size, data, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, target, size, data, flags})
     end
 
     # glBufferStorageEXT
-    def buffer_storage_ext(target : GL::Enums::BufferStorageTarget | UInt32, size : LibC::SSizeT, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorageEXT"), Pointer(Void).null)
+    def buffer_storage_ext(target : GL::Enums::BufferStorageTarget | UInt32, size : LibGL::IntPtr, data : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorageEXT"), Pointer(Void).null)
       __gl_entry.call((target.is_a?(::Enum) ? target.value.to_u32 : target), size, data, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, target, size, data, flags})
     end
 
     # glBufferStorageExternalEXT
-    def buffer_storage_external_ext(target : UInt32, offset : LibC::SSizeT, size : LibC::SSizeT, client_buffer : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
-      __gl_entry = Proc(UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorageExternalEXT"), Pointer(Void).null)
+    def buffer_storage_external_ext(target : UInt32, offset : LibGL::IntPtr, size : LibGL::IntPtr, client_buffer : Pointer(Void), flags : GL::Enums::BufferStorageMask | UInt32) : Nil
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), UInt32, Nil).new(self.context.address("glBufferStorageExternalEXT"), Pointer(Void).null)
       __gl_entry.call(target, offset, size, client_buffer, (flags.is_a?(::Enum) ? flags.value.to_u32 : flags))
     ensure
       GL.keep_alive({self, target, offset, size, client_buffer, flags})
@@ -2906,16 +2906,16 @@ module GL
     end
 
     # glCopyBufferSubData
-    def copy_buffer_sub_data(read_target : GL::Enums::CopyBufferSubDataTarget | UInt32, write_target : GL::Enums::CopyBufferSubDataTarget | UInt32, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glCopyBufferSubData"), Pointer(Void).null)
+    def copy_buffer_sub_data(read_target : GL::Enums::CopyBufferSubDataTarget | UInt32, write_target : GL::Enums::CopyBufferSubDataTarget | UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glCopyBufferSubData"), Pointer(Void).null)
       __gl_entry.call((read_target.is_a?(::Enum) ? read_target.value.to_u32 : read_target), (write_target.is_a?(::Enum) ? write_target.value.to_u32 : write_target), read_offset, write_offset, size)
     ensure
       GL.keep_alive({self, read_target, write_target, read_offset, write_offset, size})
     end
 
     # glCopyBufferSubDataNV
-    def copy_buffer_sub_data_nv(read_target : GL::Enums::CopyBufferSubDataTarget | UInt32, write_target : GL::Enums::CopyBufferSubDataTarget | UInt32, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glCopyBufferSubDataNV"), Pointer(Void).null)
+    def copy_buffer_sub_data_nv(read_target : GL::Enums::CopyBufferSubDataTarget | UInt32, write_target : GL::Enums::CopyBufferSubDataTarget | UInt32, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glCopyBufferSubDataNV"), Pointer(Void).null)
       __gl_entry.call((read_target.is_a?(::Enum) ? read_target.value.to_u32 : read_target), (write_target.is_a?(::Enum) ? write_target.value.to_u32 : write_target), read_offset, write_offset, size)
     ensure
       GL.keep_alive({self, read_target, write_target, read_offset, write_offset, size})
@@ -3994,8 +3994,8 @@ module GL
     end
 
     # glDispatchComputeIndirect
-    def dispatch_compute_indirect(indirect : LibC::SSizeT) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Nil).new(self.context.address("glDispatchComputeIndirect"), Pointer(Void).null)
+    def dispatch_compute_indirect(indirect : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Nil).new(self.context.address("glDispatchComputeIndirect"), Pointer(Void).null)
       __gl_entry.call(indirect)
     ensure
       GL.keep_alive({self, indirect})
@@ -4146,8 +4146,8 @@ module GL
     end
 
     # glDrawCommandsNV
-    def draw_commands_nv(primitive_mode : UInt32, buffer : UInt32, indirects : Pointer(LibC::SSizeT), sizes : Pointer(Int32), count : UInt32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Pointer(LibC::SSizeT), Pointer(Int32), UInt32, Nil).new(self.context.address("glDrawCommandsNV"), Pointer(Void).null)
+    def draw_commands_nv(primitive_mode : UInt32, buffer : UInt32, indirects : Pointer(LibGL::IntPtr), sizes : Pointer(Int32), count : UInt32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Pointer(LibGL::IntPtr), Pointer(Int32), UInt32, Nil).new(self.context.address("glDrawCommandsNV"), Pointer(Void).null)
       __gl_entry.call(primitive_mode, buffer, indirects, sizes, count)
     ensure
       GL.keep_alive({self, primitive_mode, buffer, indirects, sizes, count})
@@ -4338,16 +4338,16 @@ module GL
     end
 
     # glDrawMeshTasksIndirectEXT
-    def draw_mesh_tasks_indirect_ext(indirect : LibC::SSizeT) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Nil).new(self.context.address("glDrawMeshTasksIndirectEXT"), Pointer(Void).null)
+    def draw_mesh_tasks_indirect_ext(indirect : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Nil).new(self.context.address("glDrawMeshTasksIndirectEXT"), Pointer(Void).null)
       __gl_entry.call(indirect)
     ensure
       GL.keep_alive({self, indirect})
     end
 
     # glDrawMeshTasksIndirectNV
-    def draw_mesh_tasks_indirect_nv(indirect : LibC::SSizeT) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Nil).new(self.context.address("glDrawMeshTasksIndirectNV"), Pointer(Void).null)
+    def draw_mesh_tasks_indirect_nv(indirect : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Nil).new(self.context.address("glDrawMeshTasksIndirectNV"), Pointer(Void).null)
       __gl_entry.call(indirect)
     ensure
       GL.keep_alive({self, indirect})
@@ -8122,8 +8122,8 @@ module GL
     end
 
     # glImportSyncEXT
-    def import_sync_ext(external_sync_type : UInt32, external_sync : LibC::SSizeT, flags : UInt32) : Sync
-      __gl_entry = Proc(UInt32, LibC::SSizeT, UInt32, Pointer(Void)).new(self.context.address("glImportSyncEXT"), Pointer(Void).null)
+    def import_sync_ext(external_sync_type : UInt32, external_sync : LibGL::IntPtr, flags : UInt32) : Sync
+      __gl_entry = Proc(UInt32, LibGL::IntPtr, UInt32, Pointer(Void)).new(self.context.address("glImportSyncEXT"), Pointer(Void).null)
       Sync.wrap(__gl_entry.call(external_sync_type, external_sync, flags), self.context, owned: false)
     ensure
       GL.keep_alive({self, external_sync_type, external_sync, flags})
@@ -8466,8 +8466,8 @@ module GL
     end
 
     # glLGPUNamedBufferSubDataNVX
-    def lgpu_named_buffer_sub_data_nvx(gpu_mask : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glLGPUNamedBufferSubDataNVX"), Pointer(Void).null)
+    def lgpu_named_buffer_sub_data_nvx(gpu_mask : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glLGPUNamedBufferSubDataNVX"), Pointer(Void).null)
       __gl_entry.call(gpu_mask, buffer.to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, gpu_mask, buffer, offset, size, data})
@@ -9530,16 +9530,16 @@ module GL
     end
 
     # glMultiDrawArraysIndirectCount
-    def multi_draw_arrays_indirect_count(mode : GL::Enums::PrimitiveType | UInt32, indirect : Pointer(Void), drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, Pointer(Void), LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawArraysIndirectCount"), Pointer(Void).null)
+    def multi_draw_arrays_indirect_count(mode : GL::Enums::PrimitiveType | UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawArraysIndirectCount"), Pointer(Void).null)
       __gl_entry.call((mode.is_a?(::Enum) ? mode.value.to_u32 : mode), indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, mode, indirect, drawcount, maxdrawcount, stride})
     end
 
     # glMultiDrawArraysIndirectCountARB
-    def multi_draw_arrays_indirect_count_arb(mode : GL::Enums::PrimitiveType | UInt32, indirect : Pointer(Void), drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, Pointer(Void), LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawArraysIndirectCountARB"), Pointer(Void).null)
+    def multi_draw_arrays_indirect_count_arb(mode : GL::Enums::PrimitiveType | UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawArraysIndirectCountARB"), Pointer(Void).null)
       __gl_entry.call((mode.is_a?(::Enum) ? mode.value.to_u32 : mode), indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, mode, indirect, drawcount, maxdrawcount, stride})
@@ -9626,16 +9626,16 @@ module GL
     end
 
     # glMultiDrawElementsIndirectCount
-    def multi_draw_elements_indirect_count(mode : GL::Enums::PrimitiveType | UInt32, type_ : GL::Enums::DrawElementsType | UInt32, indirect : Pointer(Void), drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Pointer(Void), LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawElementsIndirectCount"), Pointer(Void).null)
+    def multi_draw_elements_indirect_count(mode : GL::Enums::PrimitiveType | UInt32, type_ : GL::Enums::DrawElementsType | UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawElementsIndirectCount"), Pointer(Void).null)
       __gl_entry.call((mode.is_a?(::Enum) ? mode.value.to_u32 : mode), (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, mode, type_, indirect, drawcount, maxdrawcount, stride})
     end
 
     # glMultiDrawElementsIndirectCountARB
-    def multi_draw_elements_indirect_count_arb(mode : GL::Enums::PrimitiveType | UInt32, type_ : GL::Enums::DrawElementsType | UInt32, indirect : Pointer(Void), drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Pointer(Void), LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawElementsIndirectCountARB"), Pointer(Void).null)
+    def multi_draw_elements_indirect_count_arb(mode : GL::Enums::PrimitiveType | UInt32, type_ : GL::Enums::DrawElementsType | UInt32, indirect : Pointer(Void), drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Pointer(Void), LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawElementsIndirectCountARB"), Pointer(Void).null)
       __gl_entry.call((mode.is_a?(::Enum) ? mode.value.to_u32 : mode), (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, mode, type_, indirect, drawcount, maxdrawcount, stride})
@@ -9650,32 +9650,32 @@ module GL
     end
 
     # glMultiDrawMeshTasksIndirectEXT
-    def multi_draw_mesh_tasks_indirect_ext(indirect : LibC::SSizeT, drawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectEXT"), Pointer(Void).null)
+    def multi_draw_mesh_tasks_indirect_ext(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectEXT"), Pointer(Void).null)
       __gl_entry.call(indirect, drawcount, stride)
     ensure
       GL.keep_alive({self, indirect, drawcount, stride})
     end
 
     # glMultiDrawMeshTasksIndirectNV
-    def multi_draw_mesh_tasks_indirect_nv(indirect : LibC::SSizeT, drawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectNV"), Pointer(Void).null)
+    def multi_draw_mesh_tasks_indirect_nv(indirect : LibGL::IntPtr, drawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectNV"), Pointer(Void).null)
       __gl_entry.call(indirect, drawcount, stride)
     ensure
       GL.keep_alive({self, indirect, drawcount, stride})
     end
 
     # glMultiDrawMeshTasksIndirectCountEXT
-    def multi_draw_mesh_tasks_indirect_count_ext(indirect : LibC::SSizeT, drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(LibC::SSizeT, LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectCountEXT"), Pointer(Void).null)
+    def multi_draw_mesh_tasks_indirect_count_ext(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectCountEXT"), Pointer(Void).null)
       __gl_entry.call(indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, indirect, drawcount, maxdrawcount, stride})
     end
 
     # glMultiDrawMeshTasksIndirectCountNV
-    def multi_draw_mesh_tasks_indirect_count_nv(indirect : LibC::SSizeT, drawcount : LibC::SSizeT, maxdrawcount : Int32, stride : Int32) : Nil
-      __gl_entry = Proc(LibC::SSizeT, LibC::SSizeT, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectCountNV"), Pointer(Void).null)
+    def multi_draw_mesh_tasks_indirect_count_nv(indirect : LibGL::IntPtr, drawcount : LibGL::IntPtr, maxdrawcount : Int32, stride : Int32) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, LibGL::IntPtr, Int32, Int32, Nil).new(self.context.address("glMultiDrawMeshTasksIndirectCountNV"), Pointer(Void).null)
       __gl_entry.call(indirect, drawcount, maxdrawcount, stride)
     ensure
       GL.keep_alive({self, indirect, drawcount, maxdrawcount, stride})
@@ -10698,16 +10698,16 @@ module GL
     end
 
     # glMulticastBufferSubDataNV
-    def multicast_buffer_sub_data_nv(gpu_mask : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT, data : Pointer(Void)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Pointer(Void), Nil).new(self.context.address("glMulticastBufferSubDataNV"), Pointer(Void).null)
+    def multicast_buffer_sub_data_nv(gpu_mask : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr, data : Pointer(Void)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Pointer(Void), Nil).new(self.context.address("glMulticastBufferSubDataNV"), Pointer(Void).null)
       __gl_entry.call(gpu_mask, buffer.to_unsafe, offset, size, data)
     ensure
       GL.keep_alive({self, gpu_mask, buffer, offset, size, data})
     end
 
     # glMulticastCopyBufferSubDataNV
-    def multicast_copy_buffer_sub_data_nv(read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : GL::Buffer, write_buffer : GL::Buffer, read_offset : LibC::SSizeT, write_offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glMulticastCopyBufferSubDataNV"), Pointer(Void).null)
+    def multicast_copy_buffer_sub_data_nv(read_gpu : UInt32, write_gpu_mask : UInt32, read_buffer : GL::Buffer, write_buffer : GL::Buffer, read_offset : LibGL::IntPtr, write_offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glMulticastCopyBufferSubDataNV"), Pointer(Void).null)
       __gl_entry.call(read_gpu, write_gpu_mask, read_buffer.to_unsafe, write_buffer.to_unsafe, read_offset, write_offset, size)
     ensure
       GL.keep_alive({self, read_gpu, write_gpu_mask, read_buffer, write_buffer, read_offset, write_offset, size})
@@ -12674,8 +12674,8 @@ module GL
     end
 
     # glReleaseClientPointerRangeMESA
-    def release_client_pointer_range_mesa(flags : GL::Enums::ClientPointerFlagsMESA | UInt32, size : Pointer(LibC::SSizeT)) : Pointer(Void)
-      __gl_entry = Proc(UInt32, Pointer(LibC::SSizeT), Pointer(Void)).new(self.context.address("glReleaseClientPointerRangeMESA"), Pointer(Void).null)
+    def release_client_pointer_range_mesa(flags : GL::Enums::ClientPointerFlagsMESA | UInt32, size : Pointer(LibGL::IntPtr)) : Pointer(Void)
+      __gl_entry = Proc(UInt32, Pointer(LibGL::IntPtr), Pointer(Void)).new(self.context.address("glReleaseClientPointerRangeMESA"), Pointer(Void).null)
       __gl_entry.call((flags.is_a?(::Enum) ? flags.value.to_u32 : flags), size)
     ensure
       GL.keep_alive({self, flags, size})
@@ -16018,8 +16018,8 @@ module GL
     end
 
     # glVDPAUGetSurfaceivNV
-    def vdpau_get_surfaceiv_nv(surface : LibC::SSizeT, pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32)) : Nil
-      __gl_entry = Proc(LibC::SSizeT, UInt32, Int32, Pointer(Int32), Pointer(Int32), Nil).new(self.context.address("glVDPAUGetSurfaceivNV"), Pointer(Void).null)
+    def vdpau_get_surfaceiv_nv(surface : LibGL::IntPtr, pname : UInt32, count : Int32, length : Pointer(Int32), values : Pointer(Int32)) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, UInt32, Int32, Pointer(Int32), Pointer(Int32), Nil).new(self.context.address("glVDPAUGetSurfaceivNV"), Pointer(Void).null)
       __gl_entry.call(surface, pname, count, length, values)
     ensure
       GL.keep_alive({self, surface, pname, count, length, values})
@@ -16034,64 +16034,64 @@ module GL
     end
 
     # glVDPAUIsSurfaceNV
-    def vdpau_is_surface_nv(surface : LibC::SSizeT) : Bool
-      __gl_entry = Proc(LibC::SSizeT, UInt8).new(self.context.address("glVDPAUIsSurfaceNV"), Pointer(Void).null)
+    def vdpau_is_surface_nv(surface : LibGL::IntPtr) : Bool
+      __gl_entry = Proc(LibGL::IntPtr, UInt8).new(self.context.address("glVDPAUIsSurfaceNV"), Pointer(Void).null)
       __gl_entry.call(surface) != 0
     ensure
       GL.keep_alive({self, surface})
     end
 
     # glVDPAUMapSurfacesNV
-    def vdpau_map_surfaces_nv(num_surfaces : Int32, surfaces : Pointer(LibC::SSizeT)) : Nil
-      __gl_entry = Proc(Int32, Pointer(LibC::SSizeT), Nil).new(self.context.address("glVDPAUMapSurfacesNV"), Pointer(Void).null)
+    def vdpau_map_surfaces_nv(num_surfaces : Int32, surfaces : Pointer(LibGL::IntPtr)) : Nil
+      __gl_entry = Proc(Int32, Pointer(LibGL::IntPtr), Nil).new(self.context.address("glVDPAUMapSurfacesNV"), Pointer(Void).null)
       __gl_entry.call(num_surfaces, surfaces)
     ensure
       GL.keep_alive({self, num_surfaces, surfaces})
     end
 
     # glVDPAURegisterOutputSurfaceNV
-    def vdpau_register_output_surface_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32)) : LibC::SSizeT
-      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), LibC::SSizeT).new(self.context.address("glVDPAURegisterOutputSurfaceNV"), Pointer(Void).null)
+    def vdpau_register_output_surface_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32)) : LibGL::IntPtr
+      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), LibGL::IntPtr).new(self.context.address("glVDPAURegisterOutputSurfaceNV"), Pointer(Void).null)
       __gl_entry.call(vdp_surface, target, num_texture_names, texture_names)
     ensure
       GL.keep_alive({self, vdp_surface, target, num_texture_names, texture_names})
     end
 
     # glVDPAURegisterVideoSurfaceNV
-    def vdpau_register_video_surface_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32)) : LibC::SSizeT
-      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), LibC::SSizeT).new(self.context.address("glVDPAURegisterVideoSurfaceNV"), Pointer(Void).null)
+    def vdpau_register_video_surface_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32)) : LibGL::IntPtr
+      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), LibGL::IntPtr).new(self.context.address("glVDPAURegisterVideoSurfaceNV"), Pointer(Void).null)
       __gl_entry.call(vdp_surface, target, num_texture_names, texture_names)
     ensure
       GL.keep_alive({self, vdp_surface, target, num_texture_names, texture_names})
     end
 
     # glVDPAURegisterVideoSurfaceWithPictureStructureNV
-    def vdpau_register_video_surface_with_picture_structure_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32), is_frame_structure : UInt8) : LibC::SSizeT
-      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), UInt8, LibC::SSizeT).new(self.context.address("glVDPAURegisterVideoSurfaceWithPictureStructureNV"), Pointer(Void).null)
+    def vdpau_register_video_surface_with_picture_structure_nv(vdp_surface : Pointer(Void), target : UInt32, num_texture_names : Int32, texture_names : Pointer(UInt32), is_frame_structure : UInt8) : LibGL::IntPtr
+      __gl_entry = Proc(Pointer(Void), UInt32, Int32, Pointer(UInt32), UInt8, LibGL::IntPtr).new(self.context.address("glVDPAURegisterVideoSurfaceWithPictureStructureNV"), Pointer(Void).null)
       __gl_entry.call(vdp_surface, target, num_texture_names, texture_names, is_frame_structure)
     ensure
       GL.keep_alive({self, vdp_surface, target, num_texture_names, texture_names, is_frame_structure})
     end
 
     # glVDPAUSurfaceAccessNV
-    def vdpau_surface_access_nv(surface : LibC::SSizeT, access : UInt32) : Nil
-      __gl_entry = Proc(LibC::SSizeT, UInt32, Nil).new(self.context.address("glVDPAUSurfaceAccessNV"), Pointer(Void).null)
+    def vdpau_surface_access_nv(surface : LibGL::IntPtr, access : UInt32) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, UInt32, Nil).new(self.context.address("glVDPAUSurfaceAccessNV"), Pointer(Void).null)
       __gl_entry.call(surface, access)
     ensure
       GL.keep_alive({self, surface, access})
     end
 
     # glVDPAUUnmapSurfacesNV
-    def vdpau_unmap_surfaces_nv(num_surface : Int32, surfaces : Pointer(LibC::SSizeT)) : Nil
-      __gl_entry = Proc(Int32, Pointer(LibC::SSizeT), Nil).new(self.context.address("glVDPAUUnmapSurfacesNV"), Pointer(Void).null)
+    def vdpau_unmap_surfaces_nv(num_surface : Int32, surfaces : Pointer(LibGL::IntPtr)) : Nil
+      __gl_entry = Proc(Int32, Pointer(LibGL::IntPtr), Nil).new(self.context.address("glVDPAUUnmapSurfacesNV"), Pointer(Void).null)
       __gl_entry.call(num_surface, surfaces)
     ensure
       GL.keep_alive({self, num_surface, surfaces})
     end
 
     # glVDPAUUnregisterSurfaceNV
-    def vdpau_unregister_surface_nv(surface : LibC::SSizeT) : Nil
-      __gl_entry = Proc(LibC::SSizeT, Nil).new(self.context.address("glVDPAUUnregisterSurfaceNV"), Pointer(Void).null)
+    def vdpau_unregister_surface_nv(surface : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(LibGL::IntPtr, Nil).new(self.context.address("glVDPAUUnregisterSurfaceNV"), Pointer(Void).null)
       __gl_entry.call(surface)
     ensure
       GL.keep_alive({self, surface})
@@ -20926,8 +20926,8 @@ module GL
     end
 
     # glPathMemoryGlyphIndexArrayNV
-    def path_memory_glyph_index_array_nv(font_target : UInt32, font_size : LibC::SSizeT, font_data : Pointer(Void), face_index : Int32, first_glyph_index : UInt32, num_glyphs : Int32, path_parameter_template : UInt32, em_scale : Float32) : UInt32
-      __gl_entry = Proc(UInt32, UInt32, LibC::SSizeT, Pointer(Void), Int32, UInt32, Int32, UInt32, Float32, UInt32).new(self.context.address("glPathMemoryGlyphIndexArrayNV"), Pointer(Void).null)
+    def path_memory_glyph_index_array_nv(font_target : UInt32, font_size : LibGL::IntPtr, font_data : Pointer(Void), face_index : Int32, first_glyph_index : UInt32, num_glyphs : Int32, path_parameter_template : UInt32, em_scale : Float32) : UInt32
+      __gl_entry = Proc(UInt32, UInt32, LibGL::IntPtr, Pointer(Void), Int32, UInt32, Int32, UInt32, Float32, UInt32).new(self.context.address("glPathMemoryGlyphIndexArrayNV"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, font_target, font_size, font_data, face_index, first_glyph_index, num_glyphs, path_parameter_template, em_scale)
     ensure
       GL.keep_alive({self, font_target, font_size, font_data, face_index, first_glyph_index, num_glyphs, path_parameter_template, em_scale})
@@ -21719,8 +21719,8 @@ module GL
     end
 
     # glGetUniformOffsetEXT
-    def get_uniform_offset_ext(location : Int32) : LibC::SSizeT
-      __gl_entry = Proc(UInt32, Int32, LibC::SSizeT).new(self.context.address("glGetUniformOffsetEXT"), Pointer(Void).null)
+    def get_uniform_offset_ext(location : Int32) : LibGL::IntPtr
+      __gl_entry = Proc(UInt32, Int32, LibGL::IntPtr).new(self.context.address("glGetUniformOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, location)
     ensure
       GL.keep_alive({self, location})
@@ -23675,32 +23675,32 @@ module GL
     end
 
     # glGetQueryBufferObjecti64v
-    def get_buffer_objecti64v(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glGetQueryBufferObjecti64v"), Pointer(Void).null)
+    def get_buffer_objecti64v(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glGetQueryBufferObjecti64v"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (pname.is_a?(::Enum) ? pname.value.to_u32 : pname), offset)
     ensure
       GL.keep_alive({self, buffer, pname, offset})
     end
 
     # glGetQueryBufferObjectiv
-    def get_buffer_objectiv(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glGetQueryBufferObjectiv"), Pointer(Void).null)
+    def get_buffer_objectiv(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glGetQueryBufferObjectiv"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (pname.is_a?(::Enum) ? pname.value.to_u32 : pname), offset)
     ensure
       GL.keep_alive({self, buffer, pname, offset})
     end
 
     # glGetQueryBufferObjectui64v
-    def get_buffer_objectui64v(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glGetQueryBufferObjectui64v"), Pointer(Void).null)
+    def get_buffer_objectui64v(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glGetQueryBufferObjectui64v"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (pname.is_a?(::Enum) ? pname.value.to_u32 : pname), offset)
     ensure
       GL.keep_alive({self, buffer, pname, offset})
     end
 
     # glGetQueryBufferObjectuiv
-    def get_buffer_objectuiv(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Nil).new(self.context.address("glGetQueryBufferObjectuiv"), Pointer(Void).null)
+    def get_buffer_objectuiv(buffer : GL::Buffer, pname : GL::Enums::QueryObjectParameterName | UInt32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Nil).new(self.context.address("glGetQueryBufferObjectuiv"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (pname.is_a?(::Enum) ? pname.value.to_u32 : pname), offset)
     ensure
       GL.keep_alive({self, buffer, pname, offset})
@@ -25343,8 +25343,8 @@ module GL
     end
 
     # glTextureBufferRange
-    def buffer_range(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTextureBufferRange"), Pointer(Void).null)
+    def buffer_range(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTextureBufferRange"), Pointer(Void).null)
       retain_slot("texture_buffer", buffer)
       __gl_entry.call(to_unsafe, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), buffer.to_unsafe, offset, size)
     ensure
@@ -25352,8 +25352,8 @@ module GL
     end
 
     # glTextureBufferRangeEXT
-    def buffer_range_ext(target : GL::Enums::TextureTarget | UInt32, internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTextureBufferRangeEXT"), Pointer(Void).null)
+    def buffer_range_ext(target : GL::Enums::TextureTarget | UInt32, internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTextureBufferRangeEXT"), Pointer(Void).null)
       retain_slot("texture_buffer", buffer)
       __gl_entry.call(to_unsafe, (target.is_a?(::Enum) ? target.value.to_u32 : target), (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), buffer.to_unsafe, offset, size)
     ensure
@@ -26264,24 +26264,24 @@ module GL
     end
 
     # glTexBufferRange
-    def tex_buffer_range(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTexBufferRange"), Pointer(Void).null)
+    def tex_buffer_range(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTexBufferRange"), Pointer(Void).null)
       __gl_entry.call(value, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), buffer.to_unsafe, offset, size)
     ensure
       GL.keep_alive({self, internalformat, buffer, offset, size})
     end
 
     # glTexBufferRangeEXT
-    def tex_buffer_range_ext(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTexBufferRangeEXT"), Pointer(Void).null)
+    def tex_buffer_range_ext(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTexBufferRangeEXT"), Pointer(Void).null)
       __gl_entry.call(value, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), buffer.to_unsafe, offset, size)
     ensure
       GL.keep_alive({self, internalformat, buffer, offset, size})
     end
 
     # glTexBufferRangeOES
-    def tex_buffer_range_oes(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTexBufferRangeOES"), Pointer(Void).null)
+    def tex_buffer_range_oes(internalformat : GL::Enums::SizedInternalFormat | UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTexBufferRangeOES"), Pointer(Void).null)
       __gl_entry.call(value, (internalformat.is_a?(::Enum) ? internalformat.value.to_u32 : internalformat), buffer.to_unsafe, offset, size)
     ensure
       GL.keep_alive({self, internalformat, buffer, offset, size})
@@ -26785,8 +26785,8 @@ module GL
     end
 
     # glTransformFeedbackBufferRange
-    def buffer_range(index : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, size : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, LibC::SSizeT, Nil).new(self.context.address("glTransformFeedbackBufferRange"), Pointer(Void).null)
+    def buffer_range(index : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, size : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, LibGL::IntPtr, Nil).new(self.context.address("glTransformFeedbackBufferRange"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, index, buffer.to_unsafe, offset, size)
     ensure
       GL.keep_alive({self, index, buffer, offset, size})
@@ -26999,8 +26999,8 @@ module GL
     end
 
     # glVertexArrayBindVertexBufferEXT
-    def bind_vertex_buffer_ext(bindingindex : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Int32, Nil).new(self.context.address("glVertexArrayBindVertexBufferEXT"), Pointer(Void).null)
+    def bind_vertex_buffer_ext(bindingindex : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(self.context.address("glVertexArrayBindVertexBufferEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, bindingindex, buffer.to_unsafe, offset, stride)
     ensure
       GL.keep_alive({self, bindingindex, buffer, offset, stride})
@@ -27015,16 +27015,16 @@ module GL
     end
 
     # glVertexArrayColorOffsetEXT
-    def color_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::ColorPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayColorOffsetEXT"), Pointer(Void).null)
+    def color_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::ColorPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayColorOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, size, type_, stride, offset})
     end
 
     # glVertexArrayEdgeFlagOffsetEXT
-    def edge_flag_offset_ext(buffer : GL::Buffer, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayEdgeFlagOffsetEXT"), Pointer(Void).null)
+    def edge_flag_offset_ext(buffer : GL::Buffer, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayEdgeFlagOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, stride, offset)
     ensure
       GL.keep_alive({self, buffer, stride, offset})
@@ -27040,48 +27040,48 @@ module GL
     end
 
     # glVertexArrayFogCoordOffsetEXT
-    def fog_coord_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::FogCoordinatePointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayFogCoordOffsetEXT"), Pointer(Void).null)
+    def fog_coord_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::FogCoordinatePointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayFogCoordOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, type_, stride, offset})
     end
 
     # glVertexArrayIndexOffsetEXT
-    def index_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::IndexPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayIndexOffsetEXT"), Pointer(Void).null)
+    def index_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::IndexPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayIndexOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, type_, stride, offset})
     end
 
     # glVertexArrayMultiTexCoordOffsetEXT
-    def multi_tex_coord_offset_ext(buffer : GL::Buffer, texunit : UInt32, size : Int32, type_ : GL::Enums::TexCoordPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayMultiTexCoordOffsetEXT"), Pointer(Void).null)
+    def multi_tex_coord_offset_ext(buffer : GL::Buffer, texunit : UInt32, size : Int32, type_ : GL::Enums::TexCoordPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayMultiTexCoordOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, texunit, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, texunit, size, type_, stride, offset})
     end
 
     # glVertexArrayNormalOffsetEXT
-    def normal_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::NormalPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayNormalOffsetEXT"), Pointer(Void).null)
+    def normal_offset_ext(buffer : GL::Buffer, type_ : GL::Enums::NormalPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayNormalOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, type_, stride, offset})
     end
 
     # glVertexArraySecondaryColorOffsetEXT
-    def secondary_color_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::ColorPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArraySecondaryColorOffsetEXT"), Pointer(Void).null)
+    def secondary_color_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::ColorPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArraySecondaryColorOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, size, type_, stride, offset})
     end
 
     # glVertexArrayTexCoordOffsetEXT
-    def tex_coord_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::TexCoordPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayTexCoordOffsetEXT"), Pointer(Void).null)
+    def tex_coord_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::TexCoordPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayTexCoordOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, size, type_, stride, offset})
@@ -27120,8 +27120,8 @@ module GL
     end
 
     # glVertexArrayVertexAttribIOffsetEXT
-    def vertex_attrib_i_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayVertexAttribIOffsetEXT"), Pointer(Void).null)
+    def vertex_attrib_i_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayVertexAttribIOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, index, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, index, size, type_, stride, offset})
@@ -27136,16 +27136,16 @@ module GL
     end
 
     # glVertexArrayVertexAttribLOffsetEXT
-    def vertex_attrib_l_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribLType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayVertexAttribLOffsetEXT"), Pointer(Void).null)
+    def vertex_attrib_l_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribLType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayVertexAttribLOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, index, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, index, size, type_, stride, offset})
     end
 
     # glVertexArrayVertexAttribOffsetEXT
-    def vertex_attrib_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribPointerType | UInt32, normalized : UInt8, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, UInt8, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayVertexAttribOffsetEXT"), Pointer(Void).null)
+    def vertex_attrib_offset_ext(buffer : GL::Buffer, index : UInt32, size : Int32, type_ : GL::Enums::VertexAttribPointerType | UInt32, normalized : UInt8, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, Int32, UInt32, UInt8, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayVertexAttribOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, index, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), normalized, stride, offset)
     ensure
       GL.keep_alive({self, buffer, index, size, type_, normalized, stride, offset})
@@ -27160,8 +27160,8 @@ module GL
     end
 
     # glVertexArrayVertexBuffer
-    def vertex_buffer(bindingindex : UInt32, buffer : GL::Buffer, offset : LibC::SSizeT, stride : Int32) : Nil
-      __gl_entry = Proc(UInt32, UInt32, UInt32, LibC::SSizeT, Int32, Nil).new(self.context.address("glVertexArrayVertexBuffer"), Pointer(Void).null)
+    def vertex_buffer(bindingindex : UInt32, buffer : GL::Buffer, offset : LibGL::IntPtr, stride : Int32) : Nil
+      __gl_entry = Proc(UInt32, UInt32, UInt32, LibGL::IntPtr, Int32, Nil).new(self.context.address("glVertexArrayVertexBuffer"), Pointer(Void).null)
       retain_slot("vertex_buffer:#{bindingindex}", buffer)
       __gl_entry.call(to_unsafe, bindingindex, buffer.to_unsafe, offset, stride)
     ensure
@@ -27169,16 +27169,16 @@ module GL
     end
 
     # glVertexArrayVertexBuffers
-    def vertex_buffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibC::SSizeT), strides : Pointer(Int32)) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibC::SSizeT), Pointer(Int32), Nil).new(self.context.address("glVertexArrayVertexBuffers"), Pointer(Void).null)
+    def vertex_buffers(first : UInt32, count : Int32, buffers : Pointer(UInt32), offsets : Pointer(LibGL::IntPtr), strides : Pointer(Int32)) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, Pointer(UInt32), Pointer(LibGL::IntPtr), Pointer(Int32), Nil).new(self.context.address("glVertexArrayVertexBuffers"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, first, count, buffers, offsets, strides)
     ensure
       GL.keep_alive({self, first, count, buffers, offsets, strides})
     end
 
     # glVertexArrayVertexOffsetEXT
-    def vertex_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::VertexPointerType | UInt32, stride : Int32, offset : LibC::SSizeT) : Nil
-      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibC::SSizeT, Nil).new(self.context.address("glVertexArrayVertexOffsetEXT"), Pointer(Void).null)
+    def vertex_offset_ext(buffer : GL::Buffer, size : Int32, type_ : GL::Enums::VertexPointerType | UInt32, stride : Int32, offset : LibGL::IntPtr) : Nil
+      __gl_entry = Proc(UInt32, UInt32, Int32, UInt32, Int32, LibGL::IntPtr, Nil).new(self.context.address("glVertexArrayVertexOffsetEXT"), Pointer(Void).null)
       __gl_entry.call(to_unsafe, buffer.to_unsafe, size, (type_.is_a?(::Enum) ? type_.value.to_u32 : type_), stride, offset)
     ensure
       GL.keep_alive({self, buffer, size, type_, stride, offset})

@@ -1,8 +1,4 @@
 module GL
-  # Reports that the current context's resolver did not provide an entry point.
-  class UnsupportedCommand < Exception
-  end
-
   # Dispatches GL calls and manages resource lifetimes for a caller-owned native context.
   #
   # Keep the matching dispatcher in `.current` on the thread that owns the
@@ -52,23 +48,26 @@ module GL
       @@current = context
     end
 
-    # Resolves *name* from the process's GL symbols. Emscripten has no
-    # process-wide `dlsym`; WebGL entry points come from its own resolver.
+    # Resolves *name* from the process's GL symbols. Loader builds (Windows,
+    # `-Dgl_loader`) use the resolver installed by `GL.load` instead. Emscripten
+    # has no process-wide `dlsym`; WebGL entry points come from its own resolver.
     private def self.process_symbol(name : String) : Void*
-      {% if flag?(:wasm32) %}
-        LibGLLoader.emscripten_webgl_get_proc_address(name)
+      {% if flag?(:win32) || flag?(:gl_loader) || flag?(:wasm32) %}
+        Loader.resolve(name)
       {% else %}
         LibGLLoader.dlsym(default_library, name)
       {% end %}
     end
 
-    private def self.default_library : Void*
-      {% if flag?(:darwin) %}
-        Pointer(Void).new(-2_i64.unsafe_as(UInt64))
-      {% else %}
-        Pointer(Void).null
-      {% end %}
-    end
+    {% unless flag?(:win32) || flag?(:gl_loader) || flag?(:wasm32) %}
+      private def self.default_library : Void*
+        {% if flag?(:darwin) %}
+          Pointer(Void).new(-2_i64.unsafe_as(UInt64))
+        {% else %}
+          Pointer(Void).null
+        {% end %}
+      end
+    {% end %}
 
     # Raises if this dispatcher is closed or is different from `.current`.
     def ensure_current!
@@ -188,13 +187,4 @@ module GL
       self
     end
   end
-end
-
-lib LibGLLoader
-  {% if flag?(:wasm32) %}
-    # Needs `-sGL_ENABLE_GET_PROC_ADDRESS` at link time.
-    fun emscripten_webgl_get_proc_address(name : UInt8*) : Void*
-  {% else %}
-    fun dlsym(handle : Void*, name : UInt8*) : Void*
-  {% end %}
 end
